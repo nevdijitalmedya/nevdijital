@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Inline Theme Script to prevent flash of wrong theme (default: light) -->
+    <script>
+      (function() {
+        try {
+          var saved = localStorage.getItem('nev_theme');
+          if (saved === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Google Fonts: Outfit (Display), Inter & DM Sans (Body), JetBrains Mono (Code/Mono) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- SEO Meta Tags -->
+    <title>NEV DİJİTAL | Dijital Dönüşüm, Özel Yazılım & AI Otomasyon</title>
+    <meta name="description" content="NEV DİJİTAL; CRM ve teklif takip sistemleri, ERP/muhasebe API entegrasyonları, şirkete özel yazılım, bayi portalları ve 7/24 AI iş akışı otomasyonları geliştirir." />
+    
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#F6F7F4" />
+    <script type="module" crossorigin src="/assets/index-Cv0mQOo4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-D42bZFjz.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
