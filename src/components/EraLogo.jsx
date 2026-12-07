@@ -27,7 +27,7 @@ export default function EraLogo({
       className={`flex items-center shrink-0 select-none group transition-transform duration-200 hover:scale-[1.02] dark:bg-white/95 dark:px-3 dark:py-1 dark:rounded-xl dark:shadow-sm ${className}`}
     >
       <img
-        src="/resimler/nev-dijital-logo.png"
+        src="/resimler/nev-dijital-logo-v2.png"
         alt={alt}
         className={`${currentHeight} w-auto object-contain drop-shadow-xs`}
         loading="eager"

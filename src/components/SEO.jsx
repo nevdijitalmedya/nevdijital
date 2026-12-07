@@ -31,7 +31,7 @@ const SEO = ({ title, description }) => {
       "@type": "ProfessionalService",
       "name": "NEV DİJİTAL",
       "url": "https://nevdijital.com",
-      "logo": "https://nevdijital.com/resimler/nev-dijital-logo.png",
+      "logo": "https://nevdijital.com/resimler/nev-dijital-logo-v2.png",
       "telephone": "+905433619239",
       "email": "info@nevdijital.com",
       "address": {
