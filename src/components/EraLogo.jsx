@@ -23,21 +23,13 @@ export default function EraLogo({
   const currentHeight = heightClasses[size] || heightClasses.md;
 
   return (
-    <div className={`flex items-center shrink-0 select-none group transition-transform duration-200 hover:scale-[1.02] ${className}`}>
-      {/* Light Theme Logo */}
+    <div
+      className={`flex items-center shrink-0 select-none group transition-transform duration-200 hover:scale-[1.02] dark:bg-white/95 dark:px-3 dark:py-1 dark:rounded-xl dark:shadow-sm ${className}`}
+    >
       <img
         src="/resimler/nev-dijital-logo.png"
         alt={alt}
-        className={`dark:hidden ${currentHeight} w-auto object-contain drop-shadow-xs`}
-        loading="eager"
-        fetchPriority="high"
-      />
-
-      {/* Dark Theme Logo */}
-      <img
-        src="/resimler/nev-dijital-logo.png"
-        alt={alt}
-        className={`hidden dark:block ${currentHeight} w-auto object-contain drop-shadow-xs`}
+        className={`${currentHeight} w-auto object-contain drop-shadow-xs`}
         loading="eager"
         fetchPriority="high"
       />

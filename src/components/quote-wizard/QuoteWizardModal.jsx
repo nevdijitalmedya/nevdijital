@@ -1,4 +1,4 @@
-﻿import React from 'react';
+import React from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { X, ArrowLeft, CheckCircle2, Sparkles, Users, Link2, MonitorCheck, Cpu } from 'lucide-react';
 import { useQuoteWizard } from '../../context/QuoteWizardContext';
