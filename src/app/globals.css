@@ -1,0 +1,124 @@
+/* Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V5 */
+@import "tailwindcss";
+
+:root {
+  --bg-base: #090d16;
+  --bg-elevated: #111827;
+  --bg-card: #141c2b;
+  --bg-card-hover: #192235;
+  --bg-glass: rgba(9, 13, 22, 0.78);
+
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
+
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+
+  --accent-indigo: #6366f1;
+  --accent-indigo-soft: rgba(99, 102, 241, 0.14);
+  --accent-teal: #14b8a6;
+  --accent-teal-soft: rgba(20, 184, 166, 0.14);
+  --accent-coral: #f43f5e;
+  --accent-coral-soft: rgba(244, 63, 94, 0.14);
+  --accent-emerald: #10b981;
+  --accent-emerald-soft: rgba(16, 185, 129, 0.14);
+  --accent-amber: #f59e0b;
+  --accent-amber-soft: rgba(245, 158, 11, 0.14);
+  --accent-sky: #38bdf8;
+  --accent-sky-soft: rgba(56, 189, 248, 0.14);
+}
+
+@theme inline {
+  --color-base: var(--bg-base);
+  --color-elevated: var(--bg-elevated);
+  --color-card: var(--bg-card);
+  --color-card-hover: var(--bg-card-hover);
+
+  --color-ink: var(--text-primary);
+  --color-ink-secondary: var(--text-secondary);
+  --color-ink-muted: var(--text-muted);
+
+  --color-brand-indigo: var(--accent-indigo);
+  --color-brand-teal: var(--accent-teal);
+  --color-brand-coral: var(--accent-coral);
+  --color-brand-emerald: var(--accent-emerald);
+  --color-brand-amber: var(--accent-amber);
+  --color-brand-sky: var(--accent-sky);
+
+  --font-display: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+}
+
+body {
+  overflow-x: clip;
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-display);
+  font-style: normal;
+  letter-spacing: -0.025em;
+  overflow-wrap: anywhere;
+}
+
+/* Subtle architectural dot/grid background for enterprise depth */
+.enterprise-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.028) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.028) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Enterprise card surface with hairline border & hover elevation */
+.enterprise-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  transition:
+    border-color 220ms ease,
+    box-shadow 220ms ease,
+    transform 220ms ease,
+    background-color 220ms ease;
+}
+
+.enterprise-card:hover {
+  border-color: var(--border-strong);
+  background-color: var(--bg-card-hover);
+  box-shadow: 0 20px 50px -24px rgba(0, 0, 0, 0.75);
+}
+
+/* Focus ring for keyboard accessibility */
+:focus-visible {
+  outline: 2px solid var(--accent-indigo);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
