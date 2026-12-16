@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import {
   ArrowRight,
   CheckCircle2,
@@ -29,6 +29,24 @@ export function ContactSection({ defaultTopic }: ContactSectionProps) {
   const [note, setNote] = useState("");
   const [submitted, setSubmitted] = useState(false);
   const [error, setError] = useState("");
+
+  useEffect(() => {
+    const handleSelectTopic = (event: Event) => {
+      const customEvent = event as CustomEvent<string>;
+      if (
+        customEvent.detail &&
+        CONTACT_TOPICS.includes(
+          customEvent.detail as (typeof CONTACT_TOPICS)[number]
+        )
+      ) {
+        setTopic(customEvent.detail);
+        setSubmitted(false);
+      }
+    };
+    window.addEventListener("nev:select-topic", handleSelectTopic);
+    return () =>
+      window.removeEventListener("nev:select-topic", handleSelectTopic);
+  }, []);
 
   const handleSubmit = (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
@@ -62,7 +80,7 @@ export function ContactSection({ defaultTopic }: ContactSectionProps) {
               ÜCRETSİZ ÖN GÖRÜŞME &amp; DEMO
             </p>
             <h2 className="mt-3 font-display text-2xl font-extrabold text-ink sm:text-3xl lg:text-4xl">
-              İşinizi Hızlandırmanın İlk Adımını Bugün Risksiz Atın.
+              İşinizi Güvenle Hızlandırmanın İlk Adımını Bugün Atın.
             </h2>
 
             <p className="mt-4 text-sm leading-relaxed text-ink-secondary sm:text-base">

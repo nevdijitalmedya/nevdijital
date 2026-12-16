@@ -19,22 +19,22 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL("https://nevdijital.com"),
   title: {
-    default: "NEV Dijital | Kurumsal Dijital Dönüşüm, Özel Yazılım ve Akıllı Otomasyon",
+    default: "NEV Dijital | Kurumsal Dijital Dönüşüm, Özel Yazılım, Sistem Denetimi ve Otomasyon",
     template: "%s | NEV Dijital",
   },
   description:
-    "Kullandığınız muhasebe, satış ve operasyon programlarını birbiriyle konuşturuyor; tekrar eden işleri otomatikleştiriyor ve ticari kararlarınızı güvenceye alan akıllı yazılım ürünleri geliştiriyoruz.",
+    "Kullandığınız muhasebe, satış ve operasyon programlarını birbiriyle konuşturuyor; tekrar eden işleri otomatikleştiriyor ve arkasında gerçek teknik sorumluluk duran güvenli yazılım ürünleri geliştiriyoruz.",
   keywords: [
     "NEV Dijital",
     "kurumsal dijital dönüşüm",
     "özel yazılım geliştirme",
+    "sistem denetimi ve güvenlik",
     "iş otomasyonu",
     "sistem entegrasyonu",
+    "KVKK uyumlu yazılım",
     "NevOasis",
     "NevPilot",
     "İş Yönetim Kokpiti",
-    "çift kasa finans yönetimi",
-    "pazaryeri entegrasyonu",
   ],
   authors: [{ name: "NEV Dijital" }],
   openGraph: {
@@ -42,9 +42,9 @@ export const metadata: Metadata = {
     locale: "tr_TR",
     url: "https://nevdijital.com",
     siteName: "NEV Dijital",
-    title: "NEV Dijital | Dağınık İşleri Tek Sisteme Bağlayın",
+    title: "NEV Dijital | Dağınık İşleri Tek Sisteme Bağlayın, Güvenle Büyüyün",
     description:
-      "Dijital dönüşüm, özel yazılım, sistem entegrasyonu, otomasyon ve NevOasis, NevPilot, İş Yönetim Kokpiti B2B ürünleri.",
+      "Dijital dönüşüm, özel yazılım, sistem denetimi, KVKK uyumlu kapalı devre güvenlik ve NevOasis, NevPilot, İş Yönetim Kokpiti B2B ürünleri.",
   },
   robots: {
     index: true,

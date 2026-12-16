@@ -4,37 +4,37 @@ import React, { useState } from "react";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import {
+  Activity,
   ArrowDown,
   ArrowRight,
   Check,
   CheckCircle2,
-  FileCheck2,
   Layers,
   Lock,
-  Radio,
   ShieldAlert,
   ShieldCheck,
   Smartphone,
   Sparkles,
+  UserCheck,
   Wallet,
 } from "lucide-react";
 
 const TRUST_BADGES = [
   {
+    icon: Lock,
+    label: "KVKK & Kapalı Devre Güvenlik",
+  },
+  {
+    icon: Activity,
+    label: "Kesintisiz Çalışma (Uptime) Güvencesi",
+  },
+  {
+    icon: UserCheck,
+    label: "Gerçek Kurumsal Muhataplık",
+  },
+  {
     icon: Layers,
     label: "Mevcut Programlarınızla Tam Uyum",
-  },
-  {
-    icon: Lock,
-    label: "Kapalı Devre Veri Gizliliği",
-  },
-  {
-    icon: Radio,
-    label: "Canlı Çalışan Yazılım Altyapısı",
-  },
-  {
-    icon: FileCheck2,
-    label: "Ağır Sözleşme Olmadan Başlangıç",
   },
 ];
 
@@ -85,7 +85,7 @@ export function HeroSection() {
               <span className="bg-gradient-to-r from-[#818CF8] via-[#6366F1] to-[#14B8A6] bg-clip-text text-transparent">
                 Riskleri Önceden Görün
               </span>
-              , Kârlılığınızı Büyütün.
+              , Güvenle Büyüyün.
             </motion.h1>
 
             <motion.p
@@ -99,8 +99,9 @@ export function HeroSection() {
               className="mt-6 max-w-xl text-base leading-relaxed text-ink-secondary sm:text-lg"
             >
               Kullandığınız muhasebe, satış ve operasyon programlarını birbiriyle
-              konuşturuyor; tekrar eden işleri otomatikleştiriyor ve ticari
-              kararlarınızı güvenceye alan akıllı yazılım ürünleri geliştiriyoruz.
+              konuşturuyor; tekrar eden işleri otomatikleştiriyor ve arkasında
+              gerçek teknik sorumluluk duran güvenli yazılım ürünleri
+              geliştiriyoruz.
             </motion.p>
 
             <motion.div

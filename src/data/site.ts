@@ -81,6 +81,7 @@ export const NAV_LINKS = [
 
 export const CONTACT_TOPICS = [
   "Dijital Dönüşüm, Özel Yazılım ve Otomasyon",
+  "Mevcut Sistem Denetimi, Güvenlik ve İyileştirme",
   "NevOasis — Strateji Testi & Bütçe Sigortası",
   "NevPilot — Otopilot Dijital Yönetim Ekibi",
   "İş Yönetim Kokpiti — Pazarlama & İş Entegrasyonu",

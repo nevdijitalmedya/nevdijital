@@ -96,10 +96,10 @@ const SECTORS: SectorItem[] = [
     icon: Rocket,
     accent: "#38BDF8",
     summary:
-      "Büyük yatırımlara girmeden önce ürün-pazar uyumunu günler içinde doğrulama ve ölçeklenebilir özel yazılım altyapısı.",
+      "Büyük yatırımlara girmeden önce ürün-pazar uyumunu günler içinde doğrulama ve ölçeklenebilir, güvenli yazılım altyapısı.",
     highlights: [
       "Yüksek geliştirme maliyetine girmeden önce senaryo ve fiyatlandırma doğrulaması",
-      "Büyüyen iş modeline ayak uyduran esnek, kuruma özel yazılım mimarisi",
+      "Büyüyen iş modeline ayak uyduran esnek, KVKK uyumlu özel yazılım mimarisi",
       "Yatırımcı sunumları için net, ölçülebilir doğrulama ve aksiyon çıktıları",
     ],
     recommendedProducts: [
@@ -273,11 +273,10 @@ export function SectorsAndPartnershipsSection() {
 
                 <p className="mt-4 text-sm leading-relaxed text-ink-secondary sm:text-base">
                   Sabit yazılım veya teknik ekip maliyeti üstlenmeden üyelerinize
-                  kendi logonuzla ihracat ve pazar doğrulama hizmeti sunun, gelir
-                  paylaşımlı merkez kurun veya kuluçka gruplarınızı toplu test
-                  edin. Protokol öncesi seçeceğiniz 1 üye firmanız veya 1
-                  girişiminiz için 1–2 iş gününde ücretsiz örnek simülasyon
-                  hazırlıyoruz.
+                  kendi logonuzla ihracat ve pazar doğrulama hizmeti sunun, ortak
+                  merkez kurun veya kuluçka gruplarınızı toplu test edin.
+                  Protokol öncesi seçeceğiniz 1 üye firmanız veya 1 girişiminiz
+                  için 1–2 iş gününde ücretsiz örnek simülasyon hazırlıyoruz.
                 </p>
               </div>
 
@@ -295,6 +294,16 @@ export function SectorsAndPartnershipsSection() {
 
                 <Link
                   href="#iletisim"
+                  onClick={() => {
+                    if (typeof window !== "undefined") {
+                      window.dispatchEvent(
+                        new CustomEvent("nev:select-topic", {
+                          detail:
+                            "Kurumsal İş Birliği — Dernek, İhracatçı Birliği, Teknopark, Fon",
+                        })
+                      );
+                    }
+                  }}
                   className="inline-flex w-full items-center justify-center gap-2 whitespace-nowrap rounded-xl bg-brand-teal px-5 py-3.5 text-sm font-semibold text-[#061216] shadow-lg shadow-brand-teal/20 transition-all hover:bg-[#1FD0BC] lg:w-auto"
                 >
                   <span>Kurumsal İş Birliği Görüşmesi Planlayın</span>

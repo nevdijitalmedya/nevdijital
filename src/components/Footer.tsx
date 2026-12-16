@@ -15,9 +15,9 @@ export function Footer() {
               <BrandLogo />
             </Link>
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-ink-muted">
-              İşletmelerin dağınık sistemlerini tek merkeze bağlayan, tekrar eden
-              operasyonları otomatikleştiren ve ticari kararları önceden test eden
-              kurumsal yazılım ve dijital dönüşüm çözüm ortağınız.
+              KVKK uyumlu kapalı devre güvenlik, kesintisiz çalışma (uptime) ve
+              gerçek kurumsal muhataplık disipliniyle dijital dönüşüm, özel
+              yazılım, sistem denetimi ve B2B yazılım ürünleri sunuyoruz.
             </p>
           </div>
 
@@ -128,7 +128,7 @@ export function Footer() {
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/[0.06] pt-6 text-xs text-ink-muted sm:flex-row">
           <p>© 2026 NEV Dijital. Tüm hakları saklıdır.</p>
           <p className="text-ink-muted/80">
-            Kurumsal Dijital Dönüşüm · Özel Yazılım · Akıllı Otomasyon
+            Kurumsal Güvenlik · Sistem Denetimi · Gerçek Teknik Muhataplık
           </p>
         </div>
       </div>

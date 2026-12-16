@@ -8,21 +8,21 @@ const PROCESS_STEPS = [
   {
     code: "01 // Bağlıyoruz (Tek Merkez)",
     description:
-      "Farklı ekranlarda ve Excel dosyalarında dağınık duran satış, müşteri, muhasebe ve stok bilgilerinizi tek bir düzenli sistemde buluşturuyoruz.",
+      "Farklı ekranlarda ve Excel dosyalarında dağınık duran satış, müşteri, muhasebe ve stok bilgilerinizi KVKK uyumlu, tek bir düzenli sistemde buluşturuyoruz.",
     icon: Link2,
     accent: "#6366F1",
   },
   {
     code: "02 // Otomatikleştiriyoruz (Sıfır Zaman Kaybı)",
     description:
-      "Ekibinizin her gün elle yaptığı veri girişi, içerik üretimi, mesaj takibi ve raporlama gibi yorucu işleri akıllı yazılımlarımıza devrediyoruz.",
+      "Ekibinizin her gün elle yaptığı veri girişi, içerik üretimi, mesaj takibi ve raporlama gibi yorucu işleri güvenli otomasyonlara devrediyoruz.",
     icon: Zap,
     accent: "#14B8A6",
   },
   {
-    code: "03 // Öngörüyoruz (Risksiz Büyüme)",
+    code: "03 // Öngörüyoruz ve Koruyoruz (Süreklilik)",
     description:
-      "Yeni ürün, ihracat veya reklam bütçesi kararlarınızı tahmine göre değil; gerçek verilerle önceden test edilmiş senaryolara göre almanızı sağlıyoruz.",
+      "Yeni ürün, ihracat veya reklam kararlarınızı önceden test etmenizi sağlarken, tüm teknik altyapınızı kesintisiz çalışma güvencesiyle ayakta tutuyoruz.",
     icon: Compass,
     accent: "#F59E0B",
   },
@@ -37,7 +37,7 @@ export function ProcessSection() {
             KARMAŞIK TEKNOLOJİ DEĞİL, NET İŞ SONUCU
           </p>
           <h2 className="mt-3 font-display text-2xl font-extrabold text-ink sm:text-3xl lg:text-4xl">
-            İşletmenizi 3 Basit Adımda Modern ve Kârlı Bir Sisteme Taşıyoruz.
+            İşletmenizi 3 Basit Adımda Güvenli ve Kârlı Bir Sisteme Taşıyoruz.
           </h2>
         </Reveal>
 
