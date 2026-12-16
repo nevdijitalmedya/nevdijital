@@ -110,11 +110,16 @@ export function Footer() {
               </li>
               <li className="flex items-center gap-2.5">
                 <Phone className="h-4 w-4 shrink-0 text-brand-indigo" />
-                <span>[Telefon Numaranız]</span>
+                <a
+                  href="tel:+905433619239"
+                  className="transition-colors hover:text-ink"
+                >
+                  +90 543 361 92 39
+                </a>
               </li>
               <li className="flex items-start gap-2.5">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-brand-amber" />
-                <span>[Ofis Adresiniz, İstanbul]</span>
+                <span>İstanbul</span>
               </li>
             </ul>
           </div>

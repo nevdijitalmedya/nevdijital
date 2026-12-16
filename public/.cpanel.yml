@@ -1,0 +1,13 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/endustriyel/nevdijital.com/
+    - /bin/cp -f index.html $DEPLOYPATH
+    - /bin/cp -f 404.html $DEPLOYPATH
+    - /bin/cp -f icon.svg $DEPLOYPATH
+    - /bin/cp -f .htaccess $DEPLOYPATH
+    - /bin/rm -rf ${DEPLOYPATH}_next ${DEPLOYPATH}urunler ${DEPLOYPATH}404
+    - /bin/cp -R _next $DEPLOYPATH
+    - /bin/cp -R urunler $DEPLOYPATH
+    - /bin/cp -R 404 $DEPLOYPATH
+

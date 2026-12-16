@@ -99,9 +99,12 @@ export function ContactSection({ defaultTopic }: ContactSectionProps) {
                 </span>
                 <div>
                   <p className="text-xs text-ink-muted">Telefon</p>
-                  <p className="text-sm font-semibold text-ink">
-                    [Telefon Numaranız]
-                  </p>
+                  <a
+                    href="tel:+905433619239"
+                    className="text-sm font-semibold text-ink transition-colors hover:text-brand-indigo"
+                  >
+                    +90 543 361 92 39
+                  </a>
                 </div>
               </div>
 
@@ -111,9 +114,7 @@ export function ContactSection({ defaultTopic }: ContactSectionProps) {
                 </span>
                 <div>
                   <p className="text-xs text-ink-muted">Ofis</p>
-                  <p className="text-sm font-semibold text-ink">
-                    [Ofis Adresiniz, İstanbul]
-                  </p>
+                  <p className="text-sm font-semibold text-ink">İstanbul</p>
                 </div>
               </div>
             </div>
