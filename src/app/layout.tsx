@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     locale: "tr_TR",
     url: "https://nevdijital.com",
     siteName: "NEV Dijital",
-    title: "NEV Dijital | Dağınık İşlerinizi Tek Sisteme Bağlayın, Güvenle Büyüyün",
+    title: "NEV Dijital | Dağınık İşlerinizi Tek Sisteme Bağlayın",
     description:
       "Dijital dönüşüm, özel yazılım, sistem denetimi, KVKK uyumlu kapalı devre güvenlik ve NevOasis, NevPilot, İş Yönetim Kokpiti B2B ürünleri.",
   },
