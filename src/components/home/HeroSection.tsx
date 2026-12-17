@@ -81,7 +81,7 @@ export function HeroSection() {
               }}
               className="mt-6 font-display text-3xl leading-[1.12] font-extrabold tracking-tight text-ink sm:text-4xl lg:text-[2.9rem] xl:text-[3.25rem]"
             >
-              Dağınık İşleri Tek Sisteme Bağlayın;{" "}
+              Dağınık İşlerinizi Tek Sisteme Bağlayın;{" "}
               <span className="bg-gradient-to-r from-[#818CF8] via-[#6366F1] to-[#14B8A6] bg-clip-text text-transparent">
                 Riskleri Önceden Görün
               </span>
