@@ -15,7 +15,15 @@
 
 ## Git Dal Yapısı
 - **`main`:** Next.js (App Router) + TypeScript + Tailwind CSS kaynak kodları
-- **`production`:** `npm run build` sonrası oluşan statik `out/` içeriği + Linux `.htaccess` + güvenli `.cpanel.yml` (sadece yeni statik dosyaları kopyalar, korunan klasörlere dokunmaz)
+- **`production`:** `npm run build` sonrası oluşan statik `out/` içeriği + Linux `.htaccess` + güvenli `.cpanel.yml` (korunan klasörlere dokunmaz)
+
+## Otomatik Yayın (GitHub Actions FTPS)
+- `.github/workflows/deploy.yml` dosyası `main` dalına GitHub Web UI üzerinden eklenir (`Add file → Create new file`, PAT `workflow` yetkisi gerektirmediği için).
+- `main` dalına her `git push` yapıldığında `npm ci && npm run build` çalışır ve oluşan `./out/` klasörü FTPS üzerinden otomatik olarak `/nevdijital.com/` dizinine aktarılır.
+- GitHub Repository **Settings → Secrets and variables → Actions** altında şu 3 Secret tanımlı olmalıdır:
+  - `FTP_SERVER`: `ni-mozilla.guzelhosting.com`
+  - `FTP_USERNAME`: `deploy@nevdijital.com`
+  - `FTP_PASSWORD`: Güzel Hosting FTP hesap parolası
 
 ## Sabit Marka & İletişim Bilgileri
 - Bağımsız kurumsal konumlandırma: Dijital Dönüşüm, Özel Yazılım & AI Otomasyon
