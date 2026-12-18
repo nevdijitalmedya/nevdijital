@@ -14,7 +14,7 @@ if (-not (Test-Path $envFile)) {
 }
 $cfg = @{}
 Get-Content $envFile | ForEach-Object {
-  if ($_ -match '^\s*([A-Z_]+)\s*=\s*(.*)\s*$') { $cfg[$Matches[1]] = $Matches[2].Trim('"') }
+  if ($_ -cmatch '^\s*([A-Z_]+)\s*=\s*(.*)\s*$') { $cfg[$Matches[1]] = $Matches[2].Trim('"') }
 }
 foreach ($k in @("FTP_HOST", "FTP_USER", "FTP_PASS", "FTP_DIR")) {
   if (-not $cfg[$k]) { Write-Host "$k eksik (.env.deploy)" -ForegroundColor Red; exit 1 }
