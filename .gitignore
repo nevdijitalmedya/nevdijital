@@ -23,3 +23,7 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
+
+# Local FTPS deploy credentials (never commit)
+.env.deploy
+!.env.deploy.example
