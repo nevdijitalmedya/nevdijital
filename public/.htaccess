@@ -7,14 +7,14 @@ Options -Indexes
   RewriteBase /
 
   # Korunan sunucu dizinlerine kesinlikle dokunma
-  RewriteRule ^(\.well-known|cgi-bin|teklif-botu|ozel-teklif-robotu|_yedek_eski_site)(/|$) - [L]
+  RewriteRule ^(\.well-known|cgi-bin|teklif-botu|ozel-teklif-robotu|_yedek_eski_site|_yedek_vite_site)(/|$) - [L]
 
   # Mevcut dosya veya klasör varsa doğrudan sun
   RewriteCond %{REQUEST_FILENAME} -f [OR]
   RewriteCond %{REQUEST_FILENAME} -d
   RewriteRule ^ - [L]
 
-  # Trailing-slash olmayan ürün rotalarını klasör index.html yapısına yönlendir
+  # Trailing-slash olmayan ürün ve yasal rotaları klasör index.html yapısına yönlendir
   RewriteCond %{DOCUMENT_ROOT}%{REQUEST_URI}/index.html -f
   RewriteRule ^(.*[^/])$ /$1/ [L,R=301]
 </IfModule>
@@ -26,6 +26,8 @@ Options -Indexes
   ExpiresByType text/css "access plus 1 year"
   ExpiresByType application/javascript "access plus 1 year"
   ExpiresByType image/svg+xml "access plus 1 year"
+  ExpiresByType image/png "access plus 1 month"
+  ExpiresByType image/jpeg "access plus 1 month"
   ExpiresByType font/woff2 "access plus 1 year"
 </IfModule>
 

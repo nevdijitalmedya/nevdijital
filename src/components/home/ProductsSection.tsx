@@ -2,129 +2,104 @@
 
 import React from "react";
 import Link from "next/link";
-import {
-  ArrowRight,
-  Check,
-  LayoutDashboard,
-  ShieldCheck,
-  Sparkles,
-} from "lucide-react";
+import { ArrowRight, Check } from "lucide-react";
+import { BrandImage } from "@/components/BrandImage";
 import { Reveal, StaggerGroup, StaggerItem } from "@/components/MotionPrimitives";
 import { PRODUCT_SUMMARIES } from "@/data/site";
-
-const PRODUCT_ICON_MAP = {
-  nevoasis: ShieldCheck,
-  nevpilot: Sparkles,
-  "is-yonetim-kokpiti": LayoutDashboard,
-} as const;
 
 export function ProductsSection() {
   return (
     <section
       id="urunler"
-      className="scroll-mt-24 border-b border-white/[0.06] bg-[#0C111D] py-20 lg:py-24"
+      className="scroll-mt-24 border-b border-[#E2E8F0] bg-[#F8FAFC] py-20 lg:py-24"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal className="max-w-3xl">
-          <p className="text-xs font-semibold tracking-[0.14em] text-brand-teal uppercase">
+          <p className="text-xs font-semibold tracking-[0.14em] text-[#1C8BF2] uppercase">
             ÜRÜNLERİMİZ
           </p>
-          <h2 className="mt-3 font-display text-2xl font-extrabold text-ink sm:text-3xl lg:text-4xl">
-            İşinizin En Kritik İhtiyaçları İçin Geliştirdiğimiz 3 Akıllı Ürün.
+          <h2 className="mt-3 font-display text-2xl font-extrabold text-[#0F172A] sm:text-3xl lg:text-4xl">
+            İşletmeniz İçin Geliştirdiğimiz 3 Kurumsal Ürün.
           </h2>
-          <p className="mt-4 inline-flex items-center gap-2 rounded-xl border border-white/[0.08] bg-white/[0.03] px-4 py-2.5 text-sm font-medium text-ink-secondary">
-            <span className="h-2 w-2 shrink-0 rounded-full bg-brand-teal" />
+          <p className="mt-4 inline-flex items-center gap-2 rounded-xl border border-[#E2E8F0] bg-white px-4 py-2.5 text-sm font-medium text-[#475569]">
+            <span className="h-2 w-2 shrink-0 rounded-full bg-[#10B981]" />
             <span>
-              Stratejini NevOasis ile test et; operasyonunu NevPilot ve İş
-              Yönetim Kokpiti ile tek ekrandan yönet.
+              Stratejinizi NevOasis ile doğrulayın; dijital görünürlüğünüzü
+              NevPilot, tüm operasyonunuzu NevCore ile tek ekrandan yönetin.
             </span>
           </p>
         </Reveal>
 
         <StaggerGroup className="mt-12 grid grid-cols-1 gap-6 lg:grid-cols-3">
-          {PRODUCT_SUMMARIES.map((product) => {
-            const Icon = PRODUCT_ICON_MAP[product.id];
-            return (
-              <StaggerItem key={product.id} className="min-w-0">
-                <article className="enterprise-card group relative flex h-full flex-col overflow-hidden rounded-2xl p-6 sm:p-7">
-                  {/* Top Accent Hairline */}
-                  <div
-                    aria-hidden="true"
-                    className="absolute inset-x-0 top-0 h-[2px]"
-                    style={{
-                      background: `linear-gradient(90deg, ${product.primaryColor}, ${product.secondaryColor})`,
-                    }}
-                  />
+          {PRODUCT_SUMMARIES.map((product) => (
+            <StaggerItem key={product.id} className="min-w-0">
+              <article className="surface-card group relative flex h-full flex-col overflow-hidden rounded-2xl p-6 sm:p-7">
+                {/* Top Color Bar */}
+                <div
+                  aria-hidden="true"
+                  className="absolute inset-x-0 top-0 h-1"
+                  style={{ backgroundColor: product.accentColor }}
+                />
 
-                  <div className="flex items-center justify-between gap-3">
-                    <span
-                      className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-white/[0.08]"
-                      style={{
-                        backgroundColor: `${product.primaryColor}1A`,
-                        color: product.primaryColor,
-                      }}
-                    >
-                      <Icon className="h-5 w-5" />
-                    </span>
-
-                    <span
-                      className="rounded-full px-3 py-1 text-[11px] font-semibold"
-                      style={{
-                        backgroundColor: `${product.primaryColor}18`,
-                        color: product.primaryColor,
-                      }}
-                    >
-                      {product.tag}
-                    </span>
-                  </div>
-
-                  <h3 className="mt-6 font-display text-2xl font-bold text-ink">
-                    {product.name}
-                  </h3>
-
-                  <p className="mt-3 text-sm leading-relaxed text-ink-secondary">
-                    {product.summary}
-                  </p>
-
-                  <ul className="mt-6 flex-1 space-y-3 border-t border-white/[0.07] pt-5">
-                    {product.bullets.map((bullet) => (
-                      <li
-                        key={bullet}
-                        className="flex items-start gap-2.5 text-sm text-ink-secondary"
-                      >
-                        <span
-                          className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full"
-                          style={{
-                            backgroundColor: `${product.secondaryColor}20`,
-                            color: product.secondaryColor,
-                          }}
-                        >
-                          <Check className="h-3.5 w-3.5" />
+                {/* Horizontal Product Logo */}
+                <div className="flex min-h-[56px] items-center">
+                  <BrandImage
+                    src={product.logoSrc}
+                    alt={`${product.name} — ${product.subtitle}`}
+                    width={240}
+                    height={56}
+                    className="h-12 w-auto max-w-[220px] object-contain"
+                    fallbackNode={
+                      <div>
+                        <span className="font-display text-2xl font-extrabold text-[#0F172A]">
+                          {product.name}
                         </span>
-                        <span>{bullet}</span>
-                      </li>
-                    ))}
-                  </ul>
+                        <span className="block text-xs font-semibold text-[#475569]">
+                          {product.subtitle}
+                        </span>
+                      </div>
+                    }
+                  />
+                </div>
 
-                  <div className="mt-7 pt-2">
-                    <Link
-                      href={product.href}
-                      className="inline-flex w-full items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-white/[0.12] bg-white/[0.04] px-5 py-3 text-sm font-semibold text-ink transition-all group-hover:border-white/[0.22] group-hover:bg-white/[0.08]"
+                <p className="mt-4 text-sm leading-relaxed text-[#475569]">
+                  {product.summary}
+                </p>
+
+                <ul className="mt-6 flex-1 space-y-3 border-t border-[#E2E8F0] pt-5">
+                  {product.bullets.map((bullet) => (
+                    <li
+                      key={bullet}
+                      className="flex items-start gap-2.5 text-sm text-[#0F172A]"
                     >
-                      <span>{product.ctaLabel}</span>
-                      <ArrowRight
-                        className="h-4 w-4 transition-transform group-hover:translate-x-0.5"
-                        style={{ color: product.primaryColor }}
-                      />
-                    </Link>
-                  </div>
-                </article>
-              </StaggerItem>
-            );
-          })}
+                      <span
+                        className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full"
+                        style={{
+                          backgroundColor: product.softBgColor,
+                          color: product.accentTextColor,
+                        }}
+                      >
+                        <Check className="h-3.5 w-3.5" />
+                      </span>
+                      <span>{bullet}</span>
+                    </li>
+                  ))}
+                </ul>
+
+                <div className="mt-7 pt-2">
+                  <Link
+                    href={product.href}
+                    className="inline-flex w-full items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-[#CBD5E1] bg-white px-5 py-3 text-sm font-semibold text-[#0F172A] transition-colors group-hover:border-[#0F172A] group-hover:bg-[#0F172A] group-hover:text-white"
+                  >
+                    <span>{product.ctaLabel}</span>
+                    <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+                  </Link>
+                </div>
+              </article>
+            </StaggerItem>
+          ))}
         </StaggerGroup>
       </div>
     </section>
   );
 }
-

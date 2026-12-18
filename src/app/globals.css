@@ -2,49 +2,65 @@
 @import "tailwindcss";
 
 :root {
-  --bg-base: #090d16;
-  --bg-elevated: #111827;
-  --bg-card: #141c2b;
-  --bg-card-hover: #192235;
-  --bg-glass: rgba(9, 13, 22, 0.78);
+  /* Hybrid Light Enterprise Surfaces */
+  --bg-base: #ffffff;
+  --bg-subtle: #f8fafc;
+  --bg-card: #ffffff;
+  --bg-card-hover: #ffffff;
+  --bg-dark: #0b1120;
+  --bg-dark-card: #111a2e;
 
-  --border-subtle: rgba(255, 255, 255, 0.08);
-  --border-strong: rgba(255, 255, 255, 0.16);
+  /* Borders */
+  --border-light: #e2e8f0;
+  --border-light-strong: #cbd5e1;
+  --border-dark: rgba(255, 255, 255, 0.1);
+  --border-dark-strong: rgba(255, 255, 255, 0.2);
 
-  --text-primary: #f8fafc;
-  --text-secondary: #cbd5e1;
-  --text-muted: #94a3b8;
+  /* High-Contrast Typography (WCAG AA+) */
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-dark-primary: #ffffff;
+  --text-dark-secondary: #cbd5e1;
 
-  --accent-indigo: #6366f1;
-  --accent-indigo-soft: rgba(99, 102, 241, 0.14);
-  --accent-teal: #14b8a6;
-  --accent-teal-soft: rgba(20, 184, 166, 0.14);
-  --accent-coral: #f43f5e;
-  --accent-coral-soft: rgba(244, 63, 94, 0.14);
-  --accent-emerald: #10b981;
-  --accent-emerald-soft: rgba(16, 185, 129, 0.14);
-  --accent-amber: #f59e0b;
-  --accent-amber-soft: rgba(245, 158, 11, 0.14);
-  --accent-sky: #38bdf8;
-  --accent-sky-soft: rgba(56, 189, 248, 0.14);
+  /* Brand & Product Accents */
+  --accent-primary: #1c8bf2;
+  --accent-primary-hover: #1474cf;
+  --accent-navy: #0f172a;
+
+  /* Product Specific Accents */
+  --oasis-accent: #f59e0b;
+  --oasis-text: #b45309;
+  --oasis-soft: #fffbeb;
+  --oasis-border: #fde68a;
+
+  --pilot-accent: #1c8bf2;
+  --pilot-text: #0369a1;
+  --pilot-soft: #eff6ff;
+  --pilot-border: #bfdbfe;
+
+  --core-accent: #10b981;
+  --core-text: #047857;
+  --core-soft: #ecfdf5;
+  --core-border: #a7f3d0;
 }
 
 @theme inline {
   --color-base: var(--bg-base);
-  --color-elevated: var(--bg-elevated);
+  --color-subtle: var(--bg-subtle);
   --color-card: var(--bg-card);
-  --color-card-hover: var(--bg-card-hover);
+  --color-darkband: var(--bg-dark);
+  --color-darkcard: var(--bg-dark-card);
 
   --color-ink: var(--text-primary);
   --color-ink-secondary: var(--text-secondary);
-  --color-ink-muted: var(--text-muted);
 
-  --color-brand-indigo: var(--accent-indigo);
-  --color-brand-teal: var(--accent-teal);
-  --color-brand-coral: var(--accent-coral);
-  --color-brand-emerald: var(--accent-emerald);
-  --color-brand-amber: var(--accent-amber);
-  --color-brand-sky: var(--accent-sky);
+  --color-line: var(--border-light);
+  --color-line-strong: var(--border-light-strong);
+
+  --color-brand-blue: var(--accent-primary);
+  --color-brand-oasis: var(--oasis-accent);
+  --color-brand-pilot: var(--pilot-accent);
+  --color-brand-core: var(--core-accent);
 
   --font-display: var(--font-jakarta), system-ui, -apple-system, sans-serif;
   --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
@@ -78,34 +94,42 @@ h6 {
   overflow-wrap: anywhere;
 }
 
-/* Subtle architectural dot/grid background for enterprise depth */
-.enterprise-grid-bg {
-  background-image:
-    linear-gradient(to right, rgba(255, 255, 255, 0.028) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.028) 1px, transparent 1px);
-  background-size: 64px 64px;
+/* Subtle dot-matrix technological texture (opacity ~0.05) */
+.dot-matrix-light {
+  background-image: radial-gradient(
+    rgba(15, 23, 42, 0.06) 1.15px,
+    transparent 1.15px
+  );
+  background-size: 24px 24px;
 }
 
-/* Enterprise card surface with hairline border & hover elevation */
-.enterprise-card {
+.dot-matrix-dark {
+  background-image: radial-gradient(
+    rgba(255, 255, 255, 0.06) 1.15px,
+    transparent 1.15px
+  );
+  background-size: 24px 24px;
+}
+
+/* Crisp light-theme enterprise card */
+.surface-card {
   background-color: var(--bg-card);
-  border: 1px solid var(--border-subtle);
+  border: 1px solid var(--border-light);
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
   transition:
     border-color 220ms ease,
     box-shadow 220ms ease,
-    transform 220ms ease,
-    background-color 220ms ease;
+    transform 220ms ease;
 }
 
-.enterprise-card:hover {
-  border-color: var(--border-strong);
-  background-color: var(--bg-card-hover);
-  box-shadow: 0 20px 50px -24px rgba(0, 0, 0, 0.75);
+.surface-card:hover {
+  border-color: var(--border-light-strong);
+  box-shadow: 0 14px 36px -18px rgba(15, 23, 42, 0.14);
 }
 
-/* Focus ring for keyboard accessibility */
+/* Keyboard focus accessibility */
 :focus-visible {
-  outline: 2px solid var(--accent-indigo);
+  outline: 2px solid var(--accent-primary);
   outline-offset: 2px;
 }
 
@@ -121,4 +145,3 @@ h6 {
     transition-duration: 0.01ms !important;
   }
 }
-

@@ -5,21 +5,25 @@ import {
 } from "@/components/products/ProductDetailTemplate";
 
 export const metadata: Metadata = {
-  title: "NevPilot — Otopilot Dijital Yönetim Ekibi",
+  title: "NevPilot — Sosyal Medya Yönetim Otomasyonu",
   description:
     "Marka kurallarınıza sadık kalarak metin, görsel, kısa video ve SEO içeriklerinizi sıfırdan üretin. Sosyal medya kanallarınızı, web sitenizi ve müşteri mesajlarınızı tek merkezden yönetin.",
 };
 
 const NEVPILOT_CONFIG: ProductPageConfig = {
   id: "nevpilot",
-  badge: "Otopilot Dijital Yönetim Ekibi",
+  badge: "Sosyal Medya Yönetim Otomasyonu",
   name: "NevPilot",
   headline: "İçerik Üretimi ve Dijital Yönetimde Kesintisiz Düzen.",
   subtitle:
-    "Marka kurallarınıza sadık kalarak metin, görsel, kısa video ve SEO içeriklerinizi sıfırdan üretin. Tüm sosyal medya kanallarınızı, web sitenizi ve müşteri mesajlarınızı tek merkezden yönetin.",
-  primaryColor: "#6366F1",
-  secondaryColor: "#10B981",
-  contactTopic: "NevPilot — Otopilot Dijital Yönetim Ekibi",
+    "Marka kurallarınıza sadık kalarak metin, görsel, kısa video ve SEO içeriklerinizi sıfırdan üretin. Sosyal medya kanallarınızı, web sitenizi ve müşteri mesajlarınızı tek merkezden yönetin.",
+  logoSrc: "/brand/nev-pilot-logo.png",
+  iconSrc: "/brand/nev-pilot-icon.png",
+  accentColor: "#1C8BF2",
+  accentTextColor: "#0369A1",
+  softBgColor: "#EFF6FF",
+  softBorderColor: "#BFDBFE",
+  contactTopic: "NevPilot — Sosyal Medya Yönetim Otomasyonu",
   previewTitle: "NevPilot Otopilot Yayın & Gelen Kutusu",
   previewSubtitle: "Marka korumalı üretim ve mobilden tek tık onay akışı",
   previewMetrics: [
@@ -27,25 +31,21 @@ const NEVPILOT_CONFIG: ProductPageConfig = {
       label: "Marka Güvenliği",
       value: "Yasaklı Kelime Kalkanı",
       note: "Tonunuzu, sektör kurallarınızı ve hassas ifadeleri her paylaşımda otomatik denetler.",
-      tone: "primary",
     },
     {
       label: "Onay Kontrolü",
       value: "Otopilot veya Tek Tık Onay",
       note: "İster tamamen otomatik yayınlayın, ister telefonunuzdan tek dokunuşla onay verin.",
-      tone: "secondary",
     },
     {
       label: "Çoklu Üretim",
       value: "Metin, Görsel, Video, SEO",
       note: "Sosyal medya gönderileri, kısa videolar ve arama motoru uyumlu içerikler tek yerden çıkar.",
-      tone: "primary",
     },
     {
       label: "Tek Gelen Kutusu",
       value: "Yapay Zekâ Sınıflandırma",
       note: "Farklı kanallardan gelen müşteri mesajlarını öncelik sırasına göre düzenli olarak ayırır.",
-      tone: "secondary",
     },
   ],
   previewTags: [
@@ -111,4 +111,3 @@ const NEVPILOT_CONFIG: ProductPageConfig = {
 export default function NevPilotPage() {
   return <ProductDetailTemplate config={NEVPILOT_CONFIG} />;
 }
-

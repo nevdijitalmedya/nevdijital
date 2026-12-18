@@ -5,21 +5,25 @@ import {
 } from "@/components/products/ProductDetailTemplate";
 
 export const metadata: Metadata = {
-  title: "NevOasis — Strateji Testi & Bütçe Sigortası",
+  title: "NevOasis — Stratejik Karar Mimarisi",
   description:
-    "Kampanya, yeni ürün, fiyat ve ihracat kararlarınızı gerçek sermaye harcamadan önce 1–2 iş gününde test edin. Riskleri bütçe yanmadan önce görün.",
+    "Kampanya, yeni ürün, fiyat ve ihracat kararlarınızı gerçek sermaye harcamadan önce 1–2 iş gününde test edin. Riskleri bütçe yanmadan görün.",
 };
 
 const NEVOASIS_CONFIG: ProductPageConfig = {
   id: "nevoasis",
-  badge: "Strateji Testi & Bütçe Sigortası",
+  badge: "Stratejik Karar Mimarisi",
   name: "NevOasis",
   headline: "Bütçe Yanmadan Önce Riskleri Görün.",
   subtitle:
     "Kampanya, yeni ürün, fiyatlandırma ve ihracat kararlarınızı gerçek sermaye harcamadan önce 1–2 iş gününde test edin. Tahmin yerine doğrulanmış senaryolarla ilerleyin.",
-  primaryColor: "#14B8A6",
-  secondaryColor: "#F43F5E",
-  contactTopic: "NevOasis — Strateji Testi & Bütçe Sigortası",
+  logoSrc: "/brand/nev-oasis-logo.png",
+  iconSrc: "/brand/nev-oasis-icon.png",
+  accentColor: "#F59E0B",
+  accentTextColor: "#B45309",
+  softBgColor: "#FFFBEB",
+  softBorderColor: "#FDE68A",
+  contactTopic: "NevOasis — Stratejik Karar Mimarisi",
   previewTitle: "NevOasis Karar & Bütçe Kalkanı",
   previewSubtitle: "Harcama öncesi senaryo doğrulama özeti",
   previewMetrics: [
@@ -27,25 +31,21 @@ const NEVOASIS_CONFIG: ProductPageConfig = {
       label: "Teslim Süresi",
       value: "1–2 İş Günü",
       note: "Haftalarca beklemeden hızlı ve uygulanabilir değerlendirme raporu.",
-      tone: "primary",
     },
     {
       label: "Erken Uyarı Bariyeri",
       value: "İsrafı Önceden Yakalar",
       note: "Zayıf teklif, yanlış fiyat veya hedef kitle uyumsuzluğunu harcama öncesi işaretler.",
-      tone: "secondary",
     },
     {
       label: "Karar Güvencesi",
       value: "Ölçülebilir Aksiyon Planı",
       note: "Neyin çalışıp neyin risk taşıdığını net öncelik sırasıyla sunar.",
-      tone: "primary",
     },
     {
       label: "Başlangıç Esnekliği",
       value: "Tek Seferlik Test İmkânı",
       note: "Ağır sözleşme olmadan tek bir proje veya kampanya ile deneyebilirsiniz.",
-      tone: "secondary",
     },
   ],
   previewTags: [
@@ -111,4 +111,3 @@ const NEVOASIS_CONFIG: ProductPageConfig = {
 export default function NevOasisPage() {
   return <ProductDetailTemplate config={NEVOASIS_CONFIG} />;
 }
-

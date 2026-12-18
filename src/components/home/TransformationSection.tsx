@@ -10,6 +10,10 @@ import {
   ShieldAlert,
   ShieldCheck,
 } from "lucide-react";
+import {
+  IntegrationArchitectureVisual,
+  SystemAuditVisual,
+} from "@/components/EditorialVisuals";
 import { Reveal, StaggerGroup, StaggerItem } from "@/components/MotionPrimitives";
 
 const BENTO_CARDS = [
@@ -18,7 +22,9 @@ const BENTO_CARDS = [
     description:
       "Muhasebe, stok, e-ticaret siteniz, pazaryerleri ve satış ekranlarınız çift yönlü ve şifreli şekilde haberleşsin; aynı veriyi iki kez elle girme zahmetini bitirin.",
     icon: ArrowLeftRight,
-    accent: "#6366F1",
+    accent: "#1C8BF2",
+    softBg: "#EFF6FF",
+    softBorder: "#BFDBFE",
     tag: "Şifreli Çift Yönlü Akış",
   },
   {
@@ -26,7 +32,9 @@ const BENTO_CARDS = [
     description:
       "Hazır paketlerin dar kalıplarına sıkışmayın. Bayileriniz için online sipariş ekranları, dinamik fiyat/iskonto araçları ve şirketinizin tüm durumunu tek sayfada gösteren yönetici kokpitleri kullanın.",
     icon: LayoutGrid,
-    accent: "#14B8A6",
+    accent: "#10B981",
+    softBg: "#ECFDF5",
+    softBorder: "#A7F3D0",
     tag: "Kuruma Özel Tasarım",
   },
   {
@@ -34,7 +42,9 @@ const BENTO_CARDS = [
     description:
       "Mesai dışında WhatsApp, sosyal medya veya web sitenizden gelen müşteri sorularını anında yanıtlayan, teklifleri ve günlük raporları otomatik hazırlayan sistemlerle iş yükünü yarıya indirin.",
     icon: Bot,
-    accent: "#10B981",
+    accent: "#F59E0B",
+    softBg: "#FFFBEB",
+    softBorder: "#FDE68A",
     tag: "Kesintisiz Operasyon",
   },
   {
@@ -42,7 +52,9 @@ const BENTO_CARDS = [
     description:
       "Kurduğumuz her sistem düzenli güvenlik güncellemeleri, KVKK veri gizliliği standartları, 7/24 izleme ve proaktif bakım disipliniyle çalışır; işiniz asla yarıda kalmaz.",
     icon: ShieldCheck,
-    accent: "#38BDF8",
+    accent: "#0F172A",
+    softBg: "#F1F5F9",
+    softBorder: "#CBD5E1",
     tag: "KVKK & 7/24 İzleme",
   },
 ];
@@ -61,18 +73,17 @@ export function TransformationSection() {
   return (
     <section
       id="donusum"
-      className="scroll-mt-24 border-b border-white/[0.06] bg-base py-20 lg:py-24"
+      className="scroll-mt-24 border-b border-[#E2E8F0] bg-white py-20 lg:py-24"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal className="max-w-3xl">
-          <p className="text-xs font-semibold tracking-[0.14em] text-brand-indigo uppercase">
+          <p className="text-xs font-semibold tracking-[0.14em] text-[#1C8BF2] uppercase">
             KURUMSAL DÖNÜŞÜM, ÖZEL YAZILIM VE SİSTEM DENETİMİ
           </p>
-          <h2 className="mt-3 font-display text-2xl font-extrabold text-ink sm:text-3xl lg:text-4xl">
-            Kullandığınız Programları Çöpe Atmayın; Onları Güvenle Birbiriyle
-            Konuşturun.
+          <h2 className="mt-3 font-display text-2xl font-extrabold text-[#0F172A] sm:text-3xl lg:text-4xl">
+            Kullandığınız Programları Değiştirmeyin, Birbirine Bağlayın.
           </h2>
-          <p className="mt-4 text-base leading-relaxed text-ink-secondary">
+          <p className="mt-4 text-base leading-relaxed text-[#475569]">
             Alıştığınız muhasebe, stok veya fatura programlarını değiştirmek
             zorunda değilsiniz. Mevcut düzeninizi bozmadan tüm sistemlerinizi
             birbirine bağlıyor, eksikleri şirketinize özel yazılımlar ve
@@ -80,38 +91,38 @@ export function TransformationSection() {
           </p>
         </Reveal>
 
-        <StaggerGroup className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2">
+        {/* Minimalist System Integration Visual */}
+        <Reveal delay={0.05} className="mt-10">
+          <IntegrationArchitectureVisual />
+        </Reveal>
+
+        <StaggerGroup className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2">
           {BENTO_CARDS.map((card) => {
             const Icon = card.icon;
             return (
               <StaggerItem key={card.title} className="min-w-0">
-                <article className="enterprise-card group relative flex h-full flex-col overflow-hidden rounded-2xl p-6 sm:p-8">
-                  <div
-                    aria-hidden="true"
-                    className="pointer-events-none absolute -top-20 -right-20 h-44 w-44 rounded-full opacity-0 blur-3xl transition-opacity duration-300 group-hover:opacity-100"
-                    style={{ backgroundColor: `${card.accent}24` }}
-                  />
-
-                  <div className="relative flex flex-wrap items-center justify-between gap-3">
+                <article className="surface-card flex h-full flex-col rounded-2xl p-6 sm:p-8">
+                  <div className="flex flex-wrap items-center justify-between gap-3">
                     <span
-                      className="flex h-12 w-12 items-center justify-center rounded-xl border border-white/[0.08]"
+                      className="flex h-12 w-12 items-center justify-center rounded-xl border"
                       style={{
-                        backgroundColor: `${card.accent}18`,
+                        backgroundColor: card.softBg,
+                        borderColor: card.softBorder,
                         color: card.accent,
                       }}
                     >
                       <Icon className="h-5 w-5" />
                     </span>
-                    <span className="rounded-full border border-white/[0.08] bg-white/[0.03] px-3 py-1 text-[11px] font-medium text-ink-muted">
+                    <span className="rounded-full border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-1 text-[11px] font-semibold text-[#475569]">
                       {card.tag}
                     </span>
                   </div>
 
-                  <h3 className="relative mt-6 font-display text-xl font-bold text-ink">
+                  <h3 className="mt-6 font-display text-xl font-bold text-[#0F172A]">
                     {card.title}
                   </h3>
 
-                  <p className="relative mt-3 text-sm leading-relaxed text-ink-secondary sm:text-[15px]">
+                  <p className="mt-3 text-sm leading-relaxed text-[#475569] sm:text-[15px]">
                     {card.description}
                   </p>
                 </article>
@@ -120,31 +131,23 @@ export function TransformationSection() {
           })}
         </StaggerGroup>
 
-        {/* Full-Width Highlighted Callout Strip: Sistem Denetimi, Güvenlik ve Kurtarma */}
-        <Reveal delay={0.12} className="mt-8">
-          <div className="relative overflow-hidden rounded-3xl border border-brand-coral/25 bg-gradient-to-r from-[#181626] via-[#141C2B] to-[#111B2B] p-6 shadow-2xl shadow-black/40 sm:p-8 lg:p-9">
-            <div
-              aria-hidden="true"
-              className="pointer-events-none absolute -top-24 -left-16 h-64 w-64 rounded-full bg-brand-coral/[0.12] blur-[90px]"
-            />
-            <div
-              aria-hidden="true"
-              className="pointer-events-none absolute -right-16 -bottom-24 h-64 w-64 rounded-full bg-brand-indigo/[0.14] blur-[90px]"
-            />
+        {/* Strategic Dark Band #1: Teknik Denetim Kurtarma Bandı (#0B1120) */}
+        <Reveal delay={0.12} className="mt-10">
+          <div className="relative overflow-hidden rounded-3xl border border-white/10 bg-[#0B1120] p-6 text-white shadow-xl shadow-slate-900/15 sm:p-8 lg:p-10">
+            <div className="dot-matrix-dark pointer-events-none absolute inset-0 opacity-80" />
 
-            <div className="relative grid grid-cols-1 items-center gap-6 lg:grid-cols-12">
-              <div className="min-w-0 lg:col-span-8">
-                <div className="inline-flex items-center gap-2 rounded-full border border-brand-coral/30 bg-brand-coral/12 px-3.5 py-1 text-[11px] font-semibold tracking-[0.12em] text-brand-coral uppercase">
+            <div className="relative grid grid-cols-1 items-center gap-8 lg:grid-cols-12">
+              <div className="min-w-0 lg:col-span-7">
+                <div className="inline-flex items-center gap-2 rounded-full border border-[#F59E0B]/35 bg-[#F59E0B]/15 px-3.5 py-1 text-[11px] font-semibold tracking-[0.12em] text-[#FCD34D] uppercase">
                   <ShieldAlert className="h-3.5 w-3.5" />
                   <span>MEVCUT ALTYAPINIZ İÇİN TEKNİK DENETİM</span>
                 </div>
 
-                <h3 className="mt-4 font-display text-xl font-extrabold text-ink sm:text-2xl lg:text-[1.65rem]">
-                  Aksayan, Güvenlik Açığı Taşıyan veya Sonuç Vermeyen Yazılım ve
-                  Yapay Zekâ Kurulumlarını Kurtarıyoruz.
+                <h3 className="mt-4 font-display text-xl font-extrabold text-white sm:text-2xl lg:text-[1.7rem]">
+                  Aksayan Yazılım ve Otomasyon Kurulumlarını Onarıyoruz.
                 </h3>
 
-                <p className="mt-3 text-sm leading-relaxed text-ink-secondary sm:text-[15px]">
+                <p className="mt-3 text-sm leading-relaxed text-[#CBD5E1] sm:text-[15px]">
                   Kendi imkânlarınızla veya bakımsız bırakılmış araçlarla
                   kurduğunuz web siteleri, otomasyonlar ve yazılımlar performans
                   kaybı ya da veri riski yaratıyorsa sıfırdan başlamak zorunda
@@ -152,17 +155,21 @@ export function TransformationSection() {
                   açıklarını, hız sorunlarını ve kopuk entegrasyonları onararak
                   kurumsal standarda taşıyoruz.
                 </p>
+
+                <div className="mt-6">
+                  <Link
+                    href="#iletisim"
+                    onClick={selectAuditTopic}
+                    className="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl bg-white px-6 py-3.5 text-sm font-semibold text-[#0F172A] shadow-sm transition-colors hover:bg-[#F8FAFC]"
+                  >
+                    <span>Sistem Denetimi Talep Edin</span>
+                    <ArrowRight className="h-4 w-4 text-[#1C8BF2]" />
+                  </Link>
+                </div>
               </div>
 
-              <div className="flex lg:col-span-4 lg:justify-end">
-                <Link
-                  href="#iletisim"
-                  onClick={selectAuditTopic}
-                  className="inline-flex w-full items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-brand-coral/35 bg-brand-coral/15 px-6 py-3.5 text-sm font-semibold text-white transition-all hover:border-brand-coral/60 hover:bg-brand-coral/25 lg:w-auto"
-                >
-                  <span>Sistem Denetimi Talep Edin</span>
-                  <ArrowRight className="h-4 w-4 text-brand-coral" />
-                </Link>
+              <div className="min-w-0 lg:col-span-5">
+                <SystemAuditVisual />
               </div>
             </div>
           </div>
