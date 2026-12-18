@@ -23,8 +23,6 @@ const BENTO_CARDS = [
       "Muhasebe, stok, e-ticaret siteniz, pazaryerleri ve satış ekranlarınız çift yönlü ve şifreli şekilde haberleşsin; aynı veriyi iki kez elle girme zahmetini bitirin.",
     icon: ArrowLeftRight,
     accent: "#1C8BF2",
-    softBg: "#EFF6FF",
-    softBorder: "#BFDBFE",
     tag: "Şifreli Çift Yönlü Akış",
   },
   {
@@ -33,8 +31,6 @@ const BENTO_CARDS = [
       "Hazır paketlerin dar kalıplarına sıkışmayın. Bayileriniz için online sipariş ekranları, dinamik fiyat/iskonto araçları ve şirketinizin tüm durumunu tek sayfada gösteren yönetici kokpitleri kullanın.",
     icon: LayoutGrid,
     accent: "#10B981",
-    softBg: "#ECFDF5",
-    softBorder: "#A7F3D0",
     tag: "Kuruma Özel Tasarım",
   },
   {
@@ -43,8 +39,6 @@ const BENTO_CARDS = [
       "Mesai dışında WhatsApp, sosyal medya veya web sitenizden gelen müşteri sorularını anında yanıtlayan, teklifleri ve günlük raporları otomatik hazırlayan sistemlerle iş yükünü yarıya indirin.",
     icon: Bot,
     accent: "#F59E0B",
-    softBg: "#FFFBEB",
-    softBorder: "#FDE68A",
     tag: "Kesintisiz Operasyon",
   },
   {
@@ -52,9 +46,7 @@ const BENTO_CARDS = [
     description:
       "Kurduğumuz her sistem düzenli güvenlik güncellemeleri, KVKK veri gizliliği standartları, 7/24 izleme ve proaktif bakım disipliniyle çalışır; işiniz asla yarıda kalmaz.",
     icon: ShieldCheck,
-    accent: "#0F172A",
-    softBg: "#F1F5F9",
-    softBorder: "#CBD5E1",
+    accent: "#38BDF8",
     tag: "KVKK & 7/24 İzleme",
   },
 ];
@@ -73,17 +65,14 @@ export function TransformationSection() {
   return (
     <section
       id="donusum"
-      className="scroll-mt-24 border-b border-[#E2E8F0] bg-white py-20 lg:py-24"
+      className="scroll-mt-24 border-b border-[#CBD5E1] bg-[#F8FAFC] py-16 lg:py-20"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal className="max-w-3xl">
-          <p className="text-xs font-semibold tracking-[0.14em] text-[#1C8BF2] uppercase">
-            KURUMSAL DÖNÜŞÜM, ÖZEL YAZILIM VE SİSTEM DENETİMİ
-          </p>
-          <h2 className="mt-3 font-display text-2xl font-extrabold text-[#0F172A] sm:text-3xl lg:text-4xl">
+          <h2 className="font-display text-2xl font-extrabold text-[#0F172A] sm:text-3xl lg:text-4xl">
             Kullandığınız Programları Değiştirmeyin, Birbirine Bağlayın.
           </h2>
-          <p className="mt-4 text-base leading-relaxed text-[#475569]">
+          <p className="mt-4 text-base leading-relaxed text-[#334155]">
             Alıştığınız muhasebe, stok veya fatura programlarını değiştirmek
             zorunda değilsiniz. Mevcut düzeninizi bozmadan tüm sistemlerinizi
             birbirine bağlıyor, eksikleri şirketinize özel yazılımlar ve
@@ -91,38 +80,45 @@ export function TransformationSection() {
           </p>
         </Reveal>
 
-        {/* Minimalist System Integration Visual */}
-        <Reveal delay={0.05} className="mt-10">
-          <IntegrationArchitectureVisual />
+        {/* Tight 2-Column Visual Showcase: Integration Diagram + Screenshot_2.jpg */}
+        <Reveal delay={0.05} className="mt-7">
+          <div className="grid grid-cols-1 items-stretch gap-6 lg:grid-cols-12">
+            <div className="min-w-0 lg:col-span-7">
+              <IntegrationArchitectureVisual />
+            </div>
+            <div className="min-w-0 lg:col-span-5">
+              <div className="h-full overflow-hidden rounded-2xl border border-[#CBD5E1] bg-[#EEF2F6] shadow-sm">
+                <img
+                  src="/images/Screenshot_2.jpg"
+                  alt="Kurumsal yazılım ve sistem entegrasyonu ekranı"
+                  className="aspect-[16/10] h-full w-full object-cover"
+                />
+              </div>
+            </div>
+          </div>
         </Reveal>
 
-        <StaggerGroup className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2">
+        {/* Tight 2x2 Toned Feature Cards */}
+        <StaggerGroup className="mt-6 grid grid-cols-1 gap-5 md:grid-cols-2">
           {BENTO_CARDS.map((card) => {
             const Icon = card.icon;
             return (
               <StaggerItem key={card.title} className="min-w-0">
-                <article className="surface-card flex h-full flex-col rounded-2xl p-6 sm:p-8">
+                <article className="toned-card flex h-full flex-col rounded-2xl p-5 sm:p-6">
                   <div className="flex flex-wrap items-center justify-between gap-3">
-                    <span
-                      className="flex h-12 w-12 items-center justify-center rounded-xl border"
-                      style={{
-                        backgroundColor: card.softBg,
-                        borderColor: card.softBorder,
-                        color: card.accent,
-                      }}
-                    >
-                      <Icon className="h-5 w-5" />
+                    <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#0F172A] text-white">
+                      <Icon className="h-5 w-5" style={{ color: card.accent }} />
                     </span>
-                    <span className="rounded-full border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-1 text-[11px] font-semibold text-[#475569]">
+                    <span className="rounded-full border border-[#CBD5E1] bg-white px-3 py-1 text-[11px] font-semibold text-[#334155]">
                       {card.tag}
                     </span>
                   </div>
 
-                  <h3 className="mt-6 font-display text-xl font-bold text-[#0F172A]">
+                  <h3 className="mt-4 font-display text-lg font-bold text-[#0F172A]">
                     {card.title}
                   </h3>
 
-                  <p className="mt-3 text-sm leading-relaxed text-[#475569] sm:text-[15px]">
+                  <p className="mt-2 text-sm leading-relaxed text-[#334155]">
                     {card.description}
                   </p>
                 </article>
@@ -131,8 +127,8 @@ export function TransformationSection() {
           })}
         </StaggerGroup>
 
-        {/* Strategic Dark Band #1: Teknik Denetim Kurtarma Bandı (#0B1120) */}
-        <Reveal delay={0.12} className="mt-10">
+        {/* Strategic Dark Band #1: Teknik Denetim Bandı (#0B1120) */}
+        <Reveal delay={0.1} className="mt-8">
           <div className="relative overflow-hidden rounded-3xl border border-white/10 bg-[#0B1120] p-6 text-white shadow-xl shadow-slate-900/15 sm:p-8 lg:p-10">
             <div className="dot-matrix-dark pointer-events-none absolute inset-0 opacity-80" />
 

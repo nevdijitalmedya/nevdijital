@@ -13,70 +13,63 @@ import { Reveal, StaggerGroup, StaggerItem } from "@/components/MotionPrimitives
 
 const COMPARISON_ROWS = [
   {
-    criterion: "Muhataplık ve Sorumluluk",
+    criterion: "Muhataplık ve Teknik Sorumluluk",
     oldWay:
-      "Hata anında karşınızda kimse yoktur; sorunu kendi başınıza çözersiniz.",
+      "Sorun anında ulaşılamayan destek kanalları, belirsiz sorumluluk ve sahipsiz bırakılan sistemler.",
     nevWay:
-      "Her aşamada doğrudan sorumluluk alan, ulaşılabilir tek kurumsal muhatap.",
+      "Her aşamada doğrudan sorumluluk alan, ulaşılabilir tek kurumsal mühendislik ekibi.",
   },
   {
     criterion: "Veri Güvenliği ve KVKK",
-    oldWay: "Açık araçlarda veri sızıntısı ve hukuki uyumsuzluk riski.",
+    oldWay:
+      "Dışa açık, şifrelemesi zayıf araçlarda veri sızıntısı ve hukuki uyumsuzluk riski.",
     nevWay:
       "Kapalı devre, şifreli altyapı ve tam KVKK veri gizliliği disiplini.",
   },
   {
-    criterion: "Süreklilik ve Kesintisiz Çalışma",
+    criterion: "Altyapı Sürekliliği ve Bakım",
     oldWay:
-      "Bakımsız bırakılan, güncelleme almayan ve yoğunlukta çöken sistemler.",
+      "Bakımsız bırakılan, güncelleme almayan ve yoğun dönemlerde duraksayan yazılımlar.",
     nevWay:
-      "7/24 izlenen, güvenlik yamaları düzenli yapılan kesintisiz (uptime) altyapı.",
+      "7/24 izlenen, güvenlik yamaları düzenli yapılan kesintisiz çalışma güvencesi.",
   },
   {
-    criterion: "Karar ve Operasyon Kalitesi",
+    criterion: "Ölçeklenebilirlik ve İş Sonucu",
     oldWay:
-      "Tahmine dayalı bütçe harcamaları ve birbirinin kopyası içerikler.",
+      "Birbirinden kopuk programlar, manuel veri aktarımı ve büyümeyi yavaşlatan yamalar.",
     nevWay:
-      "Önceden test edilmiş ticari kararlar, markaya özel dil ve tek ekrandan kontrol.",
+      "İşiniz büyüdükçe genişleyen bütünleşik mimari, net maliyet ve ölçülebilir sonuç.",
   },
 ];
 
-const GOVERNANCE_CARDS = [
+const GOVERNANCE_STRIP = [
   {
     icon: Lock,
     accent: "#10B981",
-    softBg: "#ECFDF5",
-    softBorder: "#A7F3D0",
-    title: "KVKK Uyumu ve Kapalı Devre Güvenlik",
+    title: "KVKK & Kapalı Devre",
     description:
-      "Şirketinize ait tüm müşteri, finans ve simülasyon verileri şifreli ve dışa kapalı altyapıda saklanır; asla üçüncü taraf modellerin eğitiminde kullanılmaz.",
+      "Verileriniz şifreli ve dışa kapalı altyapıda saklanır; üçüncü taraflarla paylaşılmaz.",
   },
   {
     icon: UserCheck,
     accent: "#1C8BF2",
-    softBg: "#EFF6FF",
-    softBorder: "#BFDBFE",
-    title: "Gerçek Kurumsal Muhataplık",
+    title: "Tek Kurumsal Muhatap",
     description:
-      "Karşınızda yalnızca destek bileti açılan bir sistem değil; işinizi bilen, acil durumlarda anında müdahale eden ve sonuçtan sorumluluk alan teknik ekibiniz durur.",
+      "Acil durumlarda doğrudan müdahale eden ve sonuçtan sorumluluk alan teknik ekip.",
   },
   {
     icon: Activity,
-    accent: "#0F172A",
-    softBg: "#F1F5F9",
-    softBorder: "#CBD5E1",
-    title: "Kesintisiz Çalışma (Uptime) ve Bakım",
+    accent: "#38BDF8",
+    title: "7/24 İzleme & Bakım",
     description:
-      "Sistemin kurulması başlangıçtır. Düzenli güvenlik denetimleri, hız optimizasyonu ve kesintisiz çalışma takibiyle operasyonunuzun durmasını önlüyoruz.",
+      "Düzenli güvenlik denetimleri ve hız optimizasyonu ile kesintisiz altyapı.",
   },
   {
     icon: FileSignature,
     accent: "#F59E0B",
-    softBg: "#FFFBEB",
-    softBorder: "#FDE68A",
-    title: "Şeffaf Süreç ve Yazılı Kapsam",
+    title: "Yazılı & Şeffaf Kapsam",
     description:
-      "Hangi verinin nasıl işleneceği, entegrasyon takvimi ve teknik sorumluluk sınırları ilk günden sade biçimde yazılı olarak netleştirilir.",
+      "Entegrasyon takvimi ve sorumluluk sınırları ilk günden yazılı olarak netleşir.",
   },
 ];
 
@@ -84,43 +77,39 @@ export function WhyNevSection() {
   return (
     <section
       id="neden-nev"
-      className="scroll-mt-24 border-b border-[#E2E8F0] bg-[#F8FAFC] py-20 lg:py-24"
+      className="scroll-mt-24 border-b border-[#CBD5E1] bg-white py-16 lg:py-20"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal className="max-w-3xl">
-          <p className="text-xs font-semibold tracking-[0.14em] text-[#1C8BF2] uppercase">
-            NEDEN NEV DİJİTAL?
-          </p>
-          <h2 className="mt-3 font-display text-2xl font-extrabold text-[#0F172A] sm:text-3xl lg:text-4xl">
-            Yapay Zekâ Bir Araçtır, Muhatap Değildir.
+          <h2 className="font-display text-2xl font-extrabold text-[#0F172A] sm:text-3xl lg:text-4xl">
+            Neden NEV Dijital?
           </h2>
-          <p className="mt-4 text-base leading-relaxed text-[#475569]">
-            Sistem durduğunda, veri riski oluştuğunda veya satışlar düştüğünde
-            şablon araçlar hesap vermez. Biz size yalnızca yazılım değil;
-            kurumsal sorumluluk, güvenlik ve kesintisiz çalışan bir teknoloji
-            ortaklığı sunuyoruz.
+          <p className="mt-3 text-base leading-relaxed text-[#334155]">
+            Kurumsal olmayan, bakımsız bırakılan ve muhatabı bulunmayan teknik
+            kurulumlar yerine; güvenliği, sürekliliği ve iş sonucunu garanti
+            altına alan mühendislik disipliniyle çalışıyoruz.
           </p>
         </Reveal>
 
         {/* Responsive Comparison Table */}
-        <Reveal delay={0.08} className="mt-12">
-          <div className="overflow-hidden rounded-2xl border border-[#E2E8F0] bg-white shadow-xs">
+        <Reveal delay={0.08} className="mt-9">
+          <div className="overflow-hidden rounded-2xl border border-[#CBD5E1] bg-[#EEF2F6] shadow-sm">
             {/* Desktop Table Header */}
-            <div className="hidden grid-cols-12 border-b border-[#E2E8F0] bg-[#F8FAFC] px-6 py-4 text-xs font-semibold tracking-[0.1em] uppercase md:grid">
-              <div className="col-span-3 text-[#475569]">Kriter</div>
-              <div className="col-span-4 text-[#B91C1C]">
-                Sahipsiz Araçlar &amp; Kopuk Programlar
+            <div className="hidden grid-cols-12 border-b border-[#CBD5E1] bg-[#E2E8F0] px-6 py-3.5 text-xs font-bold tracking-[0.08em] uppercase md:grid">
+              <div className="col-span-3 text-[#0F172A]">KRİTER</div>
+              <div className="col-span-4 text-[#991B1B]">
+                KURUMSAL OLMAYAN &amp; DAĞINIK ÇÖZÜMLER
               </div>
-              <div className="col-span-5 text-[#047857]">
-                NEV Dijital Kurumsal Ortaklığı
+              <div className="col-span-5 text-[#065F46]">
+                NEV DİJİTAL MÜHENDİSLİK DİSİPLİNİ
               </div>
             </div>
 
-            <div className="divide-y divide-[#E2E8F0]">
+            <div className="divide-y divide-[#CBD5E1]">
               {COMPARISON_ROWS.map((row) => (
                 <div
                   key={row.criterion}
-                  className="grid grid-cols-1 gap-4 px-5 py-5 transition-colors hover:bg-[#F8FAFC]/70 md:grid-cols-12 md:items-center md:gap-6 md:px-6"
+                  className="grid grid-cols-1 gap-4 px-5 py-4 transition-colors hover:bg-white/60 md:grid-cols-12 md:items-center md:gap-6 md:px-6"
                 >
                   <div className="md:col-span-3">
                     <span className="font-display text-sm font-bold text-[#0F172A]">
@@ -129,18 +118,18 @@ export function WhyNevSection() {
                   </div>
 
                   <div className="md:col-span-4">
-                    <span className="mb-1.5 block text-[11px] font-semibold tracking-wider text-[#B91C1C] uppercase md:hidden">
-                      Sahipsiz Araçlar &amp; Kopuk Programlar
+                    <span className="mb-1.5 block text-[11px] font-bold tracking-wider text-[#991B1B] uppercase md:hidden">
+                      Kurumsal Olmayan &amp; Dağınık Çözümler
                     </span>
-                    <div className="flex items-start gap-2.5 text-sm leading-relaxed text-[#475569]">
+                    <div className="flex items-start gap-2.5 text-sm leading-relaxed text-[#334155]">
                       <XCircle className="mt-0.5 h-4 w-4 shrink-0 text-[#DC2626]" />
                       <span>{row.oldWay}</span>
                     </div>
                   </div>
 
                   <div className="md:col-span-5">
-                    <span className="mb-1.5 block text-[11px] font-semibold tracking-wider text-[#047857] uppercase md:hidden">
-                      NEV Dijital Kurumsal Ortaklığı
+                    <span className="mb-1.5 block text-[11px] font-bold tracking-wider text-[#065F46] uppercase md:hidden">
+                      NEV Dijital Mühendislik Disiplini
                     </span>
                     <div className="flex items-start gap-2.5 rounded-xl border border-[#A7F3D0] bg-[#ECFDF5] px-3.5 py-2.5 text-sm leading-relaxed font-medium text-[#0F172A]">
                       <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#059669]" />
@@ -153,27 +142,22 @@ export function WhyNevSection() {
           </div>
         </Reveal>
 
-        {/* 4 Governance & Trust Pillars */}
-        <StaggerGroup className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2">
-          {GOVERNANCE_CARDS.map((card) => {
+        {/* Compact 4-Column Governance Summary Strip */}
+        <StaggerGroup className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {GOVERNANCE_STRIP.map((card) => {
             const Icon = card.icon;
             return (
               <StaggerItem key={card.title} className="min-w-0">
-                <div className="surface-card flex h-full flex-col rounded-2xl p-6 sm:p-7">
-                  <span
-                    className="flex h-11 w-11 items-center justify-center rounded-xl border"
-                    style={{
-                      backgroundColor: card.softBg,
-                      borderColor: card.softBorder,
-                      color: card.accent,
-                    }}
-                  >
-                    <Icon className="h-5 w-5" />
-                  </span>
-                  <h3 className="mt-5 font-display text-lg font-bold text-[#0F172A]">
-                    {card.title}
-                  </h3>
-                  <p className="mt-2.5 text-sm leading-relaxed text-[#475569]">
+                <div className="toned-card flex h-full flex-col rounded-xl p-4">
+                  <div className="flex items-center gap-3">
+                    <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#0F172A] text-white">
+                      <Icon className="h-4 w-4" style={{ color: card.accent }} />
+                    </span>
+                    <h3 className="font-display text-sm font-bold text-[#0F172A]">
+                      {card.title}
+                    </h3>
+                  </div>
+                  <p className="mt-2.5 text-xs leading-relaxed text-[#334155]">
                     {card.description}
                   </p>
                 </div>

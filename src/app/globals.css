@@ -2,23 +2,22 @@
 @import "tailwindcss";
 
 :root {
-  /* Hybrid Light Enterprise Surfaces */
-  --bg-base: #ffffff;
-  --bg-subtle: #f8fafc;
-  --bg-card: #ffffff;
-  --bg-card-hover: #ffffff;
+  /* Toned Light Enterprise Surfaces (Zero white-on-white) */
+  --bg-base: #f8fafc;
+  --bg-secondary: #eef2f6;
+  --bg-card: #eef2f6;
   --bg-dark: #0b1120;
+  --bg-dark-nav: #0f172a;
   --bg-dark-card: #111a2e;
 
   /* Borders */
-  --border-light: #e2e8f0;
-  --border-light-strong: #cbd5e1;
-  --border-dark: rgba(255, 255, 255, 0.1);
-  --border-dark-strong: rgba(255, 255, 255, 0.2);
+  --border-light: #cbd5e1;
+  --border-light-strong: #94a3b8;
+  --border-dark: rgba(255, 255, 255, 0.12);
 
   /* High-Contrast Typography (WCAG AA+) */
   --text-primary: #0f172a;
-  --text-secondary: #475569;
+  --text-secondary: #334155;
   --text-dark-primary: #ffffff;
   --text-dark-secondary: #cbd5e1;
 
@@ -46,7 +45,7 @@
 
 @theme inline {
   --color-base: var(--bg-base);
-  --color-subtle: var(--bg-subtle);
+  --color-subtle: var(--bg-secondary);
   --color-card: var(--bg-card);
   --color-darkband: var(--bg-dark);
   --color-darkcard: var(--bg-dark-card);
@@ -97,7 +96,7 @@ h6 {
 /* Subtle dot-matrix technological texture (opacity ~0.05) */
 .dot-matrix-light {
   background-image: radial-gradient(
-    rgba(15, 23, 42, 0.06) 1.15px,
+    rgba(15, 23, 42, 0.055) 1.15px,
     transparent 1.15px
   );
   background-size: 24px 24px;
@@ -105,26 +104,26 @@ h6 {
 
 .dot-matrix-dark {
   background-image: radial-gradient(
-    rgba(255, 255, 255, 0.06) 1.15px,
+    rgba(255, 255, 255, 0.055) 1.15px,
     transparent 1.15px
   );
   background-size: 24px 24px;
 }
 
-/* Crisp light-theme enterprise card */
-.surface-card {
+/* Toned slate enterprise card (#EEF2F6 + #CBD5E1 border + subtle depth) */
+.toned-card {
   background-color: var(--bg-card);
   border: 1px solid var(--border-light);
-  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
   transition:
     border-color 220ms ease,
     box-shadow 220ms ease,
     transform 220ms ease;
 }
 
-.surface-card:hover {
+.toned-card:hover {
   border-color: var(--border-light-strong);
-  box-shadow: 0 14px 36px -18px rgba(15, 23, 42, 0.14);
+  box-shadow: 0 12px 28px -14px rgba(15, 23, 42, 0.14);
 }
 
 /* Keyboard focus accessibility */

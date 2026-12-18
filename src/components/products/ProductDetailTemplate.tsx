@@ -127,9 +127,9 @@ export function ProductDetailTemplate({ config }: { config: ProductPageConfig })
                 </div>
               </div>
 
-              {/* Clean White Product Preview Card */}
+              {/* Clean Toned Product Preview Card */}
               <div className="min-w-0 lg:col-span-6">
-                <div className="relative overflow-hidden rounded-3xl border border-[#E2E8F0] bg-[#F8FAFC] p-6 shadow-sm sm:p-7">
+                <div className="relative overflow-hidden rounded-3xl border border-[#CBD5E1] bg-[#EEF2F6] p-6 shadow-sm sm:p-7">
                   <div
                     aria-hidden="true"
                     className="absolute inset-x-0 top-0 h-1"
@@ -216,7 +216,7 @@ export function ProductDetailTemplate({ config }: { config: ProductPageConfig })
             <StaggerGroup className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2">
               {config.features.map((feature) => (
                 <StaggerItem key={feature.title} className="min-w-0">
-                  <div className="surface-card flex h-full flex-col rounded-2xl p-6 sm:p-7">
+                  <div className="toned-card flex h-full flex-col rounded-2xl p-6 sm:p-7">
                     <div className="flex items-start gap-3">
                       <CheckCircle2
                         className="mt-0.5 h-5 w-5 shrink-0"
@@ -259,7 +259,7 @@ export function ProductDetailTemplate({ config }: { config: ProductPageConfig })
                   {config.steps.map((item) => (
                     <div
                       key={item.step}
-                      className="surface-card flex items-start gap-4 rounded-2xl p-5"
+                      className="toned-card flex items-start gap-4 rounded-2xl p-5"
                     >
                       <span
                         className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border font-display text-xs font-extrabold"

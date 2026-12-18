@@ -36,7 +36,8 @@ Write-Host "Yuklenecek dosya sayisi: $($files.Count)"
 $ok = 0; $fail = 0
 foreach ($f in $files) {
   $rel = $f.FullName.Substring($out.Length + 1).Replace("\", "/")
-  curl.exe -s -k --ftp-ssl --ftp-pasv --ftp-create-dirs --user $cred -T $f.FullName "ftp://$($cfg['FTP_HOST'])/$remoteDir/$rel"
+  $relUrl = ($rel -split '/' | ForEach-Object { [Uri]::EscapeDataString($_) }) -join '/'
+  curl.exe -s -k --ftp-ssl --ftp-pasv --ftp-create-dirs --user $cred -T $f.FullName "ftp://$($cfg['FTP_HOST'])/$remoteDir/$relUrl"
   if ($LASTEXITCODE -eq 0) { $ok++ } else { $fail++; Write-Host "HATA: $rel" -ForegroundColor Red }
 }
 Write-Host "Yukleme bitti: basarili=$ok hata=$fail"

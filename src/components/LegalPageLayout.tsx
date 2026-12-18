@@ -28,29 +28,29 @@ export function LegalPageLayout({
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
           <Link
             href="/"
-            className="inline-flex items-center gap-2 whitespace-nowrap text-xs font-semibold text-[#475569] transition-colors hover:text-[#0F172A]"
+            className="inline-flex items-center gap-2 whitespace-nowrap text-xs font-semibold text-[#334155] transition-colors hover:text-[#0F172A]"
           >
             <ArrowLeft className="h-3.5 w-3.5" />
             <span>Ana Sayfaya Dön</span>
           </Link>
 
-          <article className="mt-6 rounded-3xl border border-[#E2E8F0] bg-white p-6 shadow-xs sm:p-10">
+          <article className="mt-6 rounded-3xl border border-[#CBD5E1] bg-[#EEF2F6] p-6 shadow-sm sm:p-10">
             <p className="text-xs font-semibold tracking-[0.14em] text-[#1C8BF2] uppercase">
               {eyebrow}
             </p>
             <h1 className="mt-3 font-display text-2xl font-extrabold text-[#0F172A] sm:text-3xl lg:text-4xl">
               {title}
             </h1>
-            <p className="mt-2 text-xs font-medium text-[#475569]">
+            <p className="mt-2 text-xs font-medium text-[#334155]">
               Son Güncelleme: {updatedAt}
             </p>
 
-            <div className="mt-8 space-y-6 border-t border-[#E2E8F0] pt-8 text-sm leading-relaxed text-[#475569] sm:text-[15px]">
+            <div className="mt-8 space-y-6 border-t border-[#CBD5E1] pt-8 text-sm leading-relaxed text-[#334155] sm:text-[15px]">
               {children}
             </div>
 
             {/* Data Controller Contact Box */}
-            <div className="mt-10 rounded-2xl border border-[#E2E8F0] bg-[#F8FAFC] p-5 sm:p-6">
+            <div className="mt-10 rounded-2xl border border-[#CBD5E1] bg-white p-5 sm:p-6">
               <p className="font-display text-sm font-bold text-[#0F172A]">
                 Veri Sorumlusu ve İletişim Bilgileri
               </p>

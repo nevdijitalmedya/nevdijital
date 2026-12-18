@@ -72,36 +72,46 @@ export function ContactSection({ defaultTopic }: ContactSectionProps) {
   };
 
   return (
-    <section id="iletisim" className="scroll-mt-24 bg-white py-20 lg:py-24">
+    <section
+      id="iletisim"
+      className="scroll-mt-24 border-t border-[#CBD5E1] bg-[#E2E8F0] py-16 lg:py-20"
+    >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 items-start gap-12 lg:grid-cols-12">
-          {/* Left Side */}
+        <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-12 lg:gap-10">
+          {/* Left Side: Heading + Portrait Photo + Verified Contact Info */}
           <Reveal className="min-w-0 lg:col-span-5">
-            <p className="text-xs font-semibold tracking-[0.14em] text-[#1C8BF2] uppercase">
-              ÜCRETSİZ ÖN GÖRÜŞME &amp; DEMO
-            </p>
-            <h2 className="mt-3 font-display text-2xl font-extrabold text-[#0F172A] sm:text-3xl lg:text-4xl">
+            <h2 className="font-display text-2xl font-extrabold text-[#0F172A] sm:text-3xl lg:text-4xl">
               İşinizi Hızlandırmanın İlk Adımını Bugün Atın.
             </h2>
 
-            <p className="mt-4 text-sm leading-relaxed text-[#475569] sm:text-base">
+            <p className="mt-3 text-sm leading-relaxed text-[#334155] sm:text-base">
               15 dakikalık ücretsiz ön görüşmede mevcut programlarınızı ve iş
               akışınızı dinliyor; size en hızlı zaman ve kâr kazandıracak net
-              yol haritasını çıkarıyoruz. Hiçbir taahhüt gerekmez.
+              yol haritasını çıkarıyoruz.
             </p>
 
-            <div className="mt-7 inline-flex items-center gap-2.5 rounded-xl border border-[#A7F3D0] bg-[#ECFDF5] px-4 py-3 text-xs font-semibold text-[#047857] sm:text-sm">
+            <div className="mt-5 inline-flex items-center gap-2.5 rounded-xl border border-[#A7F3D0] bg-[#ECFDF5] px-4 py-2.5 text-xs font-semibold text-[#047857] sm:text-sm">
               <Clock className="h-4 w-4 shrink-0" />
               <span>15 dakikalık sade keşif görüşmesi · Aynı iş günü dönüş</span>
             </div>
 
-            <div className="mt-8 space-y-4 border-t border-[#E2E8F0] pt-7">
-              <div className="flex items-center gap-3.5">
-                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] text-[#1C8BF2]">
+            {/* Vertical Portrait Image */}
+            <div className="mt-6 overflow-hidden rounded-2xl border border-[#CBD5E1] bg-[#F8FAFC] shadow-sm">
+              <img
+                src="/images/Screenshot_27.jpg"
+                alt="NEV Dijital kurumsal danışmanlık ve ön görüşme"
+                className="aspect-[3/4] max-h-[340px] w-full object-cover"
+              />
+            </div>
+
+            {/* Verified Contact Details */}
+            <div className="mt-5 space-y-3 rounded-2xl border border-[#CBD5E1] bg-[#F8FAFC] p-5 shadow-xs">
+              <div className="flex items-center gap-3">
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#0F172A] text-[#38BDF8]">
                   <Mail className="h-4 w-4" />
                 </span>
                 <div>
-                  <p className="text-xs font-medium text-[#475569]">E-Posta</p>
+                  <p className="text-[11px] font-medium text-[#334155]">E-Posta</p>
                   <a
                     href={`mailto:${COMPANY_CONTACT.email}`}
                     className="text-sm font-bold text-[#0F172A] transition-colors hover:text-[#1C8BF2]"
@@ -111,12 +121,12 @@ export function ContactSection({ defaultTopic }: ContactSectionProps) {
                 </div>
               </div>
 
-              <div className="flex items-center gap-3.5">
-                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] text-[#10B981]">
+              <div className="flex items-center gap-3">
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#0F172A] text-[#10B981]">
                   <Phone className="h-4 w-4" />
                 </span>
                 <div>
-                  <p className="text-xs font-medium text-[#475569]">Telefon</p>
+                  <p className="text-[11px] font-medium text-[#334155]">Telefon</p>
                   <a
                     href={COMPANY_CONTACT.phoneHref}
                     className="text-sm font-bold text-[#0F172A] transition-colors hover:text-[#1C8BF2]"
@@ -126,13 +136,13 @@ export function ContactSection({ defaultTopic }: ContactSectionProps) {
                 </div>
               </div>
 
-              <div className="flex items-start gap-3.5">
-                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] text-[#F59E0B]">
+              <div className="flex items-start gap-3">
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#0F172A] text-[#F59E0B]">
                   <MapPin className="h-4 w-4" />
                 </span>
                 <div>
-                  <p className="text-xs font-medium text-[#475569]">Ofis</p>
-                  <p className="text-sm font-semibold leading-relaxed text-[#0F172A]">
+                  <p className="text-[11px] font-medium text-[#334155]">Adres</p>
+                  <p className="text-xs font-semibold leading-relaxed text-[#0F172A] sm:text-sm">
                     {COMPANY_CONTACT.address}
                   </p>
                 </div>
@@ -142,7 +152,7 @@ export function ContactSection({ defaultTopic }: ContactSectionProps) {
 
           {/* Right Side Interactive Form */}
           <Reveal delay={0.1} className="min-w-0 lg:col-span-7">
-            <div className="rounded-3xl border border-[#E2E8F0] bg-[#F8FAFC] p-6 shadow-sm sm:p-8 lg:p-9">
+            <div className="rounded-3xl border border-[#CBD5E1] bg-[#F8FAFC] p-6 shadow-md sm:p-8 lg:p-9">
               {submitted ? (
                 <div className="py-8 text-center">
                   <span className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl border border-[#A7F3D0] bg-[#ECFDF5] text-[#059669]">
@@ -151,7 +161,7 @@ export function ContactSection({ defaultTopic }: ContactSectionProps) {
                   <h3 className="mt-5 font-display text-2xl font-bold text-[#0F172A]">
                     Talebiniz Başarıyla Alındı
                   </h3>
-                  <p className="mx-auto mt-3 max-w-md text-sm leading-relaxed text-[#475569]">
+                  <p className="mx-auto mt-3 max-w-md text-sm leading-relaxed text-[#334155]">
                     Teşekkür ederiz,{" "}
                     <strong className="text-[#0F172A]">{fullName}</strong>.{" "}
                     <strong className="text-[#0F172A]">{company}</strong> için{" "}
@@ -164,7 +174,7 @@ export function ContactSection({ defaultTopic }: ContactSectionProps) {
                   <button
                     type="button"
                     onClick={resetForm}
-                    className="mt-7 inline-flex items-center gap-2 whitespace-nowrap rounded-xl border border-[#CBD5E1] bg-white px-5 py-2.5 text-sm font-semibold text-[#0F172A] transition-colors hover:bg-[#F1F5F9]"
+                    className="mt-7 inline-flex items-center gap-2 whitespace-nowrap rounded-xl border border-[#CBD5E1] bg-white px-5 py-2.5 text-sm font-semibold text-[#0F172A] transition-colors hover:bg-[#EEF2F6]"
                   >
                     <RotateCcw className="h-4 w-4" />
                     <span>Yeni Talep Oluştur</span>
@@ -176,7 +186,7 @@ export function ContactSection({ defaultTopic }: ContactSectionProps) {
                     <h3 className="font-display text-xl font-bold text-[#0F172A]">
                       Ücretsiz Demo ve Ön Görüşme Formu
                     </h3>
-                    <p className="mt-1 text-xs text-[#475569]">
+                    <p className="mt-1 text-xs text-[#334155]">
                       Bilgilerinizi bırakın, aynı iş günü içinde uygun zamanı
                       birlikte belirleyelim.
                     </p>
@@ -197,7 +207,7 @@ export function ContactSection({ defaultTopic }: ContactSectionProps) {
                         value={fullName}
                         onChange={(e) => setFullName(e.target.value)}
                         placeholder="Örn. Ahmet Yılmaz"
-                        className="w-full rounded-xl border border-[#CBD5E1] bg-white px-4 py-3 text-sm text-[#0F172A] placeholder:text-[#64748B] transition-colors focus:border-[#1C8BF2] focus:outline-none"
+                        className="w-full rounded-xl border border-[#94A3B8] bg-white px-4 py-3 text-sm text-[#0F172A] placeholder:text-[#64748B] transition-colors focus:border-[#1C8BF2] focus:outline-none"
                       />
                     </div>
 
@@ -215,7 +225,7 @@ export function ContactSection({ defaultTopic }: ContactSectionProps) {
                         value={company}
                         onChange={(e) => setCompany(e.target.value)}
                         placeholder="Örn. Anadolu Makina A.Ş."
-                        className="w-full rounded-xl border border-[#CBD5E1] bg-white px-4 py-3 text-sm text-[#0F172A] placeholder:text-[#64748B] transition-colors focus:border-[#1C8BF2] focus:outline-none"
+                        className="w-full rounded-xl border border-[#94A3B8] bg-white px-4 py-3 text-sm text-[#0F172A] placeholder:text-[#64748B] transition-colors focus:border-[#1C8BF2] focus:outline-none"
                       />
                     </div>
                   </div>
@@ -234,7 +244,7 @@ export function ContactSection({ defaultTopic }: ContactSectionProps) {
                       value={contact}
                       onChange={(e) => setContact(e.target.value)}
                       placeholder="05XX XXX XX XX veya ad@sirketiniz.com"
-                      className="w-full rounded-xl border border-[#CBD5E1] bg-white px-4 py-3 text-sm text-[#0F172A] placeholder:text-[#64748B] transition-colors focus:border-[#1C8BF2] focus:outline-none"
+                      className="w-full rounded-xl border border-[#94A3B8] bg-white px-4 py-3 text-sm text-[#0F172A] placeholder:text-[#64748B] transition-colors focus:border-[#1C8BF2] focus:outline-none"
                     />
                   </div>
 
@@ -249,7 +259,7 @@ export function ContactSection({ defaultTopic }: ContactSectionProps) {
                       id="nev-topic"
                       value={topic}
                       onChange={(e) => setTopic(e.target.value)}
-                      className="w-full rounded-xl border border-[#CBD5E1] bg-white px-4 py-3 text-sm text-[#0F172A] transition-colors focus:border-[#1C8BF2] focus:outline-none"
+                      className="w-full rounded-xl border border-[#94A3B8] bg-white px-4 py-3 text-sm text-[#0F172A] transition-colors focus:border-[#1C8BF2] focus:outline-none"
                     >
                       {CONTACT_TOPICS.map((option) => (
                         <option
@@ -269,7 +279,7 @@ export function ContactSection({ defaultTopic }: ContactSectionProps) {
                       className="mb-2 block text-xs font-semibold text-[#0F172A]"
                     >
                       Kısa Notunuz{" "}
-                      <span className="font-normal text-[#475569]">
+                      <span className="font-normal text-[#334155]">
                         (Opsiyonel)
                       </span>
                     </label>
@@ -279,7 +289,7 @@ export function ContactSection({ defaultTopic }: ContactSectionProps) {
                       value={note}
                       onChange={(e) => setNote(e.target.value)}
                       placeholder="Öncelikli ihtiyacınızı veya kullandığınız programları kısaca yazabilirsiniz."
-                      className="w-full resize-none rounded-xl border border-[#CBD5E1] bg-white px-4 py-3 text-sm text-[#0F172A] placeholder:text-[#64748B] transition-colors focus:border-[#1C8BF2] focus:outline-none"
+                      className="w-full resize-none rounded-xl border border-[#94A3B8] bg-white px-4 py-3 text-sm text-[#0F172A] placeholder:text-[#64748B] transition-colors focus:border-[#1C8BF2] focus:outline-none"
                     />
                   </div>
 
@@ -300,11 +310,11 @@ export function ContactSection({ defaultTopic }: ContactSectionProps) {
                     <ArrowRight className="h-4 w-4" />
                   </button>
 
-                  <p className="text-center text-xs leading-relaxed text-[#475569]">
+                  <p className="text-center text-xs leading-relaxed text-[#334155]">
                     Verileriniz yalnızca görüşme planlaması için kullanılır;{" "}
                     <Link
                       href="/kvkk-aydinlatma-metni"
-                      className="font-semibold text-[#0F172A] underline decoration-[#CBD5E1] underline-offset-2 transition-colors hover:text-[#1C8BF2]"
+                      className="font-semibold text-[#0F172A] underline decoration-[#94A3B8] underline-offset-2 transition-colors hover:text-[#1C8BF2]"
                     >
                       KVKK Aydınlatma Metni
                     </Link>{" "}

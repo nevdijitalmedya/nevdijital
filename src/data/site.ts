@@ -12,6 +12,8 @@ export interface ProductSummary {
   href: string;
   logoSrc: string;
   iconSrc: string;
+  cardImage: string;
+  cardImageAlt: string;
   accentColor: string;
   accentTextColor: string;
   softBgColor: string;
@@ -50,6 +52,8 @@ export const PRODUCT_SUMMARIES: ProductSummary[] = [
     href: "/urunler/nevoasis",
     logoSrc: "/brand/nev-oasis-logo.png",
     iconSrc: "/brand/nev-oasis-icon.png",
+    cardImage: "/images/Screenshot_3.jpg",
+    cardImageAlt: "NevOasis Stratejik Karar Mimarisi değerlendirme ekranı",
     accentColor: "#F59E0B",
     accentTextColor: "#B45309",
     softBgColor: "#FFFBEB",
@@ -75,6 +79,8 @@ export const PRODUCT_SUMMARIES: ProductSummary[] = [
     href: "/urunler/nevpilot",
     logoSrc: "/brand/nev-pilot-logo.png",
     iconSrc: "/brand/nev-pilot-icon.png",
+    cardImage: "/images/Screenshot_25.jpg",
+    cardImageAlt: "NevPilot Sosyal Medya Yönetim Otomasyonu arayüzü",
     accentColor: "#1C8BF2",
     accentTextColor: "#0369A1",
     softBgColor: "#EFF6FF",
@@ -100,6 +106,8 @@ export const PRODUCT_SUMMARIES: ProductSummary[] = [
     href: "/urunler/nevcore",
     logoSrc: "/brand/nev-core-logo.png",
     iconSrc: "/brand/nev-core-icon.png",
+    cardImage: "/images/Screenshot_21.jpg",
+    cardImageAlt: "NevCore Operasyon ve Entegrasyon Yönetimi paneli",
     accentColor: "#10B981",
     accentTextColor: "#047857",
     softBgColor: "#ECFDF5",

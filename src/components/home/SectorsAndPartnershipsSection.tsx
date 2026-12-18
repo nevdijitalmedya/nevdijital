@@ -13,7 +13,6 @@ import {
   Rocket,
   ShoppingBag,
 } from "lucide-react";
-import { SectorVisual } from "@/components/EditorialVisuals";
 import { Reveal } from "@/components/MotionPrimitives";
 
 interface SectorItem {
@@ -21,7 +20,6 @@ interface SectorItem {
   label: string;
   icon: React.ComponentType<{ className?: string }>;
   accent: string;
-  softBg: string;
   summary: string;
   highlights: string[];
   recommendedProducts: { name: string; href: string; color: string }[];
@@ -33,13 +31,12 @@ const SECTORS: SectorItem[] = [
     label: "Üretim, Fabrika & İhracat",
     icon: Factory,
     accent: "#10B981",
-    softBg: "#ECFDF5",
     summary:
-      "İhracat ve üretim bandı öncesi NevOasis risk testi, bayi sipariş portalları ve muhasebe/stok programlarıyla tam entegrasyon.",
+      "Üretim ve ihracat operasyonlarınıza özel geliştirilen yazılım, entegrasyon, veri akışı ve karar destek çözümleri.",
     highlights: [
-      "Yeni pazar veya yeni ürün yatırımı öncesi 1–2 iş gününde risk doğrulaması",
-      "Bayileriniz için 7/24 açık, dinamik fiyat ve iskonto tanımlı sipariş ekranları",
-      "Mevcut muhasebe ve depo programlarınızla çift yönlü, hatasız veri akışı",
+      "Muhasebe, depo ve üretim takip programlarınız arasında çift yönlü veri akışı",
+      "Bayileriniz için 7/24 açık, dinamik fiyat ve iskonto tanımlı özel sipariş portalları",
+      "Yeni pazar veya ürün yatırımı öncesinde karar destek ve risk doğrulama altyapısı",
     ],
     recommendedProducts: [
       { name: "NevOasis", href: "/urunler/nevoasis", color: "#F59E0B" },
@@ -51,13 +48,12 @@ const SECTORS: SectorItem[] = [
     label: "E-Ticaret, Perakende & Markalar",
     icon: ShoppingBag,
     accent: "#F59E0B",
-    softBg: "#FFFBEB",
     summary:
-      "NevPilot ile aksamayan içerik ve mesaj yönetimi; NevCore ile pazaryeri, canlı stok ve çift kasa kontrolü.",
+      "Çok kanallı satış, canlı envanter, finansal ayrıştırma ve kesintisiz dijital iletişim için uçtan uca entegrasyon.",
     highlights: [
-      "Trendyol, ÇiçekSepeti, Amazon ve kendi sitenizde anlık otomatik stok düşümü",
-      "Yurt içi TL ve yurt dışı USD kasa dengesinin birbirine karışmadan takibi",
-      "Marka dilinize sadık düzenli sosyal medya, SEO içeriği ve tek gelen kutusu",
+      "Trendyol, ÇiçekSepeti, Amazon ve kendi e-ticaret siteniz arasında anlık stok eşitlemesi",
+      "Yurt içi TL ve ihracat USD kasalarının birbirine karışmadan ayrı takip edilmesi",
+      "Marka dilinize sadık düzenli içerik akışı ve tek merkezden müşteri mesaj yönetimi",
     ],
     recommendedProducts: [
       { name: "NevPilot", href: "/urunler/nevpilot", color: "#1C8BF2" },
@@ -69,13 +65,12 @@ const SECTORS: SectorItem[] = [
     label: "Ajanslar & Pazarlama Ekipleri",
     icon: Megaphone,
     accent: "#1C8BF2",
-    softBg: "#EFF6FF",
     summary:
-      "NevPilot ajans bayiliği ile şifresiz müşteri onay akışı ve NevOasis ile müşteri reklam bütçelerini koruyan ön analiz gücü.",
+      "Çoklu marka yönetiminde operasyon yükünü azaltan şifresiz onay akışları ve bütçe koruyucu analiz sistemleri.",
     highlights: [
       "Müşteri şifrelerine ihtiyaç duymadan mobilden tek tıkla içerik onay süreci",
-      "Kampanya yayına alınmadan önce reklam bütçesini koruyan ön risk testi",
-      "Çoklu marka yönetiminde sıfır dil kayması sağlayan yasaklı kelime kalkanı",
+      "Kampanya yayına alınmadan önce reklam bütçesini koruyan ön analiz ve karar desteği",
+      "Çoklu marka yönetiminde sıfır dil kayması sağlayan kuruma özel kural kalkanı",
     ],
     recommendedProducts: [
       { name: "NevPilot", href: "/urunler/nevpilot", color: "#1C8BF2" },
@@ -87,13 +82,12 @@ const SECTORS: SectorItem[] = [
     label: "Startuplar & Ar-Ge Merkezleri",
     icon: Rocket,
     accent: "#0F172A",
-    softBg: "#F1F5F9",
     summary:
-      "Büyük yatırımlara girmeden önce ürün-pazar uyumunu günler içinde doğrulama ve ölçeklenebilir, güvenli yazılım altyapısı.",
+      "Hızlı doğrulama, ölçeklenebilir özel yazılım mimarisi ve KVKK uyumlu kapalı devre veri altyapısı.",
     highlights: [
-      "Yüksek geliştirme maliyetine girmeden önce senaryo ve fiyatlandırma doğrulaması",
-      "Büyüyen iş modeline ayak uyduran esnek, KVKK uyumlu özel yazılım mimarisi",
-      "Yatırımcı sunumları için net, ölçülebilir doğrulama ve aksiyon çıktıları",
+      "Yüksek geliştirme maliyetine girmeden önce ürün-pazar ve fiyat doğrulaması",
+      "Büyüyen iş modeline ayak uyduran esnek, kuruma özel yazılım ve entegrasyon geliştirme",
+      "Yatırımcı ve yönetim kurulu sunumları için net, ölçülebilir doğrulama çıktıları",
     ],
     recommendedProducts: [
       { name: "NevOasis", href: "/urunler/nevoasis", color: "#F59E0B" },
@@ -111,20 +105,17 @@ export function SectorsAndPartnershipsSection() {
   return (
     <section
       id="sektorler"
-      className="scroll-mt-24 border-b border-[#E2E8F0] bg-white py-20 lg:py-24"
+      className="scroll-mt-24 border-b border-[#CBD5E1] bg-[#F8FAFC] py-16 lg:py-20"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal className="max-w-3xl">
-          <p className="text-xs font-semibold tracking-[0.14em] text-[#1C8BF2] uppercase">
-            SEKTÖRLER VE STRATEJİK ORTAKLIKLAR
-          </p>
-          <h2 className="mt-3 font-display text-2xl font-extrabold text-[#0F172A] sm:text-3xl lg:text-4xl">
+          <h2 className="font-display text-2xl font-extrabold text-[#0F172A] sm:text-3xl lg:text-4xl">
             Her Sektörün İşleyişine Uygun Çözümler.
           </h2>
         </Reveal>
 
         {/* Interactive Sector Tabs */}
-        <div className="mt-10">
+        <div className="mt-8">
           <div
             role="tablist"
             aria-label="Sektör çözümleri"
@@ -144,7 +135,7 @@ export function SectorsAndPartnershipsSection() {
                   className={`relative flex items-center gap-3 rounded-xl border px-4 py-3.5 text-left text-sm font-semibold transition-all ${
                     isSelected
                       ? "border-[#0F172A] bg-[#0F172A] text-white shadow-sm"
-                      : "border-[#E2E8F0] bg-[#F8FAFC] text-[#475569] hover:border-[#CBD5E1] hover:bg-white hover:text-[#0F172A]"
+                      : "border-[#CBD5E1] bg-[#EEF2F6] text-[#334155] hover:border-[#94A3B8] hover:text-[#0F172A]"
                   }`}
                 >
                   <span
@@ -167,73 +158,81 @@ export function SectorsAndPartnershipsSection() {
           <div
             id={`sector-panel-${activeSector.id}`}
             role="tabpanel"
-            className="mt-5 overflow-hidden rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-xs sm:p-8"
+            className="mt-5 overflow-hidden rounded-2xl border border-[#CBD5E1] bg-[#EEF2F6] p-6 shadow-sm sm:p-8"
           >
-            <AnimatePresence mode="wait">
-              <motion.div
-                key={activeSector.id}
-                initial={{ opacity: 0, y: 8 }}
-                animate={{ opacity: 1, y: 0 }}
-                exit={{ opacity: 0, y: -6 }}
-                transition={{ duration: 0.22, ease: "easeOut" }}
-                className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12"
-              >
-                <div className="min-w-0 lg:col-span-7">
-                  <div className="inline-flex items-center gap-2 rounded-full border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-1 text-xs font-semibold text-[#0F172A]">
-                    <ActiveIcon className="h-3.5 w-3.5 text-[#1C8BF2]" />
-                    <span>{activeSector.label}</span>
-                  </div>
+            <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12">
+              <div className="min-w-0 lg:col-span-7">
+                <AnimatePresence mode="wait">
+                  <motion.div
+                    key={activeSector.id}
+                    initial={{ opacity: 0, y: 8 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    exit={{ opacity: 0, y: -6 }}
+                    transition={{ duration: 0.22, ease: "easeOut" }}
+                  >
+                    <div className="inline-flex items-center gap-2 rounded-full border border-[#CBD5E1] bg-white px-3 py-1 text-xs font-semibold text-[#0F172A]">
+                      <ActiveIcon className="h-3.5 w-3.5 text-[#1C8BF2]" />
+                      <span>{activeSector.label}</span>
+                    </div>
 
-                  <h3 className="mt-4 font-display text-xl font-bold text-[#0F172A] sm:text-2xl">
-                    {activeSector.summary}
-                  </h3>
+                    <h3 className="mt-4 font-display text-xl font-bold text-[#0F172A] sm:text-2xl">
+                      {activeSector.summary}
+                    </h3>
 
-                  <ul className="mt-5 space-y-3">
-                    {activeSector.highlights.map((item) => (
-                      <li
-                        key={item}
-                        className="flex items-start gap-3 text-sm leading-relaxed text-[#475569]"
-                      >
-                        <CheckCircle2
-                          className="mt-0.5 h-4 w-4 shrink-0"
-                          style={{ color: activeSector.accent }}
-                        />
-                        <span>{item}</span>
-                      </li>
-                    ))}
-                  </ul>
+                    <ul className="mt-5 space-y-3">
+                      {activeSector.highlights.map((item) => (
+                        <li
+                          key={item}
+                          className="flex items-start gap-3 text-sm leading-relaxed text-[#334155]"
+                        >
+                          <CheckCircle2
+                            className="mt-0.5 h-4 w-4 shrink-0"
+                            style={{ color: activeSector.accent }}
+                          />
+                          <span>{item}</span>
+                        </li>
+                      ))}
+                    </ul>
 
-                  <div className="mt-6 flex flex-wrap items-center gap-2.5 border-t border-[#E2E8F0] pt-5">
-                    <span className="text-xs font-semibold text-[#475569]">
-                      Öne Çıkan Ürünler:
-                    </span>
-                    {activeSector.recommendedProducts.map((prod) => (
-                      <Link
-                        key={prod.href}
-                        href={prod.href}
-                        className="inline-flex items-center gap-1.5 whitespace-nowrap rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-1.5 text-xs font-semibold text-[#0F172A] transition-colors hover:border-[#0F172A] hover:bg-white"
-                      >
-                        <span
-                          className="h-2 w-2 rounded-full"
-                          style={{ backgroundColor: prod.color }}
-                        />
-                        <span>{prod.name}</span>
-                        <ArrowRight className="h-3 w-3 text-[#475569]" />
-                      </Link>
-                    ))}
-                  </div>
+                    <div className="mt-6 flex flex-wrap items-center gap-2.5 border-t border-[#CBD5E1] pt-5">
+                      <span className="text-xs font-semibold text-[#334155]">
+                        İlgili Çözümler:
+                      </span>
+                      {activeSector.recommendedProducts.map((prod) => (
+                        <Link
+                          key={prod.href}
+                          href={prod.href}
+                          className="inline-flex items-center gap-1.5 whitespace-nowrap rounded-lg border border-[#CBD5E1] bg-white px-3 py-1.5 text-xs font-semibold text-[#0F172A] transition-colors hover:border-[#0F172A]"
+                        >
+                          <span
+                            className="h-2 w-2 rounded-full"
+                            style={{ backgroundColor: prod.color }}
+                          />
+                          <span>{prod.name}</span>
+                          <ArrowRight className="h-3 w-3 text-[#334155]" />
+                        </Link>
+                      ))}
+                    </div>
+                  </motion.div>
+                </AnimatePresence>
+              </div>
+
+              {/* Right Column: Vertical Portrait Sector Image */}
+              <div className="min-w-0 lg:col-span-5">
+                <div className="overflow-hidden rounded-2xl border border-[#CBD5E1] bg-white shadow-sm">
+                  <img
+                    src="/images/Screenshot_14.jpg"
+                    alt="Kurumsal sektör çözümleri ve strateji analizi"
+                    className="aspect-[4/5] w-full object-cover"
+                  />
                 </div>
-
-                <div className="min-w-0 lg:col-span-5">
-                  <SectorVisual sectorId={activeSector.id} />
-                </div>
-              </motion.div>
-            </AnimatePresence>
+              </div>
+            </div>
           </div>
         </div>
 
         {/* Strategic Dark Band #2: Kurumsal İş Birliği Kutusu (#0B1120) */}
-        <Reveal delay={0.1} className="mt-12">
+        <Reveal delay={0.1} className="mt-10">
           <div
             id="is-birlikleri"
             className="scroll-mt-24 relative overflow-hidden rounded-3xl border border-white/10 bg-[#0B1120] p-7 text-white shadow-xl shadow-slate-900/15 sm:p-10"

@@ -14,7 +14,7 @@ export function Footer() {
           {/* Column 1: Brand Summary */}
           <div className="lg:col-span-4">
             <Link href="/" aria-label="NEV Dijital Ana Sayfa">
-              <BrandLogo variant="dark" />
+              <BrandLogo variant="dark" showSubtitle />
             </Link>
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-[#CBD5E1]">
               KVKK uyumlu kapalı devre güvenlik, kesintisiz çalışma ve gerçek

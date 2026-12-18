@@ -4,23 +4,33 @@ import React from "react";
 import { BrandImage } from "@/components/BrandImage";
 
 interface BrandLogoProps {
-  variant?: "light" | "dark";
+  variant?: "dark" | "light";
+  showSubtitle?: boolean;
   className?: string;
 }
 
-export function BrandLogo({ variant = "light", className = "" }: BrandLogoProps) {
-  if (variant === "dark") {
-    return (
+export function BrandLogo({
+  variant = "dark",
+  showSubtitle = true,
+  className = "",
+}: BrandLogoProps) {
+  const isDark = variant === "dark";
+
+  return (
+    <span className={`inline-flex flex-col items-start ${className}`}>
       <span
-        className={`inline-flex shrink-0 items-center rounded-xl bg-white px-3 py-1.5 shadow-sm ring-1 ring-white/15 ${className}`}
+        className={`inline-flex shrink-0 items-center ${
+          isDark
+            ? "rounded-lg bg-white px-2.5 py-1 shadow-xs"
+            : ""
+        }`}
       >
         <BrandImage
-          src="/brand/nev-logo-light.png"
-          fallbackSrc="/brand/nev-logo.png"
-          alt="NEV Dijital — Dijital Dönüşüm ve Yazılım Çözümleri"
+          src="/brand/nev-logo.png"
+          alt="NEV Dijital — Dijital Dönüşüm ve Yazılım Sistemleri"
           width={140}
           height={36}
-          className="h-7 w-auto object-contain sm:h-8"
+          className="h-6 w-auto object-contain sm:h-7"
           fallbackNode={
             <span className="font-display text-sm font-extrabold tracking-[0.06em] text-[#0F172A]">
               NEV DİJİTAL
@@ -28,23 +38,15 @@ export function BrandLogo({ variant = "light", className = "" }: BrandLogoProps)
           }
         />
       </span>
-    );
-  }
-
-  return (
-    <span className={`inline-flex shrink-0 items-center ${className}`}>
-      <BrandImage
-        src="/brand/nev-logo.png"
-        alt="NEV Dijital — Dijital Dönüşüm ve Yazılım Çözümleri"
-        width={150}
-        height={40}
-        className="h-8 w-auto object-contain sm:h-9"
-        fallbackNode={
-          <span className="font-display text-base font-extrabold tracking-[0.06em] text-[#0F172A]">
-            NEV <span className="font-semibold text-[#475569]">DİJİTAL</span>
-          </span>
-        }
-      />
+      {showSubtitle && (
+        <span
+          className={`mt-1 text-[10.5px] font-medium tracking-[0.02em] whitespace-nowrap sm:text-[11px] ${
+            isDark ? "text-[#CBD5E1]" : "text-[#334155]"
+          }`}
+        >
+          Dijital Dönüşüm &amp; Yazılım Sistemleri
+        </span>
+      )}
     </span>
   );
 }
