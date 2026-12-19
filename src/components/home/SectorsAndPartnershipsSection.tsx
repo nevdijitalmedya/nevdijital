@@ -130,17 +130,17 @@ export function SectorsAndPartnershipsSection() {
   return (
     <section
       id="sektorler"
-      className="scroll-mt-24 border-b border-white/10 bg-[#1B2028] py-16 lg:py-20"
+      className="scroll-mt-24 border-b border-white/10 bg-[#1B2028] py-12"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <Reveal className="max-w-3xl">
+        <Reveal className="mb-6 max-w-3xl">
           <h2 className="font-display text-2xl font-extrabold text-white sm:text-3xl lg:text-4xl">
             Her Sektörün İşleyişine Uygun Çözümler.
           </h2>
         </Reveal>
 
-        {/* All 4 Sectors Visible Simultaneously (Full-Width 2x2 Grid with Per-Card Images) */}
-        <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2">
+        {/* All 4 Sectors Visible Simultaneously (Compact 4-Column Single-Row Grid) */}
+        <div className="grid grid-cols-1 items-stretch gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {SECTORS.map((sector) => {
             const Icon = sector.icon;
             return (
@@ -148,7 +148,7 @@ export function SectorsAndPartnershipsSection() {
                 key={sector.id}
                 className="flex h-full flex-col justify-between overflow-hidden rounded-2xl border border-white/10 bg-[#222832] shadow-lg transition-colors hover:border-[#F59E0B]/40"
               >
-                <div className="relative aspect-[16/9] w-full overflow-hidden bg-[#181D24]">
+                <div className="relative h-32 w-full overflow-hidden bg-[#181D24]">
                   <img
                     src={sector.image}
                     alt={sector.imageAlt}
@@ -157,27 +157,27 @@ export function SectorsAndPartnershipsSection() {
                   <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#222832]/80 via-transparent to-transparent" />
                 </div>
 
-                <div className="flex flex-1 flex-col justify-between p-6">
+                <div className="flex flex-1 flex-col justify-between p-4">
                   <div>
-                    <div className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-[#181D24] px-3 py-1 text-xs font-semibold text-[#E2E8F0]">
+                    <div className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-[#181D24] px-2.5 py-1 text-xs font-semibold text-[#E2E8F0]">
                       <span style={{ color: sector.accent }}>
                         <Icon className="h-3.5 w-3.5" />
                       </span>
                       <span>{sector.label}</span>
                     </div>
 
-                    <h3 className="mt-4 font-display text-base font-bold leading-snug text-white sm:text-[17px]">
+                    <h3 className="mt-3 font-display text-sm font-semibold leading-snug text-white">
                       {sector.summary}
                     </h3>
 
-                    <ul className="mt-4 space-y-2.5">
+                    <ul className="mt-3 space-y-1.5">
                       {sector.highlights.map((item) => (
                         <li
                           key={item}
-                          className="flex items-start gap-2.5 text-sm leading-relaxed text-[#CBD5E1]"
+                          className="flex items-start gap-2 text-xs leading-relaxed text-[#CBD5E1]"
                         >
                           <CheckCircle2
-                            className="mt-0.5 h-4 w-4 shrink-0"
+                            className="mt-0.5 h-3.5 w-3.5 shrink-0"
                             style={{ color: sector.accent }}
                           />
                           <span>{item}</span>
@@ -186,7 +186,7 @@ export function SectorsAndPartnershipsSection() {
                     </ul>
                   </div>
 
-                  <div className="mt-5 flex flex-wrap items-center gap-2 border-t border-white/10 pt-4">
+                  <div className="mt-3 flex flex-wrap items-center gap-1.5 border-t border-white/10 pt-3">
                     <span className="text-xs font-semibold text-[#94A3B8]">
                       İlgili Çözümler:
                     </span>
@@ -194,7 +194,7 @@ export function SectorsAndPartnershipsSection() {
                       <Link
                         key={prod.href}
                         href={prod.href}
-                        className="inline-flex items-center gap-1.5 whitespace-nowrap rounded-lg border border-white/10 bg-[#181D24] px-3 py-1.5 text-xs font-semibold text-white transition-colors hover:border-[#F59E0B] hover:text-[#F59E0B]"
+                        className="inline-flex items-center gap-1.5 whitespace-nowrap rounded-lg border border-white/10 bg-[#181D24] px-2.5 py-1 text-xs font-semibold text-white transition-colors hover:border-[#F59E0B] hover:text-[#F59E0B]"
                       >
                         <span
                           className="h-2 w-2 rounded-full"
