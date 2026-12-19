@@ -25,6 +25,8 @@ export const COMPANY_CONTACT = {
   email: "info@nevdijital.com",
   phoneDisplay: "+90 543 361 92 39",
   phoneHref: "tel:+905433619239",
+  whatsappHref: "https://wa.me/905433619239",
+  shortAddress: "Batışehir Sitesi, K2 Rezidans Kat: 1, Bağcılar / İstanbul",
   address:
     "Batışehir Sitesi, Batışehir Caddesi, K2 Rezidans Kat: 1, Bağcılar / İstanbul",
   city: "İstanbul",
@@ -42,7 +44,7 @@ export const PRODUCT_SUMMARIES: ProductSummary[] = [
     heroBadge: "Risk Koruması Aktif",
     heroBenefit: "Harcama öncesi 1–2 iş gününde senaryo ve bütçe doğrulaması",
     summary:
-      "Kampanya, yeni ürün, fiyat ve ihracat kararlarınızı gerçek sermaye harcamadan önce 1–2 iş gününde test edin. Riskleri bütçe yanmadan görün ve kararlarınızı güvenceye alın.",
+      "Yeni ürün, fiyat, reklam veya ihracat kararınızı bütçe harcamadan 1–2 iş gününde test edin. Riskli senaryoları önceden görün, kaynak israfını durdurun.",
     bullets: [
       "Harcama öncesi senaryo ve risk testi",
       "Reklam israfını önleyen erken uyarı",
@@ -55,8 +57,8 @@ export const PRODUCT_SUMMARIES: ProductSummary[] = [
     cardImage: "/images/Screenshot_3.jpg",
     cardImageAlt: "NevOasis Stratejik Karar Mimarisi değerlendirme ekranı",
     accentColor: "#F59E0B",
-    accentTextColor: "#B45309",
-    softBgColor: "#FFFBEB",
+    accentTextColor: "#92400E",
+    softBgColor: "#FEF3C7",
     softBorderColor: "#FDE68A",
   },
   {
@@ -67,9 +69,10 @@ export const PRODUCT_SUMMARIES: ProductSummary[] = [
     navDescription:
       "Marka kurallarınıza sadık içerik üretimi ve tek merkezden mesaj yönetimi.",
     heroBadge: "Tek Tık Onay",
-    heroBenefit: "Çoklu kanal yayın takvimi, SEO ve marka koruma kalkanı",
+    heroBenefit:
+      "Marka kalkanıyla çoklu kanal yayın takvimi, SEO ve gelen kutusu",
     summary:
-      "Marka kurallarınıza sadık kalarak metin, görsel, kısa video ve SEO içeriklerinizi sıfırdan üretin. Sosyal medya kanallarınızı, web sitenizi ve müşteri mesajlarınızı tek merkezden yönetin.",
+      "Marka dilinize ve yasaklı kelime kalkanına sadık kalarak metin, görsel ve SEO içerikleri üretin. İster tam otopilot, ister telefondan tek tık onay ile tüm kanalları tek merkezden yönetin.",
     bullets: [
       "Marka kuralları ve yasaklı kelime kalkanı",
       "Yapay zekâ sınıflandırmalı tek gelen kutusu",
@@ -82,8 +85,8 @@ export const PRODUCT_SUMMARIES: ProductSummary[] = [
     cardImage: "/images/Screenshot_25.jpg",
     cardImageAlt: "NevPilot Sosyal Medya Yönetim Otomasyonu arayüzü",
     accentColor: "#1C8BF2",
-    accentTextColor: "#0369A1",
-    softBgColor: "#EFF6FF",
+    accentTextColor: "#1E40AF",
+    softBgColor: "#DBEAFE",
     softBorderColor: "#BFDBFE",
   },
   {
@@ -94,12 +97,13 @@ export const PRODUCT_SUMMARIES: ProductSummary[] = [
     navDescription:
       "Pazaryeri mağazaları, canlı stok, ayrı TL/USD kasalar ve ekip takibi tek ekranda.",
     heroBadge: "Canlı Senkron",
-    heroBenefit: "Pazaryeri siparişleri, canlı stok ve ayrı TL / USD kasalar",
+    heroBenefit:
+      "Pazaryeri siparişleri, anlık stok düşümü ve ayrı TL / USD kasalar",
     summary:
-      "E-ticaret siteniz, pazaryeri mağazalarınız, ayrı TL ve USD ihracat kasalarınız, canlı stok ve ekip görevleriniz tek yönetici ekranında birleşsin.",
+      "Trendyol, ÇiçekSepeti, Amazon ve kendi sitenizden gelen siparişleri tek ekranda toplayın. Otomatik stok düşümü ve birbirine karışmayan ayrı TL / USD kasaları ile operasyonu hatasız yürütün.",
     bullets: [
       "Trendyol, ÇiçekSepeti ve Amazon bağlantısı",
-      "Birbirine karışmayan TL ve USD kasa takibi",
+      "Birbirine karışmayan ayrı TL ve USD kasa takibi",
       "Otomatik stok düşümü, müşteri takibi ve görev panosu",
     ],
     ctaLabel: "NevCore'u İncele",
@@ -109,8 +113,8 @@ export const PRODUCT_SUMMARIES: ProductSummary[] = [
     cardImage: "/images/Screenshot_21.jpg",
     cardImageAlt: "NevCore Operasyon ve Entegrasyon Yönetimi paneli",
     accentColor: "#10B981",
-    accentTextColor: "#047857",
-    softBgColor: "#ECFDF5",
+    accentTextColor: "#065F46",
+    softBgColor: "#D1FAE5",
     softBorderColor: "#A7F3D0",
   },
 ];

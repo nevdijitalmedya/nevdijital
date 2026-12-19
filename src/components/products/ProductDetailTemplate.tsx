@@ -54,12 +54,12 @@ export function ProductDetailTemplate({ config }: { config: ProductPageConfig })
   const otherProducts = PRODUCT_SUMMARIES.filter((p) => p.id !== config.id);
 
   return (
-    <div className="flex min-h-screen flex-col bg-white text-[#0F172A]">
+    <div className="flex min-h-screen flex-col bg-[#F8F9FB] text-[#181D24]">
       <Navbar />
 
       <main className="flex-1">
         {/* Product Hero */}
-        <section className="relative overflow-hidden border-b border-[#E2E8F0] bg-white pt-10 pb-16 sm:pt-14 sm:pb-20 lg:pt-16 lg:pb-24">
+        <section className="relative overflow-hidden border-b border-[#CBD5E1] bg-[#F8F9FB] pt-10 pb-16 sm:pt-14 sm:pb-20 lg:pt-16 lg:pb-24">
           <div
             aria-hidden="true"
             className="dot-matrix-light pointer-events-none absolute inset-0"
@@ -112,7 +112,7 @@ export function ProductDetailTemplate({ config }: { config: ProductPageConfig })
                 <div className="mt-8 flex flex-wrap items-center gap-3.5">
                   <Link
                     href="#iletisim"
-                    className="inline-flex items-center gap-2 whitespace-nowrap rounded-xl bg-[#0F172A] px-6 py-3.5 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-[#1E293B]"
+                    className="inline-flex items-center gap-2 whitespace-nowrap rounded-xl bg-[#1C8BF2] px-6 py-3.5 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-[#1474CF]"
                   >
                     <span>Ücretsiz Canlı Demo Planlayın</span>
                     <ArrowRight className="h-4 w-4" />
@@ -120,7 +120,7 @@ export function ProductDetailTemplate({ config }: { config: ProductPageConfig })
 
                   <Link
                     href="#ozellikler"
-                    className="inline-flex items-center gap-2 whitespace-nowrap rounded-xl border border-[#CBD5E1] bg-white px-6 py-3.5 text-sm font-semibold text-[#0F172A] transition-colors hover:bg-[#F8FAFC]"
+                    className="inline-flex items-center gap-2 whitespace-nowrap rounded-xl border border-[#1E242B] bg-transparent px-6 py-3.5 text-sm font-semibold text-[#181D24] transition-colors hover:bg-[#ECEFF4]"
                   >
                     <span>Özellikleri İncele</span>
                   </Link>

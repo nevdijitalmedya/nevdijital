@@ -59,7 +59,7 @@ const GOVERNANCE_STRIP = [
   },
   {
     icon: Activity,
-    accent: "#38BDF8",
+    accent: "#1C8BF2",
     title: "7/24 İzleme & Bakım",
     description:
       "Düzenli güvenlik denetimleri ve hız optimizasyonu ile kesintisiz altyapı.",
@@ -77,14 +77,14 @@ export function WhyNevSection() {
   return (
     <section
       id="neden-nev"
-      className="scroll-mt-24 border-b border-[#CBD5E1] bg-white py-16 lg:py-20"
+      className="scroll-mt-24 border-b border-[#CBD5E1] bg-[#F8F9FB] py-16 lg:py-20"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal className="max-w-3xl">
-          <h2 className="font-display text-2xl font-extrabold text-[#0F172A] sm:text-3xl lg:text-4xl">
+          <h2 className="font-display text-2xl font-extrabold text-[#181D24] sm:text-3xl lg:text-4xl">
             Neden NEV Dijital?
           </h2>
-          <p className="mt-3 text-base leading-relaxed text-[#334155]">
+          <p className="mt-3 text-base leading-relaxed text-[#47515E]">
             Kurumsal olmayan, bakımsız bırakılan ve muhatabı bulunmayan teknik
             kurulumlar yerine; güvenliği, sürekliliği ve iş sonucunu garanti
             altına alan mühendislik disipliniyle çalışıyoruz.
@@ -93,26 +93,28 @@ export function WhyNevSection() {
 
         {/* Responsive Comparison Table */}
         <Reveal delay={0.08} className="mt-9">
-          <div className="overflow-hidden rounded-2xl border border-[#CBD5E1] bg-[#EEF2F6] shadow-sm">
-            {/* Desktop Table Header */}
-            <div className="hidden grid-cols-12 border-b border-[#CBD5E1] bg-[#E2E8F0] px-6 py-3.5 text-xs font-bold tracking-[0.08em] uppercase md:grid">
-              <div className="col-span-3 text-[#0F172A]">KRİTER</div>
-              <div className="col-span-4 text-[#991B1B]">
+          <div className="overflow-hidden rounded-2xl border border-[#CBD5E1] bg-white shadow-sm">
+            {/* Dark Anthracite Table Header */}
+            <div className="hidden grid-cols-12 border-b border-[#CBD5E1] bg-[#1E242B] px-6 py-3.5 text-xs font-bold tracking-[0.08em] text-white uppercase md:grid">
+              <div className="col-span-3">KRİTER</div>
+              <div className="col-span-4 text-[#FCA5A5]">
                 KURUMSAL OLMAYAN &amp; DAĞINIK ÇÖZÜMLER
               </div>
-              <div className="col-span-5 text-[#065F46]">
+              <div className="col-span-5 text-[#93C5FD]">
                 NEV DİJİTAL MÜHENDİSLİK DİSİPLİNİ
               </div>
             </div>
 
             <div className="divide-y divide-[#CBD5E1]">
-              {COMPARISON_ROWS.map((row) => (
+              {COMPARISON_ROWS.map((row, idx) => (
                 <div
                   key={row.criterion}
-                  className="grid grid-cols-1 gap-4 px-5 py-4 transition-colors hover:bg-white/60 md:grid-cols-12 md:items-center md:gap-6 md:px-6"
+                  className={`grid grid-cols-1 gap-4 px-5 py-4 md:grid-cols-12 md:items-center md:gap-6 md:px-6 ${
+                    idx % 2 === 0 ? "bg-[#F8F9FB]" : "bg-[#ECEFF4]"
+                  }`}
                 >
                   <div className="md:col-span-3">
-                    <span className="font-display text-sm font-bold text-[#0F172A]">
+                    <span className="font-display text-sm font-bold text-[#181D24]">
                       {row.criterion}
                     </span>
                   </div>
@@ -121,18 +123,18 @@ export function WhyNevSection() {
                     <span className="mb-1.5 block text-[11px] font-bold tracking-wider text-[#991B1B] uppercase md:hidden">
                       Kurumsal Olmayan &amp; Dağınık Çözümler
                     </span>
-                    <div className="flex items-start gap-2.5 text-sm leading-relaxed text-[#334155]">
+                    <div className="flex items-start gap-2.5 text-sm leading-relaxed text-[#47515E]">
                       <XCircle className="mt-0.5 h-4 w-4 shrink-0 text-[#DC2626]" />
                       <span>{row.oldWay}</span>
                     </div>
                   </div>
 
                   <div className="md:col-span-5">
-                    <span className="mb-1.5 block text-[11px] font-bold tracking-wider text-[#065F46] uppercase md:hidden">
+                    <span className="mb-1.5 block text-[11px] font-bold tracking-wider text-[#1E40AF] uppercase md:hidden">
                       NEV Dijital Mühendislik Disiplini
                     </span>
-                    <div className="flex items-start gap-2.5 rounded-xl border border-[#A7F3D0] bg-[#ECFDF5] px-3.5 py-2.5 text-sm leading-relaxed font-medium text-[#0F172A]">
-                      <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#059669]" />
+                    <div className="flex items-start gap-2.5 rounded-xl border border-[#BFDBFE] bg-[#EFF6FF] px-3.5 py-2.5 text-sm leading-relaxed font-medium text-[#181D24]">
+                      <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#10B981]" />
                       <span>{row.nevWay}</span>
                     </div>
                   </div>
@@ -150,14 +152,14 @@ export function WhyNevSection() {
               <StaggerItem key={card.title} className="min-w-0">
                 <div className="toned-card flex h-full flex-col rounded-xl p-4">
                   <div className="flex items-center gap-3">
-                    <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#0F172A] text-white">
+                    <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#1E242B] text-white">
                       <Icon className="h-4 w-4" style={{ color: card.accent }} />
                     </span>
-                    <h3 className="font-display text-sm font-bold text-[#0F172A]">
+                    <h3 className="font-display text-sm font-bold text-[#181D24]">
                       {card.title}
                     </h3>
                   </div>
-                  <p className="mt-2.5 text-xs leading-relaxed text-[#334155]">
+                  <p className="mt-2.5 text-xs leading-relaxed text-[#47515E]">
                     {card.description}
                   </p>
                 </div>

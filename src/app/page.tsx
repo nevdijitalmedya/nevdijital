@@ -2,6 +2,7 @@ import React from "react";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { HeroSection } from "@/components/home/HeroSection";
+import { CompatiblePlatformsSection } from "@/components/home/CompatiblePlatformsSection";
 import { ProcessSection } from "@/components/home/ProcessSection";
 import { TransformationSection } from "@/components/home/TransformationSection";
 import { ProductsSection } from "@/components/home/ProductsSection";
@@ -15,6 +16,7 @@ export default function HomePage() {
       <Navbar />
       <main className="flex-1">
         <HeroSection />
+        <CompatiblePlatformsSection />
         <ProcessSection />
         <TransformationSection />
         <ProductsSection />
@@ -26,4 +28,3 @@ export default function HomePage() {
     </div>
   );
 }
-

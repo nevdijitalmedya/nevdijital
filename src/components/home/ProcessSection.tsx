@@ -8,7 +8,7 @@ const PROCESS_STEPS = [
   {
     code: "01 / Bağlıyoruz",
     description:
-      "Farklı ekranlarda ve Excel dosyalarında dağınık duran satış, muhasebe ve stok verilerinizi KVKK uyumlu tek merkezde topluyoruz.",
+      "Excel tablolarında ve farklı ekranlarda dağınık duran sipariş, muhasebe ve stok verilerinizi KVKK uyumlu tek merkezde topluyoruz.",
     image: "/images/business3.jpg",
     imageAlt: "Farklı sistemlerin tek merkezde birleştirilmesi",
     imagePosition: "object-center",
@@ -18,7 +18,7 @@ const PROCESS_STEPS = [
   {
     code: "02 / Otomatikleştiriyoruz",
     description:
-      "Elle yapılan veri girişi, içerik üretimi, mesaj takibi ve raporlama süreçlerini güvenli otomasyonlara devrediyoruz.",
+      "Sipariş girişi, stok güncelleme, içerik üretimi ve günlük raporlama işlerini otomatikleştiriyoruz; siz onaylarsınız, gerisini sistem yürütür.",
     image: "/images/business4.jpg",
     imageAlt: "İş süreçlerinin güvenli otomasyonlara devredilmesi",
     imagePosition: "object-top",
@@ -28,7 +28,7 @@ const PROCESS_STEPS = [
   {
     code: "03 / Öngörüyoruz",
     description:
-      "Yeni ürün, reklam ve ihracat kararlarınızı önceden test ediyor; tüm altyapınızı kesintisiz çalışma güvencesiyle koruyoruz.",
+      "Yeni ürün, kampanya veya ihracat bütçesini harcamadan önce 1–2 iş gününde test ediyor; tüm altyapınızı 7/24 izleme güvencesiyle koruyoruz.",
     image: "/images/business5.jpg",
     imageAlt: "Kararların önceden test edilmesi ve altyapı sürekliliği",
     imagePosition: "object-center",
@@ -39,10 +39,10 @@ const PROCESS_STEPS = [
 
 export function ProcessSection() {
   return (
-    <section className="border-b border-[#CBD5E1] bg-white py-16 lg:py-20">
+    <section className="border-b border-[#CBD5E1] bg-[#F8F9FB] py-16 lg:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal className="max-w-3xl">
-          <h2 className="font-display text-2xl font-extrabold text-[#0F172A] sm:text-3xl lg:text-4xl">
+          <h2 className="font-display text-2xl font-extrabold text-[#181D24] sm:text-3xl lg:text-4xl">
             İşletmenizi 3 Adımda Tek Merkeze Taşıyoruz.
           </h2>
         </Reveal>
@@ -53,7 +53,7 @@ export function ProcessSection() {
             return (
               <StaggerItem key={step.code} className="min-w-0">
                 <article className="toned-card flex h-full flex-col overflow-hidden rounded-2xl">
-                  <div className="relative aspect-[16/10] w-full overflow-hidden border-b border-[#CBD5E1] bg-[#E2E8F0]">
+                  <div className="relative aspect-[16/10] w-full overflow-hidden border-b border-[#CBD5E1] bg-[#E6E9EF]">
                     <img
                       src={step.image}
                       alt={step.imageAlt}
@@ -63,17 +63,15 @@ export function ProcessSection() {
 
                   <div className="flex flex-1 flex-col p-5 sm:p-6">
                     <div className="flex items-center justify-between gap-3">
-                      <h3 className="font-display text-lg font-bold text-[#0F172A]">
+                      <h3 className="font-display text-lg font-bold text-[#181D24]">
                         {step.code}
                       </h3>
-                      <span
-                        className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#0F172A] text-white"
-                      >
+                      <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#1E242B] text-white">
                         <Icon className="h-4 w-4" style={{ color: step.accent }} />
                       </span>
                     </div>
 
-                    <p className="mt-3 text-sm leading-relaxed text-[#334155]">
+                    <p className="mt-3 text-sm leading-relaxed text-[#47515E]">
                       {step.description}
                     </p>
                   </div>

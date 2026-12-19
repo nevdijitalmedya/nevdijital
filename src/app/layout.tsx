@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     locale: "tr_TR",
     url: "https://nevdijital.com",
     siteName: "NEV Dijital",
-    title: "NEV Dijital | Dağınık Sistemleri Birleştirin, Güvenle Büyüyün",
+    title: "NEV Dijital | Mevcut Sistemlerinizi Tek Merkezde Birleştirin",
     description:
       "Kurumsal dijital dönüşüm, özel yazılım, sistem denetimi ve NevOasis, NevPilot, NevCore B2B yazılım çözümleri.",
   },
@@ -59,7 +59,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#FFFFFF",
+  themeColor: "#E6E9EF",
   width: "device-width",
   initialScale: 1,
 };

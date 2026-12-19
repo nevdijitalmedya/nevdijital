@@ -81,7 +81,7 @@ const SECTORS: SectorItem[] = [
     id: "startuplar",
     label: "Startuplar & Ar-Ge Merkezleri",
     icon: Rocket,
-    accent: "#0F172A",
+    accent: "#1E242B",
     summary:
       "Hızlı doğrulama, ölçeklenebilir özel yazılım mimarisi ve KVKK uyumlu kapalı devre veri altyapısı.",
     highlights: [
@@ -96,6 +96,27 @@ const SECTORS: SectorItem[] = [
   },
 ];
 
+const APPLICATION_SCENARIOS = [
+  {
+    title: "İhracatçı Üretici",
+    description:
+      "Yeni pazar girişi öncesi 48 saatte risk doğrulaması ve 7/24 dinamik iskontolu bayi sipariş portalı.",
+    accent: "#F59E0B",
+  },
+  {
+    title: "Çoklu Kanal E-Ticaret",
+    description:
+      "Pazaryeri siparişi düştüğü an otomatik stok senkronu ve birbirine karışmayan TL / USD kasa takibi.",
+    accent: "#10B981",
+  },
+  {
+    title: "Kurumsal Marka Ekibi",
+    description:
+      "Marka kuralları kalkanıyla telefondan tek tık onaylı çoklu kanal yayın ve gelen kutusu yönetimi.",
+    accent: "#1C8BF2",
+  },
+];
+
 export function SectorsAndPartnershipsSection() {
   const [activeId, setActiveId] = useState<string>(SECTORS[0].id);
   const activeSector =
@@ -105,11 +126,11 @@ export function SectorsAndPartnershipsSection() {
   return (
     <section
       id="sektorler"
-      className="scroll-mt-24 border-b border-[#CBD5E1] bg-[#F8FAFC] py-16 lg:py-20"
+      className="scroll-mt-24 border-b border-[#CBD5E1] bg-white py-16 lg:py-20"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal className="max-w-3xl">
-          <h2 className="font-display text-2xl font-extrabold text-[#0F172A] sm:text-3xl lg:text-4xl">
+          <h2 className="font-display text-2xl font-extrabold text-[#181D24] sm:text-3xl lg:text-4xl">
             Her Sektörün İşleyişine Uygun Çözümler.
           </h2>
         </Reveal>
@@ -134,8 +155,8 @@ export function SectorsAndPartnershipsSection() {
                   onClick={() => setActiveId(sector.id)}
                   className={`relative flex items-center gap-3 rounded-xl border px-4 py-3.5 text-left text-sm font-semibold transition-all ${
                     isSelected
-                      ? "border-[#0F172A] bg-[#0F172A] text-white shadow-sm"
-                      : "border-[#CBD5E1] bg-[#EEF2F6] text-[#334155] hover:border-[#94A3B8] hover:text-[#0F172A]"
+                      ? "border-[#1E242B] bg-[#1E242B] text-white shadow-sm"
+                      : "border-[#CBD5E1] bg-[#ECEFF4] text-[#181D24] hover:border-[#94A3B8]"
                   }`}
                 >
                   <span
@@ -143,7 +164,7 @@ export function SectorsAndPartnershipsSection() {
                     style={{
                       backgroundColor: isSelected
                         ? "rgba(255,255,255,0.12)"
-                        : "#FFFFFF",
+                        : "#F8F9FB",
                       color: isSelected ? "#FFFFFF" : sector.accent,
                     }}
                   >
@@ -158,7 +179,7 @@ export function SectorsAndPartnershipsSection() {
           <div
             id={`sector-panel-${activeSector.id}`}
             role="tabpanel"
-            className="mt-5 overflow-hidden rounded-2xl border border-[#CBD5E1] bg-[#EEF2F6] p-6 shadow-sm sm:p-8"
+            className="mt-5 overflow-hidden rounded-2xl border border-[#CBD5E1] bg-[#ECEFF4] p-6 shadow-sm sm:p-8"
           >
             <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12">
               <div className="min-w-0 lg:col-span-7">
@@ -170,12 +191,12 @@ export function SectorsAndPartnershipsSection() {
                     exit={{ opacity: 0, y: -6 }}
                     transition={{ duration: 0.22, ease: "easeOut" }}
                   >
-                    <div className="inline-flex items-center gap-2 rounded-full border border-[#CBD5E1] bg-white px-3 py-1 text-xs font-semibold text-[#0F172A]">
+                    <div className="inline-flex items-center gap-2 rounded-full border border-[#CBD5E1] bg-[#F8F9FB] px-3 py-1 text-xs font-semibold text-[#181D24]">
                       <ActiveIcon className="h-3.5 w-3.5 text-[#1C8BF2]" />
                       <span>{activeSector.label}</span>
                     </div>
 
-                    <h3 className="mt-4 font-display text-xl font-bold text-[#0F172A] sm:text-2xl">
+                    <h3 className="mt-4 font-display text-xl font-bold text-[#181D24] sm:text-2xl">
                       {activeSector.summary}
                     </h3>
 
@@ -183,7 +204,7 @@ export function SectorsAndPartnershipsSection() {
                       {activeSector.highlights.map((item) => (
                         <li
                           key={item}
-                          className="flex items-start gap-3 text-sm leading-relaxed text-[#334155]"
+                          className="flex items-start gap-3 text-sm leading-relaxed text-[#47515E]"
                         >
                           <CheckCircle2
                             className="mt-0.5 h-4 w-4 shrink-0"
@@ -195,21 +216,21 @@ export function SectorsAndPartnershipsSection() {
                     </ul>
 
                     <div className="mt-6 flex flex-wrap items-center gap-2.5 border-t border-[#CBD5E1] pt-5">
-                      <span className="text-xs font-semibold text-[#334155]">
+                      <span className="text-xs font-semibold text-[#47515E]">
                         İlgili Çözümler:
                       </span>
                       {activeSector.recommendedProducts.map((prod) => (
                         <Link
                           key={prod.href}
                           href={prod.href}
-                          className="inline-flex items-center gap-1.5 whitespace-nowrap rounded-lg border border-[#CBD5E1] bg-white px-3 py-1.5 text-xs font-semibold text-[#0F172A] transition-colors hover:border-[#0F172A]"
+                          className="inline-flex items-center gap-1.5 whitespace-nowrap rounded-lg border border-[#CBD5E1] bg-[#F8F9FB] px-3 py-1.5 text-xs font-semibold text-[#181D24] transition-colors hover:border-[#1C8BF2] hover:text-[#1C8BF2]"
                         >
                           <span
                             className="h-2 w-2 rounded-full"
                             style={{ backgroundColor: prod.color }}
                           />
                           <span>{prod.name}</span>
-                          <ArrowRight className="h-3 w-3 text-[#334155]" />
+                          <ArrowRight className="h-3 w-3 text-[#47515E]" />
                         </Link>
                       ))}
                     </div>
@@ -219,7 +240,7 @@ export function SectorsAndPartnershipsSection() {
 
               {/* Right Column: Vertical Portrait Sector Image */}
               <div className="min-w-0 lg:col-span-5">
-                <div className="overflow-hidden rounded-2xl border border-[#CBD5E1] bg-white shadow-sm">
+                <div className="overflow-hidden rounded-2xl border border-[#CBD5E1] bg-[#F8F9FB] shadow-sm">
                   <img
                     src="/images/Screenshot_14.jpg"
                     alt="Kurumsal sektör çözümleri ve strateji analizi"
@@ -231,17 +252,37 @@ export function SectorsAndPartnershipsSection() {
           </div>
         </div>
 
-        {/* Strategic Dark Band #2: Kurumsal İş Birliği Kutusu (#0B1120) */}
+        {/* Mini Strip: Örnek Uygulama Senaryoları */}
+        <Reveal delay={0.08} className="mt-8">
+          <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
+            {APPLICATION_SCENARIOS.map((scenario) => (
+              <div
+                key={scenario.title}
+                style={{ borderTopColor: scenario.accent }}
+                className="toned-card rounded-2xl border-t-[3px] p-5"
+              >
+                <p className="font-display text-sm font-bold text-[#181D24]">
+                  {scenario.title}
+                </p>
+                <p className="mt-2 text-xs leading-relaxed text-[#47515E] sm:text-sm">
+                  {scenario.description}
+                </p>
+              </div>
+            ))}
+          </div>
+        </Reveal>
+
+        {/* Strategic Dark Band #2: Kurumsal İş Birliği Kutusu (#1E242B) */}
         <Reveal delay={0.1} className="mt-10">
           <div
             id="is-birlikleri"
-            className="scroll-mt-24 relative overflow-hidden rounded-3xl border border-white/10 bg-[#0B1120] p-7 text-white shadow-xl shadow-slate-900/15 sm:p-10"
+            className="scroll-mt-24 relative overflow-hidden rounded-3xl border border-white/10 bg-[#1E242B] p-7 text-white shadow-xl shadow-slate-900/15 sm:p-10"
           >
             <div className="dot-matrix-dark pointer-events-none absolute inset-0 opacity-80" />
 
             <div className="relative grid grid-cols-1 items-center gap-8 lg:grid-cols-12">
               <div className="min-w-0 lg:col-span-8">
-                <div className="inline-flex items-center gap-2 rounded-full border border-[#10B981]/35 bg-[#10B981]/15 px-3.5 py-1 text-[11px] font-semibold tracking-[0.12em] text-[#34D399] uppercase">
+                <div className="inline-flex items-center gap-2 rounded-full bg-[#F59E0B] px-3.5 py-1 text-[11px] font-bold tracking-[0.1em] text-[#181D24] uppercase">
                   <Handshake className="h-3.5 w-3.5" />
                   <span>KURUMSAL İŞ BİRLİĞİ PROGRAMI</span>
                 </div>
@@ -262,9 +303,9 @@ export function SectorsAndPartnershipsSection() {
               </div>
 
               <div className="flex flex-col items-start gap-4 lg:col-span-4 lg:items-end">
-                <div className="w-full rounded-2xl border border-white/15 bg-[#111A2E] p-4 lg:max-w-xs">
+                <div className="w-full rounded-2xl border border-white/15 bg-[#2B333E] p-4 lg:max-w-xs">
                   <div className="flex items-center gap-2.5 text-xs font-semibold text-white">
-                    <Building2 className="h-4 w-4 text-[#10B981]" />
+                    <Building2 className="h-4 w-4 text-[#F59E0B]" />
                     <span>Protokol Öncesi Ücretsiz Örnek</span>
                   </div>
                   <p className="mt-1.5 text-xs leading-relaxed text-[#CBD5E1]">
@@ -285,10 +326,10 @@ export function SectorsAndPartnershipsSection() {
                       );
                     }
                   }}
-                  className="inline-flex w-full items-center justify-center gap-2 whitespace-nowrap rounded-xl bg-white px-5 py-3.5 text-sm font-semibold text-[#0F172A] shadow-sm transition-colors hover:bg-[#F8FAFC] lg:w-auto"
+                  className="inline-flex w-full items-center justify-center gap-2 whitespace-nowrap rounded-xl bg-[#F59E0B] px-5 py-3.5 text-sm font-bold text-[#181D24] shadow-sm transition-colors hover:bg-[#D97706] lg:w-auto"
                 >
                   <span>Kurumsal İş Birliği Görüşmesi Planlayın</span>
-                  <ArrowRight className="h-4 w-4 text-[#10B981]" />
+                  <ArrowRight className="h-4 w-4" />
                 </Link>
               </div>
             </div>

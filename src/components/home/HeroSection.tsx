@@ -29,13 +29,13 @@ const TRUST_BADGES = [
   },
   {
     icon: Layers,
-    label: "Mevcut Sistemlerle Uyum",
+    label: "Mevcut Programlarla Tam Uyum",
   },
 ];
 
 export function HeroSection() {
   return (
-    <section className="relative overflow-hidden border-b border-[#CBD5E1] bg-[#F8FAFC] pt-12 pb-16 sm:pt-16 sm:pb-20 lg:pt-20 lg:pb-24">
+    <section className="relative overflow-hidden border-b border-[#CBD5E1] bg-[#F8F9FB] pt-12 pb-14 sm:pt-16 sm:pb-16 lg:pt-20 lg:pb-20">
       {/* Subtle Dot-Matrix, Data-Flow Lines & Soft Radial Wash */}
       <div
         aria-hidden="true"
@@ -43,7 +43,7 @@ export function HeroSection() {
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_75%_60%_at_75%_18%,rgba(28,139,242,0.065),transparent_65%),radial-gradient(ellipse_55%_45%_at_18%_82%,rgba(16,185,129,0.045),transparent_65%)]"
+        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_75%_60%_at_75%_18%,rgba(28,139,242,0.06),transparent_65%),radial-gradient(ellipse_55%_45%_at_18%_82%,rgba(245,158,11,0.04),transparent_65%)]"
       />
       <svg
         aria-hidden="true"
@@ -54,7 +54,7 @@ export function HeroSection() {
       >
         <path
           d="M-60 520C280 420 520 260 880 300C1140 328 1310 210 1500 140"
-          stroke="#0F172A"
+          stroke="#1E242B"
           strokeWidth="1.5"
         />
         <path
@@ -67,17 +67,17 @@ export function HeroSection() {
 
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-10">
-          {/* Left Copy Column (Zero eyebrow) */}
+          {/* Left Copy Column */}
           <div className="min-w-0 lg:col-span-6">
             <motion.h1
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
-              className="font-display text-3xl leading-[1.12] font-extrabold tracking-tight text-[#0F172A] sm:text-4xl lg:text-[2.85rem] xl:text-[3.15rem]"
+              className="font-display text-3xl leading-[1.12] font-extrabold tracking-tight text-[#181D24] sm:text-4xl lg:text-[2.75rem] xl:text-[3.05rem]"
             >
-              Dağınık Sistemleri Birleştirin.{" "}
+              Mevcut Sistemlerinizi Tek Merkezde Birleştirin.{" "}
               <span className="text-[#1C8BF2]">
-                Riskleri Önceden Görün, Güvenle Büyüyün.
+                Onay Sizde, İş Yükü Sistemde.
               </span>
             </motion.h1>
 
@@ -89,11 +89,12 @@ export function HeroSection() {
                 delay: 0.08,
                 ease: [0.22, 1, 0.36, 1],
               }}
-              className="mt-6 max-w-xl text-base leading-relaxed text-[#334155] sm:text-lg"
+              className="mt-6 max-w-xl text-base leading-relaxed text-[#47515E] sm:text-lg"
             >
-              Mevcut muhasebe, satış ve operasyon programlarınızı birbirine
-              bağlıyor; tekrar eden işleri otomatikleştiriyor, arkasında gerçek
-              teknik sorumluluk duran kurumsal yazılımlar geliştiriyoruz.
+              Muhasebe, stok, e-ticaret ve satış programlarınızı değiştirmeden
+              birbirine bağlıyoruz. Tekrar eden işleri güvenli otomasyonlara
+              devrediyor, harcama öncesi kararlarınızı test ediyor ve arkasında
+              gerçek teknik muhatap duran yazılımlar kuruyoruz.
             </motion.p>
 
             <motion.div
@@ -108,22 +109,22 @@ export function HeroSection() {
             >
               <Link
                 href="#iletisim"
-                className="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl bg-[#0F172A] px-6 py-3.5 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-[#1E293B]"
+                className="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl bg-[#1C8BF2] px-6 py-3.5 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-[#1474CF]"
               >
-                <span>Ücretsiz Demo Planlayın</span>
+                <span>Ücretsiz Canlı Demo Alın</span>
                 <ArrowRight className="h-4 w-4" />
               </Link>
               <Link
                 href="#urunler"
-                className="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-[#CBD5E1] bg-[#EEF2F6] px-6 py-3.5 text-sm font-semibold text-[#0F172A] transition-colors hover:bg-[#E2E8F0]"
+                className="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-[#1E242B] bg-transparent px-6 py-3.5 text-sm font-semibold text-[#181D24] transition-colors hover:bg-[#ECEFF4]"
               >
                 <span>Ürünlerimizi İnceleyin</span>
-                <ArrowDown className="h-4 w-4 text-[#334155]" />
+                <ArrowDown className="h-4 w-4 text-[#47515E]" />
               </Link>
             </motion.div>
           </div>
 
-          {/* Right Column: 3 Compact Toned Cards with Enlarged Product Icons (64-76px) */}
+          {/* Right Column: 3 Compact Product Cards */}
           <div className="min-w-0 lg:col-span-6">
             <motion.div
               initial={{ opacity: 0, y: 18 }}
@@ -140,7 +141,7 @@ export function HeroSection() {
                   key={product.id}
                   href={product.href}
                   style={{ borderLeftColor: product.accentColor }}
-                  className="toned-card group block rounded-2xl border-l-4 p-4 sm:p-5"
+                  className="toned-card group block rounded-2xl border-l-[3px] p-4 sm:p-5"
                 >
                   <div className="flex flex-wrap items-center justify-between gap-3">
                     <div className="flex items-center gap-3.5">
@@ -162,10 +163,10 @@ export function HeroSection() {
                         />
                       </span>
                       <div>
-                        <p className="font-display text-base font-bold text-[#0F172A] transition-colors group-hover:text-[#1C8BF2]">
+                        <p className="font-display text-base font-bold text-[#181D24] transition-colors group-hover:text-[#1C8BF2]">
                           {product.name}
                         </p>
-                        <p className="text-xs font-medium text-[#334155]">
+                        <p className="text-xs font-medium text-[#47515E]">
                           {product.subtitle}
                         </p>
                       </div>
@@ -187,7 +188,7 @@ export function HeroSection() {
                     </span>
                   </div>
 
-                  <p className="mt-3.5 border-t border-[#CBD5E1] pt-3 text-xs leading-relaxed text-[#334155] sm:text-sm">
+                  <p className="mt-3.5 border-t border-[#CBD5E1] pt-3 text-xs leading-relaxed text-[#47515E] sm:text-sm">
                     {product.heroBenefit}
                   </p>
                 </Link>
@@ -196,22 +197,22 @@ export function HeroSection() {
           </div>
         </div>
 
-        {/* Bottom Trust Strip: 4 Items Strictly Single-Line on Desktop */}
+        {/* Bottom Trust Strip: 4 Items Single-Line on Desktop */}
         <motion.div
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.22, ease: [0.22, 1, 0.36, 1] }}
-          className="mt-14 grid grid-cols-1 gap-3 border-t border-[#CBD5E1] pt-8 sm:grid-cols-2 lg:mt-16 lg:grid-cols-4"
+          className="mt-12 grid grid-cols-1 gap-3 border-t border-[#CBD5E1] pt-7 sm:grid-cols-2 lg:mt-14 lg:grid-cols-4"
         >
           {TRUST_BADGES.map(({ icon: Icon, label }) => (
             <div
               key={label}
-              className="flex items-center gap-3 rounded-xl border border-[#CBD5E1] bg-[#EEF2F6] px-4 py-3 shadow-2xs"
+              className="flex items-center gap-3 rounded-xl border border-[#CBD5E1] bg-[#ECEFF4] px-3.5 py-2.5 shadow-2xs"
             >
-              <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#0F172A] text-white">
+              <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#1E242B] text-white">
                 <Icon className="h-4 w-4" />
               </span>
-              <span className="whitespace-nowrap text-xs font-semibold text-[#0F172A] sm:text-[13px]">
+              <span className="whitespace-nowrap text-xs font-semibold text-[#181D24]">
                 {label}
               </span>
             </div>

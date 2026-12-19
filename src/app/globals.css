@@ -2,45 +2,33 @@
 @import "tailwindcss";
 
 :root {
-  /* Toned Light Enterprise Surfaces (Zero white-on-white) */
-  --bg-base: #f8fafc;
-  --bg-secondary: #eef2f6;
-  --bg-card: #eef2f6;
-  --bg-dark: #0b1120;
-  --bg-dark-nav: #0f172a;
-  --bg-dark-card: #111a2e;
+  /* NEV Brand Light Surfaces (%65) */
+  --bg-base: #f8f9fb;
+  --bg-secondary: #eceff4;
+  --bg-card: #eceff4;
+  --bg-nav: #e6e9ef;
+
+  /* Corporate Anthracite (%25) */
+  --bg-dark: #1e242b;
+  --bg-dark-elevated: #2b333e;
 
   /* Borders */
   --border-light: #cbd5e1;
   --border-light-strong: #94a3b8;
-  --border-dark: rgba(255, 255, 255, 0.12);
+  --border-dark: rgba(255, 255, 255, 0.14);
 
   /* High-Contrast Typography (WCAG AA+) */
-  --text-primary: #0f172a;
-  --text-secondary: #334155;
+  --text-primary: #181d24;
+  --text-secondary: #47515e;
   --text-dark-primary: #ffffff;
   --text-dark-secondary: #cbd5e1;
 
   /* Brand & Product Accents */
-  --accent-primary: #1c8bf2;
-  --accent-primary-hover: #1474cf;
-  --accent-navy: #0f172a;
-
-  /* Product Specific Accents */
-  --oasis-accent: #f59e0b;
-  --oasis-text: #b45309;
-  --oasis-soft: #fffbeb;
-  --oasis-border: #fde68a;
-
-  --pilot-accent: #1c8bf2;
-  --pilot-text: #0369a1;
-  --pilot-soft: #eff6ff;
-  --pilot-border: #bfdbfe;
-
-  --core-accent: #10b981;
-  --core-text: #047857;
-  --core-soft: #ecfdf5;
-  --core-border: #a7f3d0;
+  --accent-pilot: #1c8bf2;
+  --accent-pilot-hover: #1474cf;
+  --accent-oasis: #f59e0b;
+  --accent-oasis-hover: #d97706;
+  --accent-core: #10b981;
 }
 
 @theme inline {
@@ -48,7 +36,7 @@
   --color-subtle: var(--bg-secondary);
   --color-card: var(--bg-card);
   --color-darkband: var(--bg-dark);
-  --color-darkcard: var(--bg-dark-card);
+  --color-darkcard: var(--bg-dark-elevated);
 
   --color-ink: var(--text-primary);
   --color-ink-secondary: var(--text-secondary);
@@ -56,10 +44,10 @@
   --color-line: var(--border-light);
   --color-line-strong: var(--border-light-strong);
 
-  --color-brand-blue: var(--accent-primary);
-  --color-brand-oasis: var(--oasis-accent);
-  --color-brand-pilot: var(--pilot-accent);
-  --color-brand-core: var(--core-accent);
+  --color-brand-blue: var(--accent-pilot);
+  --color-brand-oasis: var(--accent-oasis);
+  --color-brand-pilot: var(--accent-pilot);
+  --color-brand-core: var(--accent-core);
 
   --font-display: var(--font-jakarta), system-ui, -apple-system, sans-serif;
   --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
@@ -93,10 +81,10 @@ h6 {
   overflow-wrap: anywhere;
 }
 
-/* Subtle dot-matrix technological texture (opacity ~0.05) */
+/* Subtle dot-matrix technological texture (opacity ~0.04-0.06) */
 .dot-matrix-light {
   background-image: radial-gradient(
-    rgba(15, 23, 42, 0.055) 1.15px,
+    rgba(24, 29, 36, 0.05) 1.15px,
     transparent 1.15px
   );
   background-size: 24px 24px;
@@ -110,11 +98,11 @@ h6 {
   background-size: 24px 24px;
 }
 
-/* Toned slate enterprise card (#EEF2F6 + #CBD5E1 border + subtle depth) */
+/* Toned light anthracite enterprise card (#ECEFF4 + #CBD5E1 border) */
 .toned-card {
   background-color: var(--bg-card);
   border: 1px solid var(--border-light);
-  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+  box-shadow: 0 1px 3px rgba(24, 29, 36, 0.06);
   transition:
     border-color 220ms ease,
     box-shadow 220ms ease,
@@ -123,12 +111,12 @@ h6 {
 
 .toned-card:hover {
   border-color: var(--border-light-strong);
-  box-shadow: 0 12px 28px -14px rgba(15, 23, 42, 0.14);
+  box-shadow: 0 12px 28px -14px rgba(24, 29, 36, 0.14);
 }
 
 /* Keyboard focus accessibility */
 :focus-visible {
-  outline: 2px solid var(--accent-primary);
+  outline: 2px solid var(--accent-pilot);
   outline-offset: 2px;
 }
 
