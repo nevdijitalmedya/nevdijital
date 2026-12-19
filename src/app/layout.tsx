@@ -59,7 +59,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#E6E9EF",
+  themeColor: "#161B22",
   width: "device-width",
   initialScale: 1,
 };
@@ -72,9 +72,9 @@ export default function RootLayout({
   return (
     <html
       lang="tr"
-      className={`${plusJakartaSans.variable} ${inter.variable}`}
+      className={`${plusJakartaSans.variable} ${inter.variable} dark`}
     >
-      <body className="min-h-screen bg-base text-ink selection:bg-brand-blue/15 selection:text-ink">
+      <body className="min-h-screen bg-[#161B22] text-white selection:bg-[#F59E0B]/25 selection:text-white">
         {children}
       </body>
     </html>

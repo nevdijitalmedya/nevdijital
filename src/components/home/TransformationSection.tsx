@@ -22,7 +22,7 @@ const BENTO_CARDS = [
     description:
       "Pazaryerinden sipariş düştüğü an stok tüm kanallarda güncellenir; fatura, cari ve depo kayıtları aynı veriyi iki kez girmeden otomatik işlenir.",
     icon: ArrowLeftRight,
-    accent: "#1C8BF2",
+    accent: "#38BDF8",
     tag: "Şifreli Çift Yönlü Akış",
   },
   {
@@ -46,7 +46,7 @@ const BENTO_CARDS = [
     description:
       "Kurduğumuz her sistem düzenli güvenlik güncellemeleri, KVKK veri gizliliği standartları ve 7/24 aktif izleme disipliniyle çalışır; işiniz yarıda kalmaz.",
     icon: ShieldCheck,
-    accent: "#1C8BF2",
+    accent: "#38BDF8",
     tag: "KVKK & 7/24 İzleme",
   },
 ];
@@ -65,14 +65,14 @@ export function TransformationSection() {
   return (
     <section
       id="donusum"
-      className="scroll-mt-24 border-b border-[#CBD5E1] bg-white py-16 lg:py-20"
+      className="scroll-mt-24 border-b border-white/10 bg-[#1B2028] py-16 lg:py-20"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal className="max-w-3xl">
-          <h2 className="font-display text-2xl font-extrabold text-[#181D24] sm:text-3xl lg:text-4xl">
+          <h2 className="font-display text-2xl font-extrabold text-white sm:text-3xl lg:text-4xl">
             Kullandığınız Programları Değiştirmeyin, Birbirine Bağlayın.
           </h2>
-          <p className="mt-4 text-base leading-relaxed text-[#47515E]">
+          <p className="mt-4 text-base leading-relaxed text-[#CBD5E1]">
             Alıştığınız muhasebe, stok veya fatura programlarını değiştirmek
             zorunda değilsiniz. Mevcut düzeninizi bozmadan tüm sistemlerinizi
             birbirine bağlıyor, eksikleri şirketinize özel yazılımlar ve
@@ -87,7 +87,7 @@ export function TransformationSection() {
               <IntegrationArchitectureVisual />
             </div>
             <div className="min-w-0 lg:col-span-5">
-              <div className="h-full overflow-hidden rounded-2xl border border-[#CBD5E1] bg-[#ECEFF4] shadow-sm">
+              <div className="h-full overflow-hidden rounded-2xl border border-white/10 bg-[#222832] shadow-lg">
                 <img
                   src="/images/Screenshot_2.jpg"
                   alt="Kurumsal yazılım ve sistem entegrasyonu ekranı"
@@ -104,21 +104,21 @@ export function TransformationSection() {
             const Icon = card.icon;
             return (
               <StaggerItem key={card.title} className="min-w-0">
-                <article className="toned-card flex h-full flex-col rounded-2xl p-5 sm:p-6">
+                <article className="matte-card flex h-full flex-col rounded-2xl p-5 sm:p-6">
                   <div className="flex flex-wrap items-center justify-between gap-3">
-                    <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#1E242B] text-white">
+                    <span className="flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 bg-[#181D24]">
                       <Icon className="h-5 w-5" style={{ color: card.accent }} />
                     </span>
-                    <span className="rounded-full border border-[#CBD5E1] bg-[#F8F9FB] px-3 py-1 text-[11px] font-semibold text-[#47515E]">
+                    <span className="rounded-full border border-white/10 bg-[#181D24] px-3 py-1 text-[11px] font-semibold text-[#CBD5E1]">
                       {card.tag}
                     </span>
                   </div>
 
-                  <h3 className="mt-4 font-display text-lg font-bold text-[#181D24]">
+                  <h3 className="mt-4 font-display text-lg font-bold text-white">
                     {card.title}
                   </h3>
 
-                  <p className="mt-2 text-sm leading-relaxed text-[#47515E]">
+                  <p className="mt-2 text-sm leading-relaxed text-[#CBD5E1]">
                     {card.description}
                   </p>
                 </article>
@@ -127,14 +127,14 @@ export function TransformationSection() {
           })}
         </StaggerGroup>
 
-        {/* Strategic Dark Band #1: Teknik Denetim Bandı (#1E242B) */}
+        {/* Strategic Band: Teknik Denetim */}
         <Reveal delay={0.1} className="mt-8">
-          <div className="relative overflow-hidden rounded-3xl border border-white/10 bg-[#1E242B] p-6 text-white shadow-xl shadow-slate-900/15 sm:p-8 lg:p-10">
+          <div className="relative overflow-hidden rounded-3xl border border-white/10 bg-[#161B22] p-6 text-white shadow-xl shadow-black/40 sm:p-8 lg:p-10">
             <div className="dot-matrix-dark pointer-events-none absolute inset-0 opacity-80" />
 
             <div className="relative grid grid-cols-1 items-center gap-8 lg:grid-cols-12">
               <div className="min-w-0 lg:col-span-7">
-                <div className="inline-flex items-center gap-2 rounded-full bg-[#F59E0B] px-3.5 py-1 text-[11px] font-bold tracking-[0.1em] text-[#181D24] uppercase">
+                <div className="inline-flex items-center gap-2 rounded-full bg-[#F59E0B] px-3.5 py-1 text-[11px] font-bold tracking-[0.1em] text-[#111827] uppercase">
                   <ShieldAlert className="h-3.5 w-3.5" />
                   <span>MEVCUT ALTYAPINIZ İÇİN TEKNİK DENETİM</span>
                 </div>
@@ -156,7 +156,7 @@ export function TransformationSection() {
                   <Link
                     href="#iletisim"
                     onClick={selectAuditTopic}
-                    className="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl bg-[#F59E0B] px-6 py-3.5 text-sm font-bold text-[#181D24] shadow-sm transition-colors hover:bg-[#D97706]"
+                    className="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl bg-[#F59E0B] px-6 py-3.5 text-sm font-semibold text-[#111827] shadow-sm transition-colors hover:bg-[#FBBF24]"
                   >
                     <span>Sistem Denetimi Talep Edin</span>
                     <ArrowRight className="h-4 w-4" />

@@ -2,49 +2,42 @@
 @import "tailwindcss";
 
 :root {
-  /* NEV Brand Light Surfaces (%65) */
-  --bg-base: #f8f9fb;
-  --bg-secondary: #eceff4;
-  --bg-card: #eceff4;
-  --bg-nav: #e6e9ef;
-
-  /* Corporate Anthracite (%25) */
-  --bg-dark: #1e242b;
-  --bg-dark-elevated: #2b333e;
+  /* 3-Layer Matte Dark Anthracite Architecture */
+  --bg-base: #161b22;
+  --bg-alt: #1b2028;
+  --bg-card: #222832;
+  --bg-card-hover: #252c37;
+  --bg-inner: #181d24;
 
   /* Borders */
-  --border-light: #cbd5e1;
-  --border-light-strong: #94a3b8;
-  --border-dark: rgba(255, 255, 255, 0.14);
+  --border-card: rgba(255, 255, 255, 0.1);
+  --border-card-strong: rgba(255, 255, 255, 0.18);
+  --border-inner: rgba(255, 255, 255, 0.08);
 
-  /* High-Contrast Typography (WCAG AA+) */
-  --text-primary: #181d24;
-  --text-secondary: #47515e;
-  --text-dark-primary: #ffffff;
-  --text-dark-secondary: #cbd5e1;
+  /* High-Contrast Typography on Dark Anthracite */
+  --text-primary: #ffffff;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
 
   /* Brand & Product Accents */
-  --accent-pilot: #1c8bf2;
-  --accent-pilot-hover: #1474cf;
   --accent-oasis: #f59e0b;
-  --accent-oasis-hover: #d97706;
+  --accent-oasis-hover: #fbbf24;
+  --accent-pilot: #1c8bf2;
+  --accent-pilot-light: #38bdf8;
   --accent-core: #10b981;
+  --accent-core-light: #34d399;
 }
 
 @theme inline {
   --color-base: var(--bg-base);
-  --color-subtle: var(--bg-secondary);
+  --color-alt: var(--bg-alt);
   --color-card: var(--bg-card);
-  --color-darkband: var(--bg-dark);
-  --color-darkcard: var(--bg-dark-elevated);
+  --color-inner: var(--bg-inner);
 
   --color-ink: var(--text-primary);
   --color-ink-secondary: var(--text-secondary);
+  --color-ink-muted: var(--text-muted);
 
-  --color-line: var(--border-light);
-  --color-line-strong: var(--border-light-strong);
-
-  --color-brand-blue: var(--accent-pilot);
   --color-brand-oasis: var(--accent-oasis);
   --color-brand-pilot: var(--accent-pilot);
   --color-brand-core: var(--accent-core);
@@ -81,42 +74,36 @@ h6 {
   overflow-wrap: anywhere;
 }
 
-/* Subtle dot-matrix technological texture (opacity ~0.04-0.06) */
-.dot-matrix-light {
-  background-image: radial-gradient(
-    rgba(24, 29, 36, 0.05) 1.15px,
-    transparent 1.15px
-  );
-  background-size: 24px 24px;
-}
-
+/* Subtle dot-matrix technological texture (opacity ~0.06) */
 .dot-matrix-dark {
   background-image: radial-gradient(
-    rgba(255, 255, 255, 0.055) 1.15px,
+    rgba(255, 255, 255, 0.06) 1.15px,
     transparent 1.15px
   );
   background-size: 24px 24px;
 }
 
-/* Toned light anthracite enterprise card (#ECEFF4 + #CBD5E1 border) */
-.toned-card {
+/* Matte dark anthracite card surface (#222832 + hairline border) */
+.matte-card {
   background-color: var(--bg-card);
-  border: 1px solid var(--border-light);
-  box-shadow: 0 1px 3px rgba(24, 29, 36, 0.06);
+  border: 1px solid var(--border-card);
+  box-shadow: 0 12px 32px -18px rgba(0, 0, 0, 0.55);
   transition:
+    background-color 220ms ease,
     border-color 220ms ease,
     box-shadow 220ms ease,
     transform 220ms ease;
 }
 
-.toned-card:hover {
-  border-color: var(--border-light-strong);
-  box-shadow: 0 12px 28px -14px rgba(24, 29, 36, 0.14);
+.matte-card:hover {
+  background-color: var(--bg-card-hover);
+  border-color: var(--border-card-strong);
+  box-shadow: 0 18px 40px -20px rgba(0, 0, 0, 0.72);
 }
 
 /* Keyboard focus accessibility */
 :focus-visible {
-  outline: 2px solid var(--accent-pilot);
+  outline: 2px solid var(--accent-oasis);
   outline-offset: 2px;
 }
 

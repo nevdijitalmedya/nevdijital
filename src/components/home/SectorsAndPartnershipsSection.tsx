@@ -56,7 +56,7 @@ const SECTORS: SectorItem[] = [
       "Marka dilinize sadık düzenli içerik akışı ve tek merkezden müşteri mesaj yönetimi",
     ],
     recommendedProducts: [
-      { name: "NevPilot", href: "/urunler/nevpilot", color: "#1C8BF2" },
+      { name: "NevPilot", href: "/urunler/nevpilot", color: "#38BDF8" },
       { name: "NevCore", href: "/urunler/nevcore", color: "#10B981" },
     ],
   },
@@ -64,7 +64,7 @@ const SECTORS: SectorItem[] = [
     id: "ajanslar",
     label: "Ajanslar & Pazarlama Ekipleri",
     icon: Megaphone,
-    accent: "#1C8BF2",
+    accent: "#38BDF8",
     summary:
       "Çoklu marka yönetiminde operasyon yükünü azaltan şifresiz onay akışları ve bütçe koruyucu analiz sistemleri.",
     highlights: [
@@ -73,7 +73,7 @@ const SECTORS: SectorItem[] = [
       "Çoklu marka yönetiminde sıfır dil kayması sağlayan kuruma özel kural kalkanı",
     ],
     recommendedProducts: [
-      { name: "NevPilot", href: "/urunler/nevpilot", color: "#1C8BF2" },
+      { name: "NevPilot", href: "/urunler/nevpilot", color: "#38BDF8" },
       { name: "NevOasis", href: "/urunler/nevoasis", color: "#F59E0B" },
     ],
   },
@@ -81,7 +81,7 @@ const SECTORS: SectorItem[] = [
     id: "startuplar",
     label: "Startuplar & Ar-Ge Merkezleri",
     icon: Rocket,
-    accent: "#1E242B",
+    accent: "#F59E0B",
     summary:
       "Hızlı doğrulama, ölçeklenebilir özel yazılım mimarisi ve KVKK uyumlu kapalı devre veri altyapısı.",
     highlights: [
@@ -91,7 +91,7 @@ const SECTORS: SectorItem[] = [
     ],
     recommendedProducts: [
       { name: "NevOasis", href: "/urunler/nevoasis", color: "#F59E0B" },
-      { name: "NevPilot", href: "/urunler/nevpilot", color: "#1C8BF2" },
+      { name: "NevPilot", href: "/urunler/nevpilot", color: "#38BDF8" },
     ],
   },
 ];
@@ -113,7 +113,7 @@ const APPLICATION_SCENARIOS = [
     title: "Kurumsal Marka Ekibi",
     description:
       "Marka kuralları kalkanıyla telefondan tek tık onaylı çoklu kanal yayın ve gelen kutusu yönetimi.",
-    accent: "#1C8BF2",
+    accent: "#38BDF8",
   },
 ];
 
@@ -126,11 +126,11 @@ export function SectorsAndPartnershipsSection() {
   return (
     <section
       id="sektorler"
-      className="scroll-mt-24 border-b border-[#CBD5E1] bg-white py-16 lg:py-20"
+      className="scroll-mt-24 border-b border-white/10 bg-[#1B2028] py-16 lg:py-20"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal className="max-w-3xl">
-          <h2 className="font-display text-2xl font-extrabold text-[#181D24] sm:text-3xl lg:text-4xl">
+          <h2 className="font-display text-2xl font-extrabold text-white sm:text-3xl lg:text-4xl">
             Her Sektörün İşleyişine Uygun Çözümler.
           </h2>
         </Reveal>
@@ -155,18 +155,15 @@ export function SectorsAndPartnershipsSection() {
                   onClick={() => setActiveId(sector.id)}
                   className={`relative flex items-center gap-3 rounded-xl border px-4 py-3.5 text-left text-sm font-semibold transition-all ${
                     isSelected
-                      ? "border-[#1E242B] bg-[#1E242B] text-white shadow-sm"
-                      : "border-[#CBD5E1] bg-[#ECEFF4] text-[#181D24] hover:border-[#94A3B8]"
+                      ? "border-[#F59E0B] bg-[#F59E0B] text-[#111827] shadow-sm"
+                      : "border-white/10 bg-[#222832] text-[#E2E8F0] hover:border-white/25 hover:text-white"
                   }`}
                 >
                   <span
-                    className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg"
-                    style={{
-                      backgroundColor: isSelected
-                        ? "rgba(255,255,255,0.12)"
-                        : "#F8F9FB",
-                      color: isSelected ? "#FFFFFF" : sector.accent,
-                    }}
+                    className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-lg ${
+                      isSelected ? "bg-[#111827]/10 text-[#111827]" : "bg-[#181D24]"
+                    }`}
+                    style={isSelected ? undefined : { color: sector.accent }}
                   >
                     <Icon className="h-4 w-4" />
                   </span>
@@ -179,7 +176,7 @@ export function SectorsAndPartnershipsSection() {
           <div
             id={`sector-panel-${activeSector.id}`}
             role="tabpanel"
-            className="mt-5 overflow-hidden rounded-2xl border border-[#CBD5E1] bg-[#ECEFF4] p-6 shadow-sm sm:p-8"
+            className="mt-5 overflow-hidden rounded-2xl border border-white/10 bg-[#222832] p-6 shadow-lg sm:p-8"
           >
             <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12">
               <div className="min-w-0 lg:col-span-7">
@@ -191,12 +188,12 @@ export function SectorsAndPartnershipsSection() {
                     exit={{ opacity: 0, y: -6 }}
                     transition={{ duration: 0.22, ease: "easeOut" }}
                   >
-                    <div className="inline-flex items-center gap-2 rounded-full border border-[#CBD5E1] bg-[#F8F9FB] px-3 py-1 text-xs font-semibold text-[#181D24]">
-                      <ActiveIcon className="h-3.5 w-3.5 text-[#1C8BF2]" />
+                    <div className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-[#181D24] px-3 py-1 text-xs font-semibold text-[#E2E8F0]">
+                      <ActiveIcon className="h-3.5 w-3.5 text-[#38BDF8]" />
                       <span>{activeSector.label}</span>
                     </div>
 
-                    <h3 className="mt-4 font-display text-xl font-bold text-[#181D24] sm:text-2xl">
+                    <h3 className="mt-4 font-display text-xl font-bold text-white sm:text-2xl">
                       {activeSector.summary}
                     </h3>
 
@@ -204,7 +201,7 @@ export function SectorsAndPartnershipsSection() {
                       {activeSector.highlights.map((item) => (
                         <li
                           key={item}
-                          className="flex items-start gap-3 text-sm leading-relaxed text-[#47515E]"
+                          className="flex items-start gap-3 text-sm leading-relaxed text-[#CBD5E1]"
                         >
                           <CheckCircle2
                             className="mt-0.5 h-4 w-4 shrink-0"
@@ -215,22 +212,22 @@ export function SectorsAndPartnershipsSection() {
                       ))}
                     </ul>
 
-                    <div className="mt-6 flex flex-wrap items-center gap-2.5 border-t border-[#CBD5E1] pt-5">
-                      <span className="text-xs font-semibold text-[#47515E]">
+                    <div className="mt-6 flex flex-wrap items-center gap-2.5 border-t border-white/10 pt-5">
+                      <span className="text-xs font-semibold text-[#94A3B8]">
                         İlgili Çözümler:
                       </span>
                       {activeSector.recommendedProducts.map((prod) => (
                         <Link
                           key={prod.href}
                           href={prod.href}
-                          className="inline-flex items-center gap-1.5 whitespace-nowrap rounded-lg border border-[#CBD5E1] bg-[#F8F9FB] px-3 py-1.5 text-xs font-semibold text-[#181D24] transition-colors hover:border-[#1C8BF2] hover:text-[#1C8BF2]"
+                          className="inline-flex items-center gap-1.5 whitespace-nowrap rounded-lg border border-white/10 bg-[#181D24] px-3 py-1.5 text-xs font-semibold text-white transition-colors hover:border-[#F59E0B] hover:text-[#F59E0B]"
                         >
                           <span
                             className="h-2 w-2 rounded-full"
                             style={{ backgroundColor: prod.color }}
                           />
                           <span>{prod.name}</span>
-                          <ArrowRight className="h-3 w-3 text-[#47515E]" />
+                          <ArrowRight className="h-3 w-3 text-[#94A3B8]" />
                         </Link>
                       ))}
                     </div>
@@ -240,7 +237,7 @@ export function SectorsAndPartnershipsSection() {
 
               {/* Right Column: Vertical Portrait Sector Image */}
               <div className="min-w-0 lg:col-span-5">
-                <div className="overflow-hidden rounded-2xl border border-[#CBD5E1] bg-[#F8F9FB] shadow-sm">
+                <div className="overflow-hidden rounded-2xl border border-white/10 bg-[#181D24] shadow-lg">
                   <img
                     src="/images/Screenshot_14.jpg"
                     alt="Kurumsal sektör çözümleri ve strateji analizi"
@@ -259,12 +256,12 @@ export function SectorsAndPartnershipsSection() {
               <div
                 key={scenario.title}
                 style={{ borderTopColor: scenario.accent }}
-                className="toned-card rounded-2xl border-t-[3px] p-5"
+                className="matte-card rounded-2xl border-t-[3px] p-5"
               >
-                <p className="font-display text-sm font-bold text-[#181D24]">
+                <p className="font-display text-sm font-bold text-white">
                   {scenario.title}
                 </p>
-                <p className="mt-2 text-xs leading-relaxed text-[#47515E] sm:text-sm">
+                <p className="mt-2 text-xs leading-relaxed text-[#CBD5E1] sm:text-sm">
                   {scenario.description}
                 </p>
               </div>
@@ -272,17 +269,17 @@ export function SectorsAndPartnershipsSection() {
           </div>
         </Reveal>
 
-        {/* Strategic Dark Band #2: Kurumsal İş Birliği Kutusu (#1E242B) */}
+        {/* Strategic Dark Band: Kurumsal İş Birliği Kutusu */}
         <Reveal delay={0.1} className="mt-10">
           <div
             id="is-birlikleri"
-            className="scroll-mt-24 relative overflow-hidden rounded-3xl border border-white/10 bg-[#1E242B] p-7 text-white shadow-xl shadow-slate-900/15 sm:p-10"
+            className="scroll-mt-24 relative overflow-hidden rounded-3xl border border-white/10 bg-[#161B22] p-7 text-white shadow-xl shadow-black/40 sm:p-10"
           >
             <div className="dot-matrix-dark pointer-events-none absolute inset-0 opacity-80" />
 
             <div className="relative grid grid-cols-1 items-center gap-8 lg:grid-cols-12">
               <div className="min-w-0 lg:col-span-8">
-                <div className="inline-flex items-center gap-2 rounded-full bg-[#F59E0B] px-3.5 py-1 text-[11px] font-bold tracking-[0.1em] text-[#181D24] uppercase">
+                <div className="inline-flex items-center gap-2 rounded-full bg-[#F59E0B] px-3.5 py-1 text-[11px] font-bold tracking-[0.1em] text-[#111827] uppercase">
                   <Handshake className="h-3.5 w-3.5" />
                   <span>KURUMSAL İŞ BİRLİĞİ PROGRAMI</span>
                 </div>
@@ -303,7 +300,7 @@ export function SectorsAndPartnershipsSection() {
               </div>
 
               <div className="flex flex-col items-start gap-4 lg:col-span-4 lg:items-end">
-                <div className="w-full rounded-2xl border border-white/15 bg-[#2B333E] p-4 lg:max-w-xs">
+                <div className="w-full rounded-2xl border border-white/10 bg-[#222832] p-4 lg:max-w-xs">
                   <div className="flex items-center gap-2.5 text-xs font-semibold text-white">
                     <Building2 className="h-4 w-4 text-[#F59E0B]" />
                     <span>Protokol Öncesi Ücretsiz Örnek</span>
@@ -326,7 +323,7 @@ export function SectorsAndPartnershipsSection() {
                       );
                     }
                   }}
-                  className="inline-flex w-full items-center justify-center gap-2 whitespace-nowrap rounded-xl bg-[#F59E0B] px-5 py-3.5 text-sm font-bold text-[#181D24] shadow-sm transition-colors hover:bg-[#D97706] lg:w-auto"
+                  className="inline-flex w-full items-center justify-center gap-2 whitespace-nowrap rounded-xl bg-[#F59E0B] px-5 py-3.5 text-sm font-semibold text-[#111827] shadow-sm transition-colors hover:bg-[#FBBF24] lg:w-auto"
                 >
                   <span>Kurumsal İş Birliği Görüşmesi Planlayın</span>
                   <ArrowRight className="h-4 w-4" />

@@ -6,7 +6,7 @@ import { COMPANY_CONTACT, LEGAL_LINKS, PRODUCT_SUMMARIES } from "@/data/site";
 
 export function Footer() {
   return (
-    <footer className="relative overflow-hidden border-t border-white/10 bg-[#1E242B] text-white">
+    <footer className="relative overflow-hidden border-t border-white/10 bg-[#141920] text-white">
       <div className="dot-matrix-dark pointer-events-none absolute inset-0 opacity-75" />
 
       <div className="relative mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-16">
@@ -14,7 +14,7 @@ export function Footer() {
           {/* Column 1: Brand Summary */}
           <div className="lg:col-span-4">
             <Link href="/" aria-label="NEV Dijital Ana Sayfa">
-              <BrandLogo variant="dark" showSubtitle />
+              <BrandLogo showSubtitle />
             </Link>
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-[#CBD5E1]">
               KVKK uyumlu kapalı devre güvenlik, kesintisiz çalışma ve gerçek

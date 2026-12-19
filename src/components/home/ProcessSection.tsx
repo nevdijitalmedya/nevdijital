@@ -13,7 +13,7 @@ const PROCESS_STEPS = [
     imageAlt: "Farklı sistemlerin tek merkezde birleştirilmesi",
     imagePosition: "object-center",
     icon: Link2,
-    accent: "#1C8BF2",
+    accent: "#38BDF8",
   },
   {
     code: "02 / Otomatikleştiriyoruz",
@@ -39,10 +39,10 @@ const PROCESS_STEPS = [
 
 export function ProcessSection() {
   return (
-    <section className="border-b border-[#CBD5E1] bg-[#F8F9FB] py-16 lg:py-20">
+    <section className="border-b border-white/10 bg-[#161B22] py-16 lg:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal className="max-w-3xl">
-          <h2 className="font-display text-2xl font-extrabold text-[#181D24] sm:text-3xl lg:text-4xl">
+          <h2 className="font-display text-2xl font-extrabold text-white sm:text-3xl lg:text-4xl">
             İşletmenizi 3 Adımda Tek Merkeze Taşıyoruz.
           </h2>
         </Reveal>
@@ -52,26 +52,30 @@ export function ProcessSection() {
             const Icon = step.icon;
             return (
               <StaggerItem key={step.code} className="min-w-0">
-                <article className="toned-card flex h-full flex-col overflow-hidden rounded-2xl">
-                  <div className="relative aspect-[16/10] w-full overflow-hidden border-b border-[#CBD5E1] bg-[#E6E9EF]">
+                <article className="matte-card flex h-full flex-col overflow-hidden rounded-2xl">
+                  <div className="relative aspect-[16/10] w-full overflow-hidden border-b border-white/10 bg-[#181D24]">
                     <img
                       src={step.image}
                       alt={step.imageAlt}
                       className={`h-full w-full object-cover ${step.imagePosition}`}
                     />
+                    <div
+                      aria-hidden="true"
+                      className="pointer-events-none absolute inset-x-0 bottom-0 h-12 bg-gradient-to-t from-[#222832]/85 to-transparent"
+                    />
                   </div>
 
                   <div className="flex flex-1 flex-col p-5 sm:p-6">
                     <div className="flex items-center justify-between gap-3">
-                      <h3 className="font-display text-lg font-bold text-[#181D24]">
+                      <h3 className="font-display text-lg font-bold text-white">
                         {step.code}
                       </h3>
-                      <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#1E242B] text-white">
+                      <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-white/10 bg-[#181D24]">
                         <Icon className="h-4 w-4" style={{ color: step.accent }} />
                       </span>
                     </div>
 
-                    <p className="mt-3 text-sm leading-relaxed text-[#47515E]">
+                    <p className="mt-3 text-sm leading-relaxed text-[#CBD5E1]">
                       {step.description}
                     </p>
                   </div>
