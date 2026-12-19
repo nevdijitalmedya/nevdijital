@@ -26,9 +26,8 @@ export const COMPANY_CONTACT = {
   phoneDisplay: "+90 543 361 92 39",
   phoneHref: "tel:+905433619239",
   whatsappHref: "https://wa.me/905433619239",
-  shortAddress: "Batışehir Sitesi, K2 Rezidans Kat: 1, Bağcılar / İstanbul",
-  address:
-    "Batışehir Sitesi, Batışehir Caddesi, K2 Rezidans Kat: 1, Bağcılar / İstanbul",
+  shortAddress: "Batışehir Sitesi, K2 Rezidans Kat: 1 İstanbul",
+  address: "Batışehir Sitesi, K2 Rezidans Kat: 1 İstanbul",
   city: "İstanbul",
   domain: "https://nevdijital.com",
 } as const;
