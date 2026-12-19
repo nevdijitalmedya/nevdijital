@@ -19,6 +19,8 @@ interface SectorItem {
   label: string;
   icon: React.ComponentType<{ className?: string }>;
   accent: string;
+  image: string;
+  imageAlt: string;
   summary: string;
   highlights: string[];
   recommendedProducts: { name: string; href: string; color: string }[];
@@ -30,6 +32,8 @@ const SECTORS: SectorItem[] = [
     label: "Üretim, Fabrika & İhracat",
     icon: Factory,
     accent: "#10B981",
+    image: "/images/Screenshot_14.jpg",
+    imageAlt: "Üretim, Fabrika ve İhracat çözümleri",
     summary:
       "Üretim ve ihracat operasyonlarınıza özel geliştirilen yazılım, entegrasyon, veri akışı ve karar destek çözümleri.",
     highlights: [
@@ -47,6 +51,8 @@ const SECTORS: SectorItem[] = [
     label: "E-Ticaret, Perakende & Markalar",
     icon: ShoppingBag,
     accent: "#F59E0B",
+    image: "/images/sektor-eticaret.jpg",
+    imageAlt: "E-Ticaret, Perakende ve Markalar çözümleri",
     summary:
       "Çok kanallı satış, canlı envanter, finansal ayrıştırma ve kesintisiz dijital iletişim için uçtan uca entegrasyon.",
     highlights: [
@@ -64,6 +70,8 @@ const SECTORS: SectorItem[] = [
     label: "Ajanslar & Pazarlama Ekipleri",
     icon: Megaphone,
     accent: "#38BDF8",
+    image: "/images/sektor-ajans.jpg",
+    imageAlt: "Ajanslar ve Pazarlama Ekipleri çözümleri",
     summary:
       "Çoklu marka yönetiminde operasyon yükünü azaltan şifresiz onay akışları ve bütçe koruyucu analiz sistemleri.",
     highlights: [
@@ -81,6 +89,8 @@ const SECTORS: SectorItem[] = [
     label: "Startuplar & Ar-Ge Merkezleri",
     icon: Rocket,
     accent: "#F59E0B",
+    image: "/images/sektor-startup.jpg",
+    imageAlt: "Startuplar ve Ar-Ge Merkezleri çözümleri",
     summary:
       "Hızlı doğrulama, ölçeklenebilir özel yazılım mimarisi ve KVKK uyumlu kapalı devre veri altyapısı.",
     highlights: [
@@ -129,80 +139,76 @@ export function SectorsAndPartnershipsSection() {
           </h2>
         </Reveal>
 
-        {/* All 4 Sectors Visible Simultaneously (2x2 Grid + Right Portrait Visual) */}
-        <div className="mt-8 grid grid-cols-1 items-stretch gap-6 lg:grid-cols-12">
-          <div className="min-w-0 lg:col-span-8">
-            <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
-              {SECTORS.map((sector) => {
-                const Icon = sector.icon;
-                return (
-                  <article
-                    key={sector.id}
-                    className="flex h-full flex-col justify-between rounded-2xl border border-white/10 bg-[#222832] p-6 shadow-lg transition-colors hover:border-[#F59E0B]/40"
-                  >
-                    <div>
-                      <div className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-[#181D24] px-3 py-1 text-xs font-semibold text-[#E2E8F0]">
-                        <span style={{ color: sector.accent }}>
-                          <Icon className="h-3.5 w-3.5" />
-                        </span>
-                        <span>{sector.label}</span>
-                      </div>
+        {/* All 4 Sectors Visible Simultaneously (Full-Width 2x2 Grid with Per-Card Images) */}
+        <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2">
+          {SECTORS.map((sector) => {
+            const Icon = sector.icon;
+            return (
+              <article
+                key={sector.id}
+                className="flex h-full flex-col justify-between overflow-hidden rounded-2xl border border-white/10 bg-[#222832] shadow-lg transition-colors hover:border-[#F59E0B]/40"
+              >
+                <div className="relative aspect-[16/9] w-full overflow-hidden bg-[#181D24]">
+                  <img
+                    src={sector.image}
+                    alt={sector.imageAlt}
+                    className="h-full w-full object-cover"
+                  />
+                  <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#222832]/80 via-transparent to-transparent" />
+                </div>
 
-                      <h3 className="mt-4 font-display text-base font-bold leading-snug text-white sm:text-[17px]">
-                        {sector.summary}
-                      </h3>
-
-                      <ul className="mt-4 space-y-2.5">
-                        {sector.highlights.map((item) => (
-                          <li
-                            key={item}
-                            className="flex items-start gap-2.5 text-sm leading-relaxed text-[#CBD5E1]"
-                          >
-                            <CheckCircle2
-                              className="mt-0.5 h-4 w-4 shrink-0"
-                              style={{ color: sector.accent }}
-                            />
-                            <span>{item}</span>
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-
-                    <div className="mt-5 flex flex-wrap items-center gap-2 border-t border-white/10 pt-4">
-                      <span className="text-xs font-semibold text-[#94A3B8]">
-                        İlgili Çözümler:
+                <div className="flex flex-1 flex-col justify-between p-6">
+                  <div>
+                    <div className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-[#181D24] px-3 py-1 text-xs font-semibold text-[#E2E8F0]">
+                      <span style={{ color: sector.accent }}>
+                        <Icon className="h-3.5 w-3.5" />
                       </span>
-                      {sector.recommendedProducts.map((prod) => (
-                        <Link
-                          key={prod.href}
-                          href={prod.href}
-                          className="inline-flex items-center gap-1.5 whitespace-nowrap rounded-lg border border-white/10 bg-[#181D24] px-3 py-1.5 text-xs font-semibold text-white transition-colors hover:border-[#F59E0B] hover:text-[#F59E0B]"
-                        >
-                          <span
-                            className="h-2 w-2 rounded-full"
-                            style={{ backgroundColor: prod.color }}
-                          />
-                          <span>{prod.name}</span>
-                          <ArrowRight className="h-3 w-3 text-[#94A3B8]" />
-                        </Link>
-                      ))}
+                      <span>{sector.label}</span>
                     </div>
-                  </article>
-                );
-              })}
-            </div>
-          </div>
 
-          {/* Right Column: Full-Height Vertical Portrait Sector Image */}
-          <div className="min-w-0 lg:col-span-4">
-            <div className="h-full overflow-hidden rounded-2xl border border-white/10 bg-[#181D24] shadow-lg">
-              <img
-                src="/images/Screenshot_14.jpg"
-                alt="Kurumsal sektör çözümleri ve strateji analizi"
-                className="aspect-[16/10] w-full object-cover lg:aspect-auto lg:h-full"
-              />
-            </div>
-          </div>
+                    <h3 className="mt-4 font-display text-base font-bold leading-snug text-white sm:text-[17px]">
+                      {sector.summary}
+                    </h3>
+
+                    <ul className="mt-4 space-y-2.5">
+                      {sector.highlights.map((item) => (
+                        <li
+                          key={item}
+                          className="flex items-start gap-2.5 text-sm leading-relaxed text-[#CBD5E1]"
+                        >
+                          <CheckCircle2
+                            className="mt-0.5 h-4 w-4 shrink-0"
+                            style={{ color: sector.accent }}
+                          />
+                          <span>{item}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+
+                  <div className="mt-5 flex flex-wrap items-center gap-2 border-t border-white/10 pt-4">
+                    <span className="text-xs font-semibold text-[#94A3B8]">
+                      İlgili Çözümler:
+                    </span>
+                    {sector.recommendedProducts.map((prod) => (
+                      <Link
+                        key={prod.href}
+                        href={prod.href}
+                        className="inline-flex items-center gap-1.5 whitespace-nowrap rounded-lg border border-white/10 bg-[#181D24] px-3 py-1.5 text-xs font-semibold text-white transition-colors hover:border-[#F59E0B] hover:text-[#F59E0B]"
+                      >
+                        <span
+                          className="h-2 w-2 rounded-full"
+                          style={{ backgroundColor: prod.color }}
+                        />
+                        <span>{prod.name}</span>
+                        <ArrowRight className="h-3 w-3 text-[#94A3B8]" />
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              </article>
+            );
+          })}
         </div>
 
         {/* Mini Strip: Örnek Uygulama Senaryoları */}
