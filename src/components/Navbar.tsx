@@ -3,7 +3,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
-import { ArrowRight, ChevronDown, Menu, Phone, X } from "lucide-react";
+import { ArrowRight, ChevronDown, Menu, X } from "lucide-react";
 import { BrandImage } from "@/components/BrandImage";
 import { BrandLogo } from "@/components/BrandLogo";
 import { COMPANY_CONTACT, NAV_LINKS, PRODUCT_SUMMARIES } from "@/data/site";
@@ -183,14 +183,25 @@ export function Navbar() {
           ))}
         </nav>
 
-        {/* Desktop Phone + CTA + Mobile Toggle */}
-        <div className="flex items-center gap-3.5">
+        {/* Desktop WhatsApp + CTA + Mobile Toggle */}
+        <div className="flex items-center gap-3">
           <a
-            href={COMPANY_CONTACT.phoneHref}
-            className="hidden items-center gap-1.5 whitespace-nowrap text-sm font-semibold text-[#1E242B] transition-colors hover:text-[#1C8BF2] xl:inline-flex"
+            href={COMPANY_CONTACT.whatsappHref}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hidden items-center gap-2 whitespace-nowrap rounded-xl border border-[#CBD5E1] bg-[#F8F9FB] px-3.5 py-2 text-sm font-semibold text-[#1E242B] transition-colors hover:border-[#16A34A] hover:bg-white lg:inline-flex"
           >
-            <Phone className="h-3.5 w-3.5 text-[#1C8BF2]" />
-            <span>{COMPANY_CONTACT.phoneDisplay}</span>
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="#16A34A"
+              aria-hidden="true"
+              className="shrink-0"
+            >
+              <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.12c-.24.68-1.4 1.3-1.94 1.38-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-2.99 0-1.42.74-2.12 1.01-2.41.26-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.14.07.14.12.31.02.5-.1.2-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.12.59.17.29.75 1.24 1.61 2.01 1.11.99 2.04 1.3 2.33 1.44.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.64-.14.26.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z" />
+            </svg>
+            <span>WhatsApp İletişim</span>
           </a>
 
           <Link
@@ -297,11 +308,22 @@ export function Navbar() {
               ))}
 
               <a
-                href={COMPANY_CONTACT.phoneHref}
-                className="flex items-center gap-2 rounded-xl border border-[#CBD5E1] bg-[#F8F9FB] px-3.5 py-2.5 text-sm font-semibold text-[#181D24]"
+                href={COMPANY_CONTACT.whatsappHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 rounded-xl border border-[#CBD5E1] bg-[#F8F9FB] px-3.5 py-2.5 text-sm font-semibold text-[#1E242B]"
               >
-                <Phone className="h-4 w-4 text-[#1C8BF2]" />
-                <span>{COMPANY_CONTACT.phoneDisplay}</span>
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="#16A34A"
+                  aria-hidden="true"
+                  className="shrink-0"
+                >
+                  <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.12c-.24.68-1.4 1.3-1.94 1.38-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-2.99 0-1.42.74-2.12 1.01-2.41.26-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.14.07.14.12.31.02.5-.1.2-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.12.59.17.29.75 1.24 1.61 2.01 1.11.99 2.04 1.3 2.33 1.44.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.64-.14.26.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z" />
+                </svg>
+                <span>WhatsApp İletişim</span>
               </a>
 
               <div className="pt-1">

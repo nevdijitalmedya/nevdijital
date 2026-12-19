@@ -18,20 +18,30 @@ const TRUST_BADGES = [
   {
     icon: Lock,
     label: "KVKK & Kapalı Devre",
+    iconColor: "#F59E0B",
   },
   {
     icon: Activity,
     label: "7/24 Kesintisiz Altyapı",
+    iconColor: "#38BDF8",
   },
   {
     icon: UserCheck,
     label: "Tek Kurumsal Muhatap",
+    iconColor: "#F59E0B",
   },
   {
     icon: Layers,
     label: "Mevcut Programlarla Tam Uyum",
+    iconColor: "#38BDF8",
   },
 ];
+
+const PRODUCT_TITLE_COLORS: Record<string, string> = {
+  nevoasis: "#D97706",
+  nevpilot: "#1C8BF2",
+  nevcore: "#059669",
+};
 
 export function HeroSection() {
   return (
@@ -43,7 +53,7 @@ export function HeroSection() {
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_75%_60%_at_75%_18%,rgba(28,139,242,0.06),transparent_65%),radial-gradient(ellipse_55%_45%_at_18%_82%,rgba(245,158,11,0.04),transparent_65%)]"
+        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_65%_55%_at_15%_20%,rgba(245,158,11,0.065),transparent_65%),radial-gradient(ellipse_70%_60%_at_82%_22%,rgba(28,139,242,0.065),transparent_65%)]"
       />
       <svg
         aria-hidden="true"
@@ -73,12 +83,11 @@ export function HeroSection() {
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
-              className="font-display text-3xl leading-[1.12] font-extrabold tracking-tight text-[#181D24] sm:text-4xl lg:text-[2.75rem] xl:text-[3.05rem]"
+              className="font-display text-3xl leading-[1.12] font-extrabold tracking-tight text-[#1E242B] sm:text-4xl lg:text-[2.75rem] xl:text-[3.05rem]"
             >
               Mevcut Sistemlerinizi Tek Merkezde Birleştirin.{" "}
-              <span className="text-[#1C8BF2]">
-                Onay Sizde, İş Yükü Sistemde.
-              </span>
+              <span className="text-[#D97706]">Onay Sizde,</span>{" "}
+              <span className="text-[#1C8BF2]">İş Yükü Sistemde.</span>
             </motion.h1>
 
             <motion.p
@@ -89,12 +98,14 @@ export function HeroSection() {
                 delay: 0.08,
                 ease: [0.22, 1, 0.36, 1],
               }}
-              className="mt-6 max-w-xl text-base leading-relaxed text-[#47515E] sm:text-lg"
+              className="mt-6 max-w-xl text-base leading-relaxed text-[#1E242B] sm:text-lg"
             >
-              Muhasebe, stok, e-ticaret ve satış programlarınızı değiştirmeden
-              birbirine bağlıyoruz. Tekrar eden işleri güvenli otomasyonlara
-              devrediyor, harcama öncesi kararlarınızı test ediyor ve arkasında
-              gerçek teknik muhatap duran yazılımlar kuruyoruz.
+              Programlarınızı değiştirmeden birbirine bağlıyoruz. Tekrar eden
+              işleri güvenli otomasyonlara devrediyor, harcama öncesi
+              kararlarınızı test ediyor ve{" "}
+              <strong className="font-semibold text-[#181D24]">
+                7/24 canlı destek sunan yazılımlar kuruyoruz.
+              </strong>
             </motion.p>
 
             <motion.div
@@ -116,10 +127,10 @@ export function HeroSection() {
               </Link>
               <Link
                 href="#urunler"
-                className="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-[#1E242B] bg-transparent px-6 py-3.5 text-sm font-semibold text-[#181D24] transition-colors hover:bg-[#ECEFF4]"
+                className="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-[#1E242B] bg-transparent px-6 py-3.5 text-sm font-semibold text-[#1E242B] transition-colors hover:border-[#D97706] hover:bg-[#FEF3C7]"
               >
                 <span>Ürünlerimizi İnceleyin</span>
-                <ArrowDown className="h-4 w-4 text-[#47515E]" />
+                <ArrowDown className="h-4 w-4" />
               </Link>
             </motion.div>
           </div>
@@ -163,10 +174,13 @@ export function HeroSection() {
                         />
                       </span>
                       <div>
-                        <p className="font-display text-base font-bold text-[#181D24] transition-colors group-hover:text-[#1C8BF2]">
+                        <p
+                          className="font-display text-base font-bold"
+                          style={{ color: PRODUCT_TITLE_COLORS[product.id] }}
+                        >
                           {product.name}
                         </p>
-                        <p className="text-xs font-medium text-[#47515E]">
+                        <p className="text-xs font-medium text-[#2B333E]">
                           {product.subtitle}
                         </p>
                       </div>
@@ -204,13 +218,13 @@ export function HeroSection() {
           transition={{ duration: 0.5, delay: 0.22, ease: [0.22, 1, 0.36, 1] }}
           className="mt-12 grid grid-cols-1 gap-3 border-t border-[#CBD5E1] pt-7 sm:grid-cols-2 lg:mt-14 lg:grid-cols-4"
         >
-          {TRUST_BADGES.map(({ icon: Icon, label }) => (
+          {TRUST_BADGES.map(({ icon: Icon, label, iconColor }) => (
             <div
               key={label}
               className="flex items-center gap-3 rounded-xl border border-[#CBD5E1] bg-[#ECEFF4] px-3.5 py-2.5 shadow-2xs"
             >
-              <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#1E242B] text-white">
-                <Icon className="h-4 w-4" />
+              <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#1E242B]">
+                <Icon className="h-4 w-4" style={{ color: iconColor }} />
               </span>
               <span className="whitespace-nowrap text-xs font-semibold text-[#181D24]">
                 {label}
