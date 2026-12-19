@@ -98,12 +98,12 @@ export function HeroSection() {
                 delay: 0.08,
                 ease: [0.22, 1, 0.36, 1],
               }}
-              className="mt-6 max-w-xl text-base leading-relaxed text-[#1E242B] sm:text-lg"
+              className="mt-6 max-w-xl text-base leading-relaxed text-[#4B5563] sm:text-lg"
             >
               Programlarınızı değiştirmeden birbirine bağlıyoruz. Tekrar eden
               işleri güvenli otomasyonlara devrediyor, harcama öncesi
               kararlarınızı test ediyor ve{" "}
-              <strong className="font-semibold text-[#181D24]">
+              <strong className="font-semibold text-[#374151]">
                 7/24 canlı destek sunan yazılımlar kuruyoruz.
               </strong>
             </motion.p>
