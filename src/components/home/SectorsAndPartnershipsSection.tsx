@@ -1,8 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React from "react";
 import Link from "next/link";
-import { AnimatePresence, motion } from "framer-motion";
 import {
   ArrowRight,
   Building2,
@@ -118,11 +117,6 @@ const APPLICATION_SCENARIOS = [
 ];
 
 export function SectorsAndPartnershipsSection() {
-  const [activeId, setActiveId] = useState<string>(SECTORS[0].id);
-  const activeSector =
-    SECTORS.find((sector) => sector.id === activeId) ?? SECTORS[0];
-  const ActiveIcon = activeSector.icon;
-
   return (
     <section
       id="sektorler"
@@ -135,88 +129,50 @@ export function SectorsAndPartnershipsSection() {
           </h2>
         </Reveal>
 
-        {/* Interactive Sector Tabs */}
-        <div className="mt-8">
-          <div
-            role="tablist"
-            aria-label="Sektör çözümleri"
-            className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-4"
-          >
-            {SECTORS.map((sector) => {
-              const Icon = sector.icon;
-              const isSelected = sector.id === activeSector.id;
-              return (
-                <button
-                  key={sector.id}
-                  type="button"
-                  role="tab"
-                  aria-selected={isSelected}
-                  aria-controls={`sector-panel-${sector.id}`}
-                  onClick={() => setActiveId(sector.id)}
-                  className={`relative flex items-center gap-3 rounded-xl border px-4 py-3.5 text-left text-sm font-semibold transition-all ${
-                    isSelected
-                      ? "border-[#F59E0B] bg-[#F59E0B] text-[#111827] shadow-sm"
-                      : "border-white/10 bg-[#222832] text-[#E2E8F0] hover:border-white/25 hover:text-white"
-                  }`}
-                >
-                  <span
-                    className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-lg ${
-                      isSelected ? "bg-[#111827]/10 text-[#111827]" : "bg-[#181D24]"
-                    }`}
-                    style={isSelected ? undefined : { color: sector.accent }}
+        {/* All 4 Sectors Visible Simultaneously (2x2 Grid + Right Portrait Visual) */}
+        <div className="mt-8 grid grid-cols-1 items-stretch gap-6 lg:grid-cols-12">
+          <div className="min-w-0 lg:col-span-8">
+            <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
+              {SECTORS.map((sector) => {
+                const Icon = sector.icon;
+                return (
+                  <article
+                    key={sector.id}
+                    className="flex h-full flex-col justify-between rounded-2xl border border-white/10 bg-[#222832] p-6 shadow-lg transition-colors hover:border-[#F59E0B]/40"
                   >
-                    <Icon className="h-4 w-4" />
-                  </span>
-                  <span className="min-w-0 leading-snug">{sector.label}</span>
-                </button>
-              );
-            })}
-          </div>
+                    <div>
+                      <div className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-[#181D24] px-3 py-1 text-xs font-semibold text-[#E2E8F0]">
+                        <span style={{ color: sector.accent }}>
+                          <Icon className="h-3.5 w-3.5" />
+                        </span>
+                        <span>{sector.label}</span>
+                      </div>
 
-          <div
-            id={`sector-panel-${activeSector.id}`}
-            role="tabpanel"
-            className="mt-5 overflow-hidden rounded-2xl border border-white/10 bg-[#222832] p-6 shadow-lg sm:p-8"
-          >
-            <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12">
-              <div className="min-w-0 lg:col-span-7">
-                <AnimatePresence mode="wait">
-                  <motion.div
-                    key={activeSector.id}
-                    initial={{ opacity: 0, y: 8 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    exit={{ opacity: 0, y: -6 }}
-                    transition={{ duration: 0.22, ease: "easeOut" }}
-                  >
-                    <div className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-[#181D24] px-3 py-1 text-xs font-semibold text-[#E2E8F0]">
-                      <ActiveIcon className="h-3.5 w-3.5 text-[#38BDF8]" />
-                      <span>{activeSector.label}</span>
+                      <h3 className="mt-4 font-display text-base font-bold leading-snug text-white sm:text-[17px]">
+                        {sector.summary}
+                      </h3>
+
+                      <ul className="mt-4 space-y-2.5">
+                        {sector.highlights.map((item) => (
+                          <li
+                            key={item}
+                            className="flex items-start gap-2.5 text-sm leading-relaxed text-[#CBD5E1]"
+                          >
+                            <CheckCircle2
+                              className="mt-0.5 h-4 w-4 shrink-0"
+                              style={{ color: sector.accent }}
+                            />
+                            <span>{item}</span>
+                          </li>
+                        ))}
+                      </ul>
                     </div>
 
-                    <h3 className="mt-4 font-display text-xl font-bold text-white sm:text-2xl">
-                      {activeSector.summary}
-                    </h3>
-
-                    <ul className="mt-5 space-y-3">
-                      {activeSector.highlights.map((item) => (
-                        <li
-                          key={item}
-                          className="flex items-start gap-3 text-sm leading-relaxed text-[#CBD5E1]"
-                        >
-                          <CheckCircle2
-                            className="mt-0.5 h-4 w-4 shrink-0"
-                            style={{ color: activeSector.accent }}
-                          />
-                          <span>{item}</span>
-                        </li>
-                      ))}
-                    </ul>
-
-                    <div className="mt-6 flex flex-wrap items-center gap-2.5 border-t border-white/10 pt-5">
+                    <div className="mt-5 flex flex-wrap items-center gap-2 border-t border-white/10 pt-4">
                       <span className="text-xs font-semibold text-[#94A3B8]">
                         İlgili Çözümler:
                       </span>
-                      {activeSector.recommendedProducts.map((prod) => (
+                      {sector.recommendedProducts.map((prod) => (
                         <Link
                           key={prod.href}
                           href={prod.href}
@@ -231,20 +187,20 @@ export function SectorsAndPartnershipsSection() {
                         </Link>
                       ))}
                     </div>
-                  </motion.div>
-                </AnimatePresence>
-              </div>
+                  </article>
+                );
+              })}
+            </div>
+          </div>
 
-              {/* Right Column: Vertical Portrait Sector Image */}
-              <div className="min-w-0 lg:col-span-5">
-                <div className="overflow-hidden rounded-2xl border border-white/10 bg-[#181D24] shadow-lg">
-                  <img
-                    src="/images/Screenshot_14.jpg"
-                    alt="Kurumsal sektör çözümleri ve strateji analizi"
-                    className="aspect-[4/5] w-full object-cover"
-                  />
-                </div>
-              </div>
+          {/* Right Column: Full-Height Vertical Portrait Sector Image */}
+          <div className="min-w-0 lg:col-span-4">
+            <div className="h-full overflow-hidden rounded-2xl border border-white/10 bg-[#181D24] shadow-lg">
+              <img
+                src="/images/Screenshot_14.jpg"
+                alt="Kurumsal sektör çözümleri ve strateji analizi"
+                className="aspect-[16/10] w-full object-cover lg:aspect-auto lg:h-full"
+              />
             </div>
           </div>
         </div>
