@@ -105,27 +105,6 @@ const SECTORS: SectorItem[] = [
   },
 ];
 
-const APPLICATION_SCENARIOS = [
-  {
-    title: "İhracatçı Üretici",
-    description:
-      "Yeni pazar girişi öncesi 48 saatte risk doğrulaması ve 7/24 dinamik iskontolu bayi sipariş portalı.",
-    accent: "#F59E0B",
-  },
-  {
-    title: "Çoklu Kanal E-Ticaret",
-    description:
-      "Pazaryeri siparişi düştüğü an otomatik stok senkronu ve birbirine karışmayan TL / USD kasa takibi.",
-    accent: "#10B981",
-  },
-  {
-    title: "Kurumsal Marka Ekibi",
-    description:
-      "Marka kuralları kalkanıyla telefondan tek tık onaylı çoklu kanal yayın ve gelen kutusu yönetimi.",
-    accent: "#38BDF8",
-  },
-];
-
 export function SectorsAndPartnershipsSection() {
   return (
     <section
@@ -152,6 +131,7 @@ export function SectorsAndPartnershipsSection() {
                   <img
                     src={sector.image}
                     alt={sector.imageAlt}
+                    loading="eager"
                     className="h-full w-full object-cover"
                   />
                 </div>
@@ -173,7 +153,7 @@ export function SectorsAndPartnershipsSection() {
                       {sector.highlights.map((item) => (
                         <li
                           key={item}
-                          className="flex items-start gap-2 text-xs leading-relaxed text-[#475569]"
+                          className="flex items-start gap-2 text-xs leading-snug text-[#475569]"
                         >
                           <CheckCircle2
                             className="mt-0.5 h-3.5 w-3.5 shrink-0"
@@ -210,26 +190,6 @@ export function SectorsAndPartnershipsSection() {
           })}
         </div>
 
-        {/* Mini Strip: Örnek Uygulama Senaryoları */}
-        <Reveal delay={0.08} className="mt-8">
-          <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
-            {APPLICATION_SCENARIOS.map((scenario) => (
-              <div
-                key={scenario.title}
-                style={{ borderTopColor: scenario.accent }}
-                className="surface-card rounded-2xl border-t-[3px] p-5"
-              >
-                <p className="font-display text-sm font-bold text-[#161D27]">
-                  {scenario.title}
-                </p>
-                <p className="mt-2 text-xs leading-relaxed text-[#475569] sm:text-sm">
-                  {scenario.description}
-                </p>
-              </div>
-            ))}
-          </div>
-        </Reveal>
-
         {/* Strategic Dark Band: Kurumsal İş Birliği Kutusu */}
         <Reveal delay={0.1} className="mt-10">
           <div
@@ -254,22 +214,14 @@ export function SectorsAndPartnershipsSection() {
                   Sabit yazılım veya teknik ekip maliyeti üstlenmeden
                   üyelerinize kendi logonuzla ihracat ve pazar doğrulama hizmeti
                   sunun; ortak merkez kurun veya kuluçka gruplarınızı toplu test
-                  edin. Protokol öncesi seçeceğiniz 1 üye firmanız veya
-                  girişiminiz için 1–2 iş gününde ücretsiz örnek simülasyon
-                  hazırlıyoruz.
+                  edin.
                 </p>
               </div>
 
               <div className="flex flex-col items-start gap-4 lg:col-span-4 lg:items-end">
-                <div className="w-full rounded-2xl border border-white/10 bg-[#222832] p-4 lg:max-w-xs">
-                  <div className="flex items-center gap-2.5 text-xs font-semibold text-white">
-                    <Building2 className="h-4 w-4 text-[#F59E0B]" />
-                    <span>Protokol Öncesi Ücretsiz Örnek</span>
-                  </div>
-                  <p className="mt-1.5 text-xs leading-relaxed text-[#CBD5E1]">
-                    Seçeceğiniz 1 üye firma için 1–2 iş gününde örnek simülasyon
-                    raporu.
-                  </p>
+                <div className="inline-flex items-center gap-2 rounded-full border border-[#F59E0B]/40 bg-[#1E2633] px-4 py-2 text-xs font-semibold text-[#F59E0B]">
+                  <Building2 className="h-4 w-4 shrink-0" />
+                  <span>1–2 İş Gününde Ücretsiz Örnek Simülasyon</span>
                 </div>
 
                 <Link

@@ -42,13 +42,13 @@ export function ProductsSection() {
 
                 <div className="flex flex-1 flex-col p-6">
                   {/* Horizontal Product Logo directly on clean white surface */}
-                  <div className="flex min-h-[48px] items-center">
+                  <div className="flex min-h-[60px] items-center">
                     <BrandImage
                       src={product.logoSrc}
                       alt={`${product.name} — ${product.subtitle}`}
                       width={230}
-                      height={52}
-                      className="h-10 w-auto max-w-[215px] object-contain"
+                      height={60}
+                      className="h-auto w-[225px] max-w-full object-contain object-left"
                       fallbackNode={
                         <span className="font-display text-lg font-extrabold text-[#161D27]">
                           {product.name}

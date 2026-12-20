@@ -1,14 +1,7 @@
 "use client";
 
 import React from "react";
-import {
-  Activity,
-  CheckCircle2,
-  FileSignature,
-  Lock,
-  UserCheck,
-  XCircle,
-} from "lucide-react";
+import { CheckCircle2, XCircle } from "lucide-react";
 import { Reveal } from "@/components/MotionPrimitives";
 
 const COMPARISON_ROWS = [
@@ -39,37 +32,6 @@ const COMPARISON_ROWS = [
       "Birbirinden kopuk programlar, manuel veri aktarımı ve büyümeyi yavaşlatan yamalar.",
     nevWay:
       "İşiniz büyüdükçe genişleyen bütünleşik mimari, net maliyet ve ölçülebilir sonuç.",
-  },
-];
-
-const GOVERNANCE_STRIP = [
-  {
-    icon: Lock,
-    accent: "#10B981",
-    title: "KVKK & Kapalı Devre",
-    description:
-      "Verileriniz şifreli ve dışa kapalı altyapıda saklanır; üçüncü taraflarla paylaşılmaz.",
-  },
-  {
-    icon: UserCheck,
-    accent: "#F59E0B",
-    title: "Tek Kurumsal Muhatap",
-    description:
-      "Acil durumlarda doğrudan müdahale eden ve sonuçtan sorumluluk alan teknik ekip.",
-  },
-  {
-    icon: Activity,
-    accent: "#1C8BF2",
-    title: "7/24 İzleme & Bakım",
-    description:
-      "Düzenli güvenlik denetimleri ve hız optimizasyonu ile kesintisiz altyapı.",
-  },
-  {
-    icon: FileSignature,
-    accent: "#F59E0B",
-    title: "Yazılı & Şeffaf Kapsam",
-    description:
-      "Entegrasyon takvimi ve sorumluluk sınırları ilk günden yazılı olarak netleşir.",
   },
 ];
 
@@ -144,30 +106,6 @@ export function WhyNevSection() {
           </div>
         </Reveal>
 
-        {/* Unboxed Single-Row 4-Column Governance Assurance Row */}
-        <Reveal delay={0.12} className="mt-10 border-t border-slate-200 pt-10">
-          <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
-            {GOVERNANCE_STRIP.map((card) => {
-              const Icon = card.icon;
-              return (
-                <div key={card.title} className="min-w-0">
-                  <div className="flex items-center gap-2.5">
-                    <Icon
-                      className="h-4 w-4 shrink-0"
-                      style={{ color: card.accent }}
-                    />
-                    <h3 className="font-display text-sm font-bold text-[#161D27]">
-                      {card.title}
-                    </h3>
-                  </div>
-                  <p className="mt-2 text-xs leading-relaxed text-[#475569] sm:text-sm">
-                    {card.description}
-                  </p>
-                </div>
-              );
-            })}
-          </div>
-        </Reveal>
       </div>
     </section>
   );

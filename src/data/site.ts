@@ -26,8 +26,8 @@ export const COMPANY_CONTACT = {
   phoneDisplay: "+90 543 361 92 39",
   phoneHref: "tel:+905433619239",
   whatsappHref: "https://wa.me/905433619239",
-  shortAddress: "Batışehir Sitesi, K2 Rezidans, Kat: 1 İstanbul",
-  address: "Batışehir Sitesi, K2 Rezidans, Kat: 1 İstanbul",
+  shortAddress: "Batışehir Sitesi, K2 Rezidans Kat: 1 İstanbul",
+  address: "Batışehir Sitesi, K2 Rezidans Kat: 1 İstanbul",
   city: "İstanbul",
   domain: "https://nevdijital.com",
 } as const;
@@ -43,11 +43,11 @@ export const PRODUCT_SUMMARIES: ProductSummary[] = [
     heroBadge: "Risk Koruması Aktif",
     heroBenefit: "Harcama öncesi 1–2 iş gününde senaryo ve bütçe doğrulaması",
     summary:
-      "Yeni ürün, fiyat, reklam veya ihracat kararınızı bütçe harcamadan 1–2 iş gününde test edin. Riskli senaryoları önceden görün, kaynak israfını durdurun.",
+      "Yeni ürün, fiyatlandırma, kampanya veya ihracat yatırımlarınızı gerçek sermaye bağlamadan önce 1–2 iş gününde simüle edin.",
     bullets: [
-      "Harcama öncesi senaryo ve risk testi",
-      "Reklam israfını önleyen erken uyarı",
-      "Net, ölçülebilir aksiyon planı",
+      "Harcama öncesi çoklu senaryo ve bütçe testi",
+      "Reklam ve pazar israfını önleyen erken risk uyarısı",
+      "Yönetim kuruluna hazır, ölçülebilir aksiyon raporu",
     ],
     ctaLabel: "NevOasis'i İncele",
     href: "/urunler/nevoasis",
@@ -71,11 +71,11 @@ export const PRODUCT_SUMMARIES: ProductSummary[] = [
     heroBenefit:
       "Marka kalkanıyla çoklu kanal yayın takvimi, SEO ve gelen kutusu",
     summary:
-      "Marka dilinize ve yasaklı kelime kalkanına sadık kalarak metin, görsel ve SEO içerikleri üretin. İster tam otopilot, ister telefondan tek tık onay ile tüm kanalları tek merkezden yönetin.",
+      "Tüm dijital kanallarınızda marka dilinizi bozmadan düzenli içerik üretin ve müşteri iletişimini tek panelden yönetin.",
     bullets: [
-      "Marka kuralları ve yasaklı kelime kalkanı",
-      "Yapay zekâ sınıflandırmalı tek gelen kutusu",
-      "İster otopilot, ister mobilden tek tık onay",
+      "Kuruma özel marka kuralları ve yasaklı kelime kalkanı",
+      "Yapay zekâ sınıflandırmalı birleşik gelen kutusu",
+      "İster tam otopilot, ister mobilden tek tık onay akışı",
     ],
     ctaLabel: "NevPilot'u İncele",
     href: "/urunler/nevpilot",
@@ -99,11 +99,11 @@ export const PRODUCT_SUMMARIES: ProductSummary[] = [
     heroBenefit:
       "Pazaryeri siparişleri, anlık stok düşümü ve ayrı TL / USD kasalar",
     summary:
-      "Trendyol, ÇiçekSepeti, Amazon ve kendi sitenizden gelen siparişleri tek ekranda toplayın. Otomatik stok düşümü ve birbirine karışmayan ayrı TL / USD kasaları ile operasyonu hatasız yürütün.",
+      "Çoklu pazaryeri satışlarınızı, depo envanterinizi ve iç/dış piyasa finans akışınızı tek yönetici ekranında birleştirin.",
     bullets: [
-      "Trendyol, ÇiçekSepeti ve Amazon bağlantısı",
+      "Trendyol, ÇiçekSepeti, Amazon ve web sitesi canlı senkronu",
       "Birbirine karışmayan ayrı TL ve USD kasa takibi",
-      "Otomatik stok düşümü, müşteri takibi ve görev panosu",
+      "Otomatik stok düşümü, müşteri kartları ve ekip görev panosu",
     ],
     ctaLabel: "NevCore'u İncele",
     href: "/urunler/nevcore",

@@ -52,7 +52,7 @@ export function TransformationSection() {
               Ekipler haftasının üçte birini stok eşitleme, fiyat güncelleme,
               manuel fatura takibi ve kopuk ekranlar arasında veri taşımaya
               harcıyor. Yeni bir pazaryerine veya ihracata açılmak aylar
-              sürerken kontrol kayboluyor.
+              sürerken operasyonel kontrol kayboluyor.
             </p>
 
             <div className="mt-8 space-y-5">

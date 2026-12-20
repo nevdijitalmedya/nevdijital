@@ -87,7 +87,8 @@ export function ContactSection({ defaultTopic }: ContactSectionProps) {
 
             <p className="mt-3 text-sm leading-relaxed text-[#475569] sm:text-base">
               Teknik ekibimiz sistemi canlı olarak göstersin, mevcut
-              programlarınıza en uygun yol haritasını birlikte çıkaralım.
+              programlarınıza ve iş akışınıza en uygun yol haritasını 15
+              dakikalık görüşmede birlikte çıkaralım.
             </p>
 
             <div className="mt-5 inline-flex items-center gap-2.5 rounded-full border border-slate-200 bg-white px-4 py-2 text-xs font-semibold text-[#161D27] shadow-xs sm:text-sm">
