@@ -72,9 +72,9 @@ export default function RootLayout({
   return (
     <html
       lang="tr"
-      className={`${plusJakartaSans.variable} ${inter.variable} dark`}
+      className={`${plusJakartaSans.variable} ${inter.variable}`}
     >
-      <body className="min-h-screen bg-[#161B22] text-white selection:bg-[#F59E0B]/25 selection:text-white">
+      <body className="min-h-screen bg-white text-[#161D27] selection:bg-[#1C8BF2]/15 selection:text-[#161D27]">
         {children}
       </body>
     </html>

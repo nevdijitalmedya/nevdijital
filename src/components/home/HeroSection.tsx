@@ -3,85 +3,81 @@
 import React from "react";
 import Link from "next/link";
 import { motion } from "framer-motion";
-import {
-  Activity,
-  ArrowDown,
-  ArrowRight,
-  Layers,
-  Lock,
-  UserCheck,
-} from "lucide-react";
+import { Activity, ArrowRight, Lock, UserCheck } from "lucide-react";
 import { BrandImage } from "@/components/BrandImage";
 import { PRODUCT_SUMMARIES } from "@/data/site";
 
-const TRUST_BADGES = [
-  {
-    icon: Lock,
-    label: "KVKK & Kapalı Devre",
-    iconColor: "#10B981",
-  },
-  {
-    icon: Activity,
-    label: "7/24 Kesintisiz Altyapı",
-    iconColor: "#38BDF8",
-  },
-  {
-    icon: UserCheck,
-    label: "Tek Kurumsal Muhatap",
-    iconColor: "#F59E0B",
-  },
-  {
-    icon: Layers,
-    label: "Mevcut Programlarla Tam Uyum",
-    iconColor: "#38BDF8",
-  },
+const TRUST_ITEMS = [
+  { icon: Lock, label: "KVKK & Kapalı Devre", color: "#10B981" },
+  { icon: Activity, label: "7/24 Kesintisiz Altyapı", color: "#38BDF8" },
+  { icon: UserCheck, label: "Tek Kurumsal Muhatap", color: "#F59E0B" },
 ];
 
 const PRODUCT_TITLE_COLORS: Record<string, string> = {
-  nevoasis: "#F59E0B",
-  nevpilot: "#38BDF8",
-  nevcore: "#10B981",
+  nevoasis: "#D97706",
+  nevpilot: "#1C8BF2",
+  nevcore: "#059669",
 };
 
-const PRODUCT_BADGE_STYLES: Record<string, string> = {
-  nevoasis: "bg-[#F59E0B] text-[#111827] border-transparent font-semibold",
-  nevpilot: "bg-[#1C8BF2]/20 text-[#38BDF8] border-[#38BDF8]/30 font-semibold",
-  nevcore: "bg-[#10B981]/20 text-[#34D399] border-[#10B981]/30 font-semibold",
+const PRODUCT_ROLE_TEXT: Record<string, string> = {
+  nevoasis: "Stratejik Karar — Harcama öncesi senaryo ve bütçe doğrulaması",
+  nevpilot: "Sosyal Medya Otomasyonu — Marka kalkanı ve tek tık onay",
+  nevcore: "Operasyon & TL/USD Kasa — Pazaryeri, canlı stok ve çift kasa",
 };
+
+const PRODUCT_PILL_STYLES: Record<string, string> = {
+  nevoasis: "bg-[#FEF3C7] text-[#92400E] border-[#FDE68A]",
+  nevpilot: "bg-[#DBEAFE] text-[#1E40AF] border-[#BFDBFE]",
+  nevcore: "bg-[#D1FAE5] text-[#065F46] border-[#A7F3D0]",
+};
+
+const CONNECTED_SYSTEMS = [
+  "ERP / Muhasebe",
+  "Depo & Stok",
+  "Pazaryerleri",
+  "Bayi Portalları",
+];
 
 export function HeroSection() {
   return (
-    <section className="relative overflow-hidden border-b border-white/10 bg-[#161B22] pt-12 pb-14 sm:pt-16 sm:pb-16 lg:pt-20 lg:pb-20">
-      {/* Subtle Dot-Matrix & Oasis Amber / Pilot Blue Radial Light Wash */}
+    <section className="relative flex min-h-[84vh] items-center overflow-hidden bg-gradient-to-br from-[#161D27] via-[#1B2432] to-[#212C3B] py-14 sm:py-16 lg:py-20">
+      {/* Organic Wavy Background Layers & Ambient Glow */}
       <div
         aria-hidden="true"
-        className="dot-matrix-dark pointer-events-none absolute inset-0"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_60%_50%_at_16%_20%,rgba(245,158,11,0.06),transparent_65%),radial-gradient(ellipse_65%_55%_at_84%_24%,rgba(28,139,242,0.06),transparent_65%)]"
+        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_55%_50%_at_18%_25%,rgba(245,158,11,0.08),transparent_65%),radial-gradient(ellipse_60%_55%_at_82%_28%,rgba(28,139,242,0.1),transparent_65%)]"
       />
       <svg
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 h-full w-full opacity-[0.06]"
-        viewBox="0 0 1440 720"
+        className="pointer-events-none absolute inset-0 h-full w-full"
+        viewBox="0 0 1440 800"
         fill="none"
         preserveAspectRatio="none"
       >
         <path
-          d="M-60 520C280 420 520 260 880 300C1140 328 1310 210 1500 140"
-          stroke="#FFFFFF"
-          strokeWidth="1.2"
+          d="M-80 560C220 440 480 620 820 480C1120 355 1290 430 1520 260L1520 840L-80 840Z"
+          fill="#1C8BF2"
+          fillOpacity="0.06"
         />
         <path
-          d="M-40 620C340 500 620 380 960 420C1210 448 1360 350 1520 290"
+          d="M-80 650C260 540 560 690 920 550C1200 440 1350 490 1520 360L1520 840L-80 840Z"
+          fill="#F59E0B"
+          fillOpacity="0.05"
+        />
+        <path
+          d="M-40 490C310 380 580 520 920 390C1180 290 1340 340 1500 200"
           stroke="#38BDF8"
-          strokeWidth="1.1"
-          strokeDasharray="6 8"
+          strokeOpacity="0.16"
+          strokeWidth="1.4"
+        />
+        <path
+          d="M-40 590C340 490 610 610 960 480C1220 385 1370 430 1520 300"
+          stroke="#F59E0B"
+          strokeOpacity="0.14"
+          strokeWidth="1.2"
         />
       </svg>
 
-      <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="relative mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-10">
           {/* Left Copy Column */}
           <div className="min-w-0 lg:col-span-6">
@@ -89,7 +85,7 @@ export function HeroSection() {
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
-              className="font-display text-3xl leading-[1.12] font-extrabold tracking-tight text-white sm:text-4xl lg:text-[2.75rem] xl:text-[3.05rem]"
+              className="font-display text-4xl leading-[1.12] font-bold tracking-tight text-white lg:text-5xl"
             >
               Mevcut Sistemlerinizi Tek Merkezde Birleştirin.{" "}
               <span className="text-[#F59E0B]">Onay Sizde,</span>{" "}
@@ -104,14 +100,12 @@ export function HeroSection() {
                 delay: 0.08,
                 ease: [0.22, 1, 0.36, 1],
               }}
-              className="mt-6 max-w-xl text-base leading-relaxed text-[#CBD5E1] sm:text-lg"
+              className="mt-6 max-w-xl text-lg leading-relaxed text-slate-200"
             >
               Programlarınızı değiştirmeden birbirine bağlıyoruz. Tekrar eden
               işleri güvenli otomasyonlara devrediyor, harcama öncesi
-              kararlarınızı test ediyor ve{" "}
-              <strong className="font-semibold text-white">
-                7/24 canlı destek sunan yazılımlar kuruyoruz.
-              </strong>
+              kararlarınızı test ediyor ve 7/24 canlı destek sunan yazılımlar
+              kuruyoruz.
             </motion.p>
 
             <motion.div
@@ -126,22 +120,40 @@ export function HeroSection() {
             >
               <Link
                 href="#iletisim"
-                className="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl bg-[#F59E0B] px-6 py-3.5 text-sm font-semibold text-[#111827] shadow-sm transition-colors hover:bg-[#FBBF24]"
+                className="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full bg-[#F59E0B] px-6 py-3.5 text-sm font-semibold text-[#111827] shadow-sm transition-colors hover:bg-[#FBBF24]"
               >
                 <span>Ücretsiz Canlı Demo Alın</span>
                 <ArrowRight className="h-4 w-4" />
               </Link>
               <Link
                 href="#urunler"
-                className="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-white/15 bg-[#222832] px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:border-[#F59E0B] hover:bg-[#252C37]"
+                className="inline-flex items-center justify-center whitespace-nowrap rounded-full bg-white px-6 py-3.5 text-sm font-semibold text-[#161D27] transition-colors hover:bg-slate-100"
               >
-                <span>Ürünlerimizi İnceleyin</span>
-                <ArrowDown className="h-4 w-4" />
+                Ürünlerimizi İnceleyin
               </Link>
+            </motion.div>
+
+            {/* Unboxed Trust Row */}
+            <motion.div
+              initial={{ opacity: 0, y: 12 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{
+                duration: 0.5,
+                delay: 0.22,
+                ease: [0.22, 1, 0.36, 1],
+              }}
+              className="mt-9 flex flex-wrap items-center gap-x-6 gap-y-2.5 text-xs font-medium text-slate-200 sm:text-sm"
+            >
+              {TRUST_ITEMS.map(({ icon: Icon, label, color }) => (
+                <span key={label} className="inline-flex items-center gap-2 whitespace-nowrap">
+                  <Icon className="h-4 w-4 shrink-0" style={{ color }} />
+                  <span>{label}</span>
+                </span>
+              ))}
             </motion.div>
           </div>
 
-          {/* Right Column: 3 Compact Matte Product Cards */}
+          {/* Right Column: Frends-Style Rounded Light Ecosystem Card */}
           <div className="min-w-0 lg:col-span-6">
             <motion.div
               initial={{ opacity: 0, y: 18 }}
@@ -151,18 +163,39 @@ export function HeroSection() {
                 delay: 0.12,
                 ease: [0.22, 1, 0.36, 1],
               }}
-              className="mx-auto max-w-xl space-y-3.5"
+              className="rounded-3xl border border-white/20 bg-[#F8F9FB] p-6 text-[#161D27] shadow-2xl lg:p-8"
             >
-              {PRODUCT_SUMMARIES.map((product) => (
-                <Link
-                  key={product.id}
-                  href={product.href}
-                  style={{ borderLeftColor: product.accentColor }}
-                  className="matte-card group block rounded-2xl border-l-[3px] p-4 sm:p-5"
-                >
-                  <div className="flex flex-wrap items-center justify-between gap-3">
-                    <div className="flex items-center gap-3.5">
-                      <span className="flex h-[68px] w-[68px] shrink-0 items-center justify-center overflow-hidden rounded-xl bg-slate-100 p-1.5 shadow-xs">
+              {/* Hub Header */}
+              <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 pb-4">
+                <div className="flex items-center gap-3">
+                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#161D27] text-[#F59E0B]">
+                    <Lock className="h-4 w-4" />
+                  </span>
+                  <div>
+                    <p className="font-display text-sm font-bold text-[#161D27] sm:text-base">
+                      NEV Dijital Kapalı Devre Merkez
+                    </p>
+                    <p className="text-xs text-[#475569]">
+                      Tüm ürün ve sistemleriniz tek merkezde haberleşir
+                    </p>
+                  </div>
+                </div>
+                <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-[11px] font-semibold whitespace-nowrap text-[#065F46]">
+                  <span className="h-1.5 w-1.5 rounded-full bg-[#10B981]" />
+                  <span>Şifreli &amp; Çift Yönlü</span>
+                </span>
+              </div>
+
+              {/* 3 Product Rows */}
+              <div className="mt-5 space-y-3">
+                {PRODUCT_SUMMARIES.map((product) => (
+                  <Link
+                    key={product.id}
+                    href={product.href}
+                    className="group flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-slate-200/90 bg-white p-3.5 transition-colors hover:border-slate-300"
+                  >
+                    <div className="flex min-w-0 flex-1 items-center gap-3.5">
+                      <span className="flex h-16 w-16 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-slate-200/80 bg-[#F8F9FB] p-1">
                         <BrandImage
                           src={product.iconSrc}
                           alt={`${product.name} ikonu`}
@@ -179,56 +212,47 @@ export function HeroSection() {
                           }
                         />
                       </span>
-                      <div>
+                      <div className="min-w-0">
                         <p
-                          className="font-display text-base font-bold"
+                          className="font-display text-sm font-bold sm:text-base"
                           style={{ color: PRODUCT_TITLE_COLORS[product.id] }}
                         >
                           {product.name}
                         </p>
-                        <p className="text-xs font-medium text-[#E2E8F0]">
-                          {product.subtitle}
+                        <p className="mt-0.5 text-xs leading-snug text-[#475569]">
+                          {PRODUCT_ROLE_TEXT[product.id]}
                         </p>
                       </div>
                     </div>
 
                     <span
-                      className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs whitespace-nowrap ${PRODUCT_BADGE_STYLES[product.id]}`}
+                      className={`inline-flex shrink-0 items-center rounded-full border px-3 py-1 text-[11px] font-semibold whitespace-nowrap ${PRODUCT_PILL_STYLES[product.id]}`}
                     >
-                      <span>{product.heroBadge}</span>
+                      {product.heroBadge}
                     </span>
-                  </div>
+                  </Link>
+                ))}
+              </div>
 
-                  <p className="mt-3.5 border-t border-white/[0.08] pt-3 text-xs leading-relaxed text-[#94A3B8] sm:text-sm">
-                    {product.heroBenefit}
-                  </p>
-                </Link>
-              ))}
+              {/* Connection Ring */}
+              <div className="mt-5 border-t border-slate-200 pt-4">
+                <p className="text-[11px] font-bold tracking-wider text-[#64748B] uppercase">
+                  Bağlı Sistemler
+                </p>
+                <div className="mt-2.5 flex flex-wrap gap-2">
+                  {CONNECTED_SYSTEMS.map((sys) => (
+                    <span
+                      key={sys}
+                      className="rounded-full bg-slate-200/75 px-3 py-1 text-xs font-semibold text-[#161D27]"
+                    >
+                      {sys}
+                    </span>
+                  ))}
+                </div>
+              </div>
             </motion.div>
           </div>
         </div>
-
-        {/* Bottom Trust Strip: 4 Items Single-Line on Desktop */}
-        <motion.div
-          initial={{ opacity: 0, y: 12 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5, delay: 0.22, ease: [0.22, 1, 0.36, 1] }}
-          className="mt-12 grid grid-cols-1 gap-3 border-t border-white/10 pt-7 sm:grid-cols-2 lg:mt-14 lg:grid-cols-4"
-        >
-          {TRUST_BADGES.map(({ icon: Icon, label, iconColor }) => (
-            <div
-              key={label}
-              className="flex items-center gap-3 rounded-xl border border-white/10 bg-[#222832] px-3.5 py-2.5"
-            >
-              <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#181D24]">
-                <Icon className="h-4 w-4" style={{ color: iconColor }} />
-              </span>
-              <span className="whitespace-nowrap text-xs font-semibold text-white">
-                {label}
-              </span>
-            </div>
-          ))}
-        </motion.div>
       </div>
     </section>
   );

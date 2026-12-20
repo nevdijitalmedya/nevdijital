@@ -11,11 +11,11 @@ export function ProductsSection() {
   return (
     <section
       id="urunler"
-      className="scroll-mt-24 border-b border-white/10 bg-[#161B22] py-16 lg:py-20"
+      className="scroll-mt-24 bg-white py-16 lg:py-24"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal className="max-w-3xl">
-          <h2 className="font-display text-2xl font-extrabold text-white sm:text-3xl lg:text-4xl">
+          <h2 className="font-display text-2xl font-extrabold text-[#161D27] sm:text-3xl lg:text-4xl">
             İşletmeniz İçin Geliştirdiğimiz Ürünlerimiz
           </h2>
         </Reveal>
@@ -23,16 +23,16 @@ export function ProductsSection() {
         <StaggerGroup className="mt-10 grid grid-cols-1 gap-6 lg:grid-cols-3">
           {PRODUCT_SUMMARIES.map((product) => (
             <StaggerItem key={product.id} className="min-w-0">
-              <article className="matte-card group relative flex h-full flex-col overflow-hidden rounded-2xl">
-                {/* Top Color Accent */}
+              <article className="surface-card group relative flex h-full flex-col overflow-hidden rounded-2xl">
+                {/* Top 3px Brand Accent */}
                 <div
                   aria-hidden="true"
-                  className="h-1.5 w-full"
+                  className="h-[3px] w-full"
                   style={{ backgroundColor: product.accentColor }}
                 />
 
                 {/* Product Screenshot */}
-                <div className="relative aspect-[16/9] w-full overflow-hidden border-b border-white/10 bg-[#181D24]">
+                <div className="relative aspect-[16/9] w-full overflow-hidden border-b border-slate-200 bg-slate-100">
                   <img
                     src={product.cardImage}
                     alt={product.cardImageAlt}
@@ -41,8 +41,8 @@ export function ProductsSection() {
                 </div>
 
                 <div className="flex flex-1 flex-col p-6">
-                  {/* Horizontal Product Logo on Cool-Silver Plaque */}
-                  <div className="flex min-h-[52px] items-center rounded-xl bg-slate-200/95 px-3.5 py-2">
+                  {/* Horizontal Product Logo directly on clean white surface */}
+                  <div className="flex min-h-[48px] items-center">
                     <BrandImage
                       src={product.logoSrc}
                       alt={`${product.name} — ${product.subtitle}`}
@@ -50,25 +50,25 @@ export function ProductsSection() {
                       height={52}
                       className="h-10 w-auto max-w-[215px] object-contain"
                       fallbackNode={
-                        <span className="font-display text-lg font-extrabold text-[#111827]">
+                        <span className="font-display text-lg font-extrabold text-[#161D27]">
                           {product.name}
                         </span>
                       }
                     />
                   </div>
 
-                  <p className="mt-4 text-sm leading-relaxed text-[#CBD5E1]">
+                  <p className="mt-4 text-sm leading-relaxed text-[#475569]">
                     {product.summary}
                   </p>
 
-                  <ul className="mt-5 flex-1 space-y-2.5 border-t border-white/10 pt-4">
+                  <ul className="mt-5 flex-1 space-y-2.5 border-t border-slate-200 pt-4">
                     {product.bullets.map((bullet) => (
                       <li
                         key={bullet}
-                        className="flex items-start gap-2.5 text-sm text-[#E2E8F0]"
+                        className="flex items-start gap-2.5 text-sm text-[#161D27]"
                       >
                         <span
-                          className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full border border-white/10 bg-[#181D24]"
+                          className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#F4F6F9]"
                           style={{ color: product.accentColor }}
                         >
                           <Check className="h-3.5 w-3.5" />
@@ -81,7 +81,7 @@ export function ProductsSection() {
                   <div className="mt-6 pt-1">
                     <Link
                       href={product.href}
-                      className="inline-flex w-full items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-white/15 bg-[#181D24] px-5 py-3 text-sm font-semibold text-white transition-colors hover:border-[#F59E0B] hover:bg-[#F59E0B] hover:text-[#111827]"
+                      className="inline-flex w-full items-center justify-center gap-2 whitespace-nowrap rounded-full border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-[#161D27] transition-colors hover:border-[#161D27] hover:bg-[#161D27] hover:text-white"
                     >
                       <span>{product.ctaLabel}</span>
                       <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />

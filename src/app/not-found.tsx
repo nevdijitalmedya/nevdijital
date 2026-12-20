@@ -6,24 +6,24 @@ import { Footer } from "@/components/Footer";
 
 export default function NotFound() {
   return (
-    <div className="flex min-h-screen flex-col bg-[#161B22] text-white">
+    <div className="flex min-h-screen flex-col bg-[#F4F6F9] text-[#161D27]">
       <Navbar />
       <main className="flex flex-1 items-center justify-center px-4 py-24">
         <div className="max-w-md text-center">
-          <p className="text-xs font-semibold tracking-[0.14em] text-[#F59E0B] uppercase">
+          <p className="text-xs font-semibold tracking-[0.14em] text-[#1C8BF2] uppercase">
             404 · SAYFA BULUNAMADI
           </p>
-          <h1 className="mt-3 font-display text-3xl font-extrabold text-white sm:text-4xl">
+          <h1 className="mt-3 font-display text-3xl font-extrabold text-[#161D27] sm:text-4xl">
             Aradığınız Sayfa Taşınmış Olabilir.
           </h1>
-          <p className="mt-4 text-sm leading-relaxed text-[#CBD5E1]">
+          <p className="mt-4 text-sm leading-relaxed text-[#475569]">
             NEV Dijital ana sayfasına dönerek çözümlerimizi ve ürünlerimizi
             inceleyebilirsiniz.
           </p>
           <div className="mt-8">
             <Link
               href="/"
-              className="inline-flex items-center gap-2 whitespace-nowrap rounded-xl bg-[#F59E0B] px-5 py-3 text-sm font-semibold text-[#111827] transition-colors hover:bg-[#FBBF24]"
+              className="inline-flex items-center gap-2 whitespace-nowrap rounded-full bg-[#161D27] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#1C8BF2]"
             >
               <ArrowLeft className="h-4 w-4" />
               <span>Ana Sayfaya Dön</span>

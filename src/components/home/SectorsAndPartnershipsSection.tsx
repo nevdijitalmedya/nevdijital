@@ -130,11 +130,11 @@ export function SectorsAndPartnershipsSection() {
   return (
     <section
       id="sektorler"
-      className="scroll-mt-24 border-b border-white/10 bg-[#1B2028] py-12"
+      className="scroll-mt-24 border-y border-slate-200 bg-[#F4F6F9] py-16 lg:py-20"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal className="mb-6 max-w-3xl">
-          <h2 className="font-display text-2xl font-extrabold text-white sm:text-3xl lg:text-4xl">
+          <h2 className="font-display text-2xl font-extrabold text-[#161D27] sm:text-3xl lg:text-4xl">
             Her Sektörün İşleyişine Uygun Çözümler.
           </h2>
         </Reveal>
@@ -146,27 +146,26 @@ export function SectorsAndPartnershipsSection() {
             return (
               <article
                 key={sector.id}
-                className="flex h-full flex-col justify-between overflow-hidden rounded-2xl border border-white/10 bg-[#222832] shadow-lg transition-colors hover:border-[#F59E0B]/40"
+                className="flex h-full flex-col justify-between overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xs transition-colors hover:border-slate-300"
               >
-                <div className="relative h-32 w-full overflow-hidden bg-[#181D24]">
+                <div className="relative h-32 w-full overflow-hidden bg-slate-100">
                   <img
                     src={sector.image}
                     alt={sector.imageAlt}
                     className="h-full w-full object-cover"
                   />
-                  <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#222832]/80 via-transparent to-transparent" />
                 </div>
 
                 <div className="flex flex-1 flex-col justify-between p-4">
                   <div>
-                    <div className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-[#181D24] px-2.5 py-1 text-xs font-semibold text-[#E2E8F0]">
+                    <div className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-[#F4F6F9] px-2.5 py-1 text-xs font-semibold text-[#161D27]">
                       <span style={{ color: sector.accent }}>
                         <Icon className="h-3.5 w-3.5" />
                       </span>
                       <span>{sector.label}</span>
                     </div>
 
-                    <h3 className="mt-3 font-display text-sm font-semibold leading-snug text-white">
+                    <h3 className="mt-3 font-display text-sm font-semibold leading-snug text-[#161D27]">
                       {sector.summary}
                     </h3>
 
@@ -174,7 +173,7 @@ export function SectorsAndPartnershipsSection() {
                       {sector.highlights.map((item) => (
                         <li
                           key={item}
-                          className="flex items-start gap-2 text-xs leading-relaxed text-[#CBD5E1]"
+                          className="flex items-start gap-2 text-xs leading-relaxed text-[#475569]"
                         >
                           <CheckCircle2
                             className="mt-0.5 h-3.5 w-3.5 shrink-0"
@@ -186,22 +185,22 @@ export function SectorsAndPartnershipsSection() {
                     </ul>
                   </div>
 
-                  <div className="mt-3 flex flex-wrap items-center gap-1.5 border-t border-white/10 pt-3">
-                    <span className="text-xs font-semibold text-[#94A3B8]">
+                  <div className="mt-3 flex flex-wrap items-center gap-1.5 border-t border-slate-200 pt-3">
+                    <span className="text-xs font-semibold text-[#64748B]">
                       İlgili Çözümler:
                     </span>
                     {sector.recommendedProducts.map((prod) => (
                       <Link
                         key={prod.href}
                         href={prod.href}
-                        className="inline-flex items-center gap-1.5 whitespace-nowrap rounded-lg border border-white/10 bg-[#181D24] px-2.5 py-1 text-xs font-semibold text-white transition-colors hover:border-[#F59E0B] hover:text-[#F59E0B]"
+                        className="inline-flex items-center gap-1.5 whitespace-nowrap rounded-lg border border-slate-200 bg-[#F4F6F9] px-2.5 py-1 text-xs font-semibold text-[#161D27] transition-colors hover:border-[#1C8BF2] hover:text-[#1C8BF2]"
                       >
                         <span
                           className="h-2 w-2 rounded-full"
                           style={{ backgroundColor: prod.color }}
                         />
                         <span>{prod.name}</span>
-                        <ArrowRight className="h-3 w-3 text-[#94A3B8]" />
+                        <ArrowRight className="h-3 w-3 text-[#64748B]" />
                       </Link>
                     ))}
                   </div>
@@ -218,12 +217,12 @@ export function SectorsAndPartnershipsSection() {
               <div
                 key={scenario.title}
                 style={{ borderTopColor: scenario.accent }}
-                className="matte-card rounded-2xl border-t-[3px] p-5"
+                className="surface-card rounded-2xl border-t-[3px] p-5"
               >
-                <p className="font-display text-sm font-bold text-white">
+                <p className="font-display text-sm font-bold text-[#161D27]">
                   {scenario.title}
                 </p>
-                <p className="mt-2 text-xs leading-relaxed text-[#CBD5E1] sm:text-sm">
+                <p className="mt-2 text-xs leading-relaxed text-[#475569] sm:text-sm">
                   {scenario.description}
                 </p>
               </div>
@@ -235,7 +234,7 @@ export function SectorsAndPartnershipsSection() {
         <Reveal delay={0.1} className="mt-10">
           <div
             id="is-birlikleri"
-            className="scroll-mt-24 relative overflow-hidden rounded-3xl border border-white/10 bg-[#161B22] p-7 text-white shadow-xl shadow-black/40 sm:p-10"
+            className="scroll-mt-24 relative overflow-hidden rounded-3xl border border-white/10 bg-[#161D27] p-7 text-white shadow-xl shadow-slate-900/15 sm:p-10"
           >
             <div className="dot-matrix-dark pointer-events-none absolute inset-0 opacity-80" />
 
@@ -285,7 +284,7 @@ export function SectorsAndPartnershipsSection() {
                       );
                     }
                   }}
-                  className="inline-flex w-full items-center justify-center gap-2 whitespace-nowrap rounded-xl bg-[#F59E0B] px-5 py-3.5 text-sm font-semibold text-[#111827] shadow-sm transition-colors hover:bg-[#FBBF24] lg:w-auto"
+                  className="inline-flex w-full items-center justify-center gap-2 whitespace-nowrap rounded-full bg-[#F59E0B] px-5 py-3.5 text-sm font-semibold text-[#111827] shadow-sm transition-colors hover:bg-[#FBBF24] lg:w-auto"
                 >
                   <span>Kurumsal İş Birliği Görüşmesi Planlayın</span>
                   <ArrowRight className="h-4 w-4" />

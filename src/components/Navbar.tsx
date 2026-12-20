@@ -9,9 +9,9 @@ import { BrandLogo } from "@/components/BrandLogo";
 import { COMPANY_CONTACT, NAV_LINKS, PRODUCT_SUMMARIES } from "@/data/site";
 
 const PRODUCT_TITLE_COLORS: Record<string, string> = {
-  nevoasis: "#F59E0B",
-  nevpilot: "#38BDF8",
-  nevcore: "#10B981",
+  nevoasis: "#D97706",
+  nevpilot: "#1C8BF2",
+  nevcore: "#059669",
 };
 
 export function Navbar() {
@@ -44,24 +44,24 @@ export function Navbar() {
   }, []);
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b border-white/10 bg-[#161B22]/95 backdrop-blur-md">
+    <header className="sticky top-0 z-50 w-full border-b border-slate-200 bg-white/95 backdrop-blur-md">
       <div className="mx-auto flex h-[78px] max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
         <Link
           href="/"
           aria-label="NEV Dijital Ana Sayfa"
-          className="rounded-lg py-1 transition-opacity hover:opacity-95"
+          className="rounded-lg py-1 transition-opacity hover:opacity-90"
         >
-          <BrandLogo showSubtitle />
+          <BrandLogo variant="light" showSubtitle />
         </Link>
 
         {/* Desktop Nav */}
         <nav
           aria-label="Ana gezinme"
-          className="hidden items-center gap-1 lg:flex"
+          className="hidden items-center gap-2 lg:flex xl:gap-5"
         >
           <Link
             href={NAV_LINKS[0].href}
-            className="whitespace-nowrap rounded-lg px-3 py-2 text-sm font-medium text-[#E2E8F0] transition-colors hover:bg-white/[0.05] hover:text-[#F59E0B]"
+            className="whitespace-nowrap rounded-lg px-2.5 py-2 text-sm font-medium text-[#1E2633] transition-colors hover:text-[#1C8BF2]"
           >
             {NAV_LINKS[0].label}
           </Link>
@@ -78,12 +78,12 @@ export function Navbar() {
               onClick={() => setDropdownOpen((prev) => !prev)}
               aria-expanded={dropdownOpen}
               aria-haspopup="true"
-              className="inline-flex items-center gap-1.5 whitespace-nowrap rounded-lg px-3 py-2 text-sm font-medium text-[#E2E8F0] transition-colors hover:bg-white/[0.05] hover:text-[#F59E0B]"
+              className="inline-flex items-center gap-1.5 whitespace-nowrap rounded-lg px-2.5 py-2 text-sm font-medium text-[#1E2633] transition-colors hover:text-[#1C8BF2]"
             >
               Ürünlerimiz
               <ChevronDown
-                className={`h-4 w-4 text-[#94A3B8] transition-transform duration-200 ${
-                  dropdownOpen ? "rotate-180 text-[#F59E0B]" : ""
+                className={`h-4 w-4 text-slate-400 transition-transform duration-200 ${
+                  dropdownOpen ? "rotate-180 text-[#1C8BF2]" : ""
                 }`}
               />
             </button>
@@ -97,8 +97,8 @@ export function Navbar() {
                   transition={{ duration: 0.16, ease: "easeOut" }}
                   className="absolute left-1/2 top-full w-[440px] -translate-x-1/2 pt-2"
                 >
-                  <div className="overflow-hidden rounded-2xl border border-white/10 bg-[#222832] p-2 shadow-2xl shadow-black/60">
-                    <div className="px-3 py-2 text-[11px] font-semibold tracking-[0.12em] text-[#94A3B8] uppercase">
+                  <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white p-2 shadow-xl shadow-slate-900/10">
+                    <div className="px-3 py-2 text-[11px] font-semibold tracking-[0.12em] text-slate-500 uppercase">
                       Kurumsal Yazılım Ürünlerimiz
                     </div>
                     <div className="space-y-1">
@@ -107,9 +107,9 @@ export function Navbar() {
                           key={product.id}
                           href={product.href}
                           onClick={() => setDropdownOpen(false)}
-                          className="group flex items-start gap-3.5 rounded-xl p-3 transition-colors hover:bg-[#252C37]"
+                          className="group flex items-start gap-3.5 rounded-xl p-3 transition-colors hover:bg-[#F4F6F9]"
                         >
-                          <span className="mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-lg bg-slate-100 p-1">
+                          <span className="mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-slate-200 bg-[#F8F9FB] p-1">
                             <BrandImage
                               src={product.iconSrc}
                               alt={`${product.name} ikonu`}
@@ -134,22 +134,22 @@ export function Navbar() {
                               >
                                 {product.name}
                               </span>
-                              <span className="rounded-full border border-white/10 bg-[#181D24] px-2.5 py-0.5 text-[10px] font-semibold whitespace-nowrap text-[#CBD5E1]">
+                              <span className="rounded-full border border-slate-200 bg-[#F4F6F9] px-2.5 py-0.5 text-[10px] font-semibold whitespace-nowrap text-[#475569]">
                                 {product.subtitle}
                               </span>
                             </span>
-                            <span className="mt-1 block text-xs leading-relaxed text-[#CBD5E1]">
+                            <span className="mt-1 block text-xs leading-relaxed text-[#475569]">
                               {product.navDescription}
                             </span>
                           </span>
                         </Link>
                       ))}
                     </div>
-                    <div className="mt-1 border-t border-white/10 px-3 pt-2 pb-1.5">
+                    <div className="mt-1 border-t border-slate-200 px-3 pt-2 pb-1.5">
                       <Link
                         href="/#urunler"
                         onClick={() => setDropdownOpen(false)}
-                        className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#F59E0B] transition-colors hover:text-[#FBBF24]"
+                        className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#1C8BF2] transition-colors hover:text-[#161D27]"
                       >
                         Tüm ürünleri karşılaştırın
                         <ArrowRight className="h-3.5 w-3.5" />
@@ -165,20 +165,20 @@ export function Navbar() {
             <Link
               key={item.href}
               href={item.href}
-              className="whitespace-nowrap rounded-lg px-3 py-2 text-sm font-medium text-[#E2E8F0] transition-colors hover:bg-white/[0.05] hover:text-[#F59E0B]"
+              className="whitespace-nowrap rounded-lg px-2.5 py-2 text-sm font-medium text-[#1E2633] transition-colors hover:text-[#1C8BF2]"
             >
               {item.label}
             </Link>
           ))}
         </nav>
 
-        {/* Desktop WhatsApp + CTA + Mobile Toggle */}
+        {/* Desktop WhatsApp + Pill CTA + Mobile Toggle */}
         <div className="flex items-center gap-3">
           <a
             href={COMPANY_CONTACT.whatsappHref}
             target="_blank"
             rel="noopener noreferrer"
-            className="hidden items-center gap-2 whitespace-nowrap rounded-xl border border-white/15 bg-[#222832] px-3.5 py-2 text-sm font-semibold text-white transition-colors hover:border-[#25D366]/60 hover:bg-[#252C37] lg:inline-flex"
+            className="hidden items-center gap-2 whitespace-nowrap rounded-full border border-slate-200/90 px-3.5 py-2 text-sm font-semibold text-[#1E2633] transition-colors hover:border-slate-300 hover:bg-slate-50 lg:inline-flex"
           >
             <svg
               width="16"
@@ -195,7 +195,7 @@ export function Navbar() {
 
           <Link
             href="/#iletisim"
-            className="hidden items-center gap-1.5 whitespace-nowrap rounded-xl bg-[#F59E0B] px-4 py-2.5 text-sm font-semibold text-[#111827] shadow-sm transition-colors hover:bg-[#FBBF24] sm:inline-flex"
+            className="hidden items-center gap-1.5 whitespace-nowrap rounded-full bg-[#161D27] px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-[#1C8BF2] sm:inline-flex"
           >
             <span>Ücretsiz Canlı Demo</span>
             <ArrowRight className="h-4 w-4" />
@@ -206,7 +206,7 @@ export function Navbar() {
             onClick={() => setMobileOpen((prev) => !prev)}
             aria-label={mobileOpen ? "Menüyü kapat" : "Menüyü aç"}
             aria-expanded={mobileOpen}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-white/15 bg-[#222832] text-white transition-colors hover:bg-[#252C37] lg:hidden"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-slate-200 bg-white text-[#1E2633] transition-colors hover:bg-slate-50 lg:hidden"
           >
             {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>
@@ -221,26 +221,26 @@ export function Navbar() {
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.22, ease: "easeInOut" }}
-            className="overflow-hidden border-t border-white/10 bg-[#161B22] lg:hidden"
+            className="overflow-hidden border-t border-slate-200 bg-white lg:hidden"
           >
             <div className="mx-auto max-w-7xl space-y-2 px-4 py-5 sm:px-6">
               <Link
                 href={NAV_LINKS[0].href}
                 onClick={() => setMobileOpen(false)}
-                className="block rounded-xl px-3.5 py-2.5 text-sm font-medium text-[#E2E8F0] hover:bg-white/[0.06] hover:text-white"
+                className="block rounded-xl px-3.5 py-2.5 text-sm font-medium text-[#1E2633] hover:bg-[#F4F6F9] hover:text-[#1C8BF2]"
               >
                 {NAV_LINKS[0].label}
               </Link>
 
-              <div className="rounded-xl border border-white/10 bg-[#222832] p-2">
+              <div className="rounded-xl border border-slate-200 bg-[#F4F6F9] p-2">
                 <button
                   type="button"
                   onClick={() => setMobileProductsOpen((p) => !p)}
-                  className="flex w-full items-center justify-between rounded-lg px-2 py-1.5 text-sm font-bold text-white"
+                  className="flex w-full items-center justify-between rounded-lg px-2 py-1.5 text-sm font-bold text-[#161D27]"
                 >
                   <span>Ürünlerimiz</span>
                   <ChevronDown
-                    className={`h-4 w-4 text-[#94A3B8] transition-transform ${
+                    className={`h-4 w-4 text-slate-500 transition-transform ${
                       mobileProductsOpen ? "rotate-180" : ""
                     }`}
                   />
@@ -252,9 +252,9 @@ export function Navbar() {
                         key={product.id}
                         href={product.href}
                         onClick={() => setMobileOpen(false)}
-                        className="flex items-start gap-3 rounded-lg bg-[#181D24] p-2.5 transition-colors hover:bg-[#252C37]"
+                        className="flex items-start gap-3 rounded-lg bg-white p-2.5 transition-colors hover:bg-slate-50"
                       >
-                        <span className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-slate-100 p-1">
+                        <span className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-slate-200 bg-[#F8F9FB] p-1">
                           <BrandImage
                             src={product.iconSrc}
                             alt={`${product.name} ikonu`}
@@ -278,7 +278,7 @@ export function Navbar() {
                           >
                             {product.name}
                           </span>
-                          <span className="block text-xs text-[#CBD5E1]">
+                          <span className="block text-xs text-[#475569]">
                             {product.subtitle}
                           </span>
                         </span>
@@ -293,7 +293,7 @@ export function Navbar() {
                   key={item.href}
                   href={item.href}
                   onClick={() => setMobileOpen(false)}
-                  className="block rounded-xl px-3.5 py-2.5 text-sm font-medium text-[#E2E8F0] hover:bg-white/[0.06] hover:text-white"
+                  className="block rounded-xl px-3.5 py-2.5 text-sm font-medium text-[#1E2633] hover:bg-[#F4F6F9] hover:text-[#1C8BF2]"
                 >
                   {item.label}
                 </Link>
@@ -303,7 +303,7 @@ export function Navbar() {
                 href={COMPANY_CONTACT.whatsappHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-2 rounded-xl border border-white/15 bg-[#222832] px-3.5 py-2.5 text-sm font-semibold text-white"
+                className="flex items-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-[#1E2633]"
               >
                 <svg
                   width="16"
@@ -322,7 +322,7 @@ export function Navbar() {
                 <Link
                   href="/#iletisim"
                   onClick={() => setMobileOpen(false)}
-                  className="flex w-full items-center justify-center gap-2 whitespace-nowrap rounded-xl bg-[#F59E0B] px-4 py-3 text-sm font-semibold text-[#111827]"
+                  className="flex w-full items-center justify-center gap-2 whitespace-nowrap rounded-full bg-[#161D27] px-5 py-3 text-sm font-semibold text-white"
                 >
                   <span>Ücretsiz Canlı Demo</span>
                   <ArrowRight className="h-4 w-4" />

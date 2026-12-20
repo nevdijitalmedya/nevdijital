@@ -1,175 +1,103 @@
 "use client";
 
 import React from "react";
-import Link from "next/link";
-import {
-  ArrowLeftRight,
-  ArrowRight,
-  Bot,
-  LayoutGrid,
-  ShieldAlert,
-  ShieldCheck,
-} from "lucide-react";
-import {
-  IntegrationArchitectureVisual,
-  SystemAuditVisual,
-} from "@/components/EditorialVisuals";
-import { Reveal, StaggerGroup, StaggerItem } from "@/components/MotionPrimitives";
+import { ArrowLeftRight, Lock, ShieldCheck, TrendingUp } from "lucide-react";
+import { Reveal } from "@/components/MotionPrimitives";
 
-const BENTO_CARDS = [
+const SOLUTION_POINTS = [
   {
-    title: "Programlar Arası Çift Yönlü Akış",
-    description:
-      "Pazaryerinden sipariş düştüğü an stok tüm kanallarda güncellenir; fatura, cari ve depo kayıtları aynı veriyi iki kez girmeden otomatik işlenir.",
-    icon: ArrowLeftRight,
-    accent: "#38BDF8",
-    tag: "Şifreli Çift Yönlü Akış",
-  },
-  {
-    title: "Bayi Portalları ve Yönetici Kokpitleri",
-    description:
-      "Hazır paketlerin dar kalıplarına sıkışmayın. Bayileriniz 7/24 dinamik fiyat ve iskontoyla sipariş geçsin; şirketinizin tüm durumunu tek ekrandan izleyin.",
-    icon: LayoutGrid,
-    accent: "#10B981",
-    tag: "Kuruma Özel Tasarım",
-  },
-  {
-    title: "Mesai Dışı Çalışan Otomasyonlar",
-    description:
-      "WhatsApp, sosyal medya ve web sitenizden gelen talepleri anında karşılayan, teklifleri ve günlük raporları otomatik hazırlayan sistemlerle iş yükünü yarıya indirin.",
-    icon: Bot,
-    accent: "#F59E0B",
-    tag: "Kesintisiz Operasyon",
-  },
-  {
-    title: "Kapalı Devre KVKK ve Kesintisiz Çalışma",
-    description:
-      "Kurduğumuz her sistem düzenli güvenlik güncellemeleri, KVKK veri gizliliği standartları ve 7/24 aktif izleme disipliniyle çalışır; işiniz yarıda kalmaz.",
     icon: ShieldCheck,
-    accent: "#38BDF8",
-    tag: "KVKK & 7/24 İzleme",
+    color: "#F59E0B",
+    title: "Kara Kutu Yok, Tam Kontrol:",
+    description:
+      "Her otomasyon adımı izlenebilir; siz onaylarsınız, gerisini sistem yürütür.",
+  },
+  {
+    icon: ArrowLeftRight,
+    color: "#1C8BF2",
+    title: "Mevcut Programlarınızı Bozmadan Bağlayın:",
+    description:
+      "Muhasebe, ERP, depo ve satış ekranlarınız çift yönlü ve şifreli haberleşir.",
+  },
+  {
+    icon: TrendingUp,
+    color: "#10B981",
+    title: "Ekip Büyütmeden İşinizi Büyütün:",
+    description:
+      "Yeni kanal ve bayiler eklenirken operasyon yükünü değil, kâr marjınızı büyütün.",
   },
 ];
 
-export function TransformationSection() {
-  const selectAuditTopic = () => {
-    if (typeof window !== "undefined") {
-      window.dispatchEvent(
-        new CustomEvent("nev:select-topic", {
-          detail: "Mevcut Sistem Denetimi, Güvenlik ve İyileştirme",
-        })
-      );
-    }
-  };
+const FLOW_NODES = [
+  "Muhasebe & Finans",
+  "Depo & Stok",
+  "Pazaryerleri",
+  "Bayi Portalları",
+];
 
+export function TransformationSection() {
   return (
     <section
       id="donusum"
-      className="scroll-mt-24 border-b border-white/10 bg-[#1B2028] py-16 lg:py-20"
+      className="scroll-mt-24 bg-white py-16 lg:py-24"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <Reveal className="max-w-3xl">
-          <h2 className="font-display text-2xl font-extrabold text-white sm:text-3xl lg:text-4xl">
-            Kullandığınız Programları Değiştirmeyin, Birbirine Bağlayın.
-          </h2>
-          <p className="mt-4 text-base leading-relaxed text-[#CBD5E1]">
-            Alıştığınız muhasebe, stok veya fatura programlarını değiştirmek
-            zorunda değilsiniz. Mevcut düzeninizi bozmadan tüm sistemlerinizi
-            birbirine bağlıyor, eksikleri şirketinize özel yazılımlar ve
-            kesintisiz destekle güvenceye alıyoruz.
-          </p>
-        </Reveal>
+        <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12">
+          {/* Left Column: Problem -> Solution */}
+          <Reveal className="min-w-0 lg:col-span-6">
+            <h2 className="font-display text-2xl font-extrabold leading-tight text-[#161D27] sm:text-3xl lg:text-4xl">
+              Dağınık Sistemler ve Manuel İş Yükü Büyümenizi Neden Yavaşlatıyor?
+            </h2>
+            <p className="mt-5 text-base leading-relaxed text-[#475569]">
+              Ekipler haftasının üçte birini stok eşitleme, fiyat güncelleme,
+              manuel fatura takibi ve kopuk ekranlar arasında veri taşımaya
+              harcıyor. Yeni bir pazaryerine veya ihracata açılmak aylar
+              sürerken kontrol kayboluyor.
+            </p>
 
-        {/* Balanced 2-Column Visual Showcase */}
-        <Reveal delay={0.05} className="mt-7">
-          <div className="grid grid-cols-1 items-stretch gap-6 lg:grid-cols-12">
-            <div className="min-w-0 lg:col-span-7">
-              <IntegrationArchitectureVisual />
-            </div>
-            <div className="min-w-0 lg:col-span-5">
-              <div className="h-full overflow-hidden rounded-2xl border border-white/10 bg-[#222832] shadow-lg">
-                <img
-                  src="/images/Screenshot_2.jpg"
-                  alt="Kurumsal yazılım ve sistem entegrasyonu ekranı"
-                  className="aspect-[16/10] h-full w-full object-cover"
-                />
-              </div>
-            </div>
-          </div>
-        </Reveal>
-
-        {/* 2x2 Operational Feature Cards */}
-        <StaggerGroup className="mt-6 grid grid-cols-1 gap-5 md:grid-cols-2">
-          {BENTO_CARDS.map((card) => {
-            const Icon = card.icon;
-            return (
-              <StaggerItem key={card.title} className="min-w-0">
-                <article className="matte-card flex h-full flex-col rounded-2xl p-5 sm:p-6">
-                  <div className="flex flex-wrap items-center justify-between gap-3">
-                    <span className="flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 bg-[#181D24]">
-                      <Icon className="h-5 w-5" style={{ color: card.accent }} />
+            <div className="mt-8 space-y-5">
+              {SOLUTION_POINTS.map((item) => {
+                const Icon = item.icon;
+                return (
+                  <div key={item.title} className="flex items-start gap-3.5">
+                    <span className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#F4F6F9]">
+                      <Icon className="h-4 w-4" style={{ color: item.color }} />
                     </span>
-                    <span className="rounded-full border border-white/10 bg-[#181D24] px-3 py-1 text-[11px] font-semibold text-[#CBD5E1]">
-                      {card.tag}
-                    </span>
+                    <p className="text-sm leading-relaxed text-[#475569] sm:text-[15px]">
+                      <strong className="font-semibold text-[#161D27]">
+                        {item.title}
+                      </strong>{" "}
+                      {item.description}
+                    </p>
                   </div>
-
-                  <h3 className="mt-4 font-display text-lg font-bold text-white">
-                    {card.title}
-                  </h3>
-
-                  <p className="mt-2 text-sm leading-relaxed text-[#CBD5E1]">
-                    {card.description}
-                  </p>
-                </article>
-              </StaggerItem>
-            );
-          })}
-        </StaggerGroup>
-
-        {/* Strategic Band: Teknik Denetim */}
-        <Reveal delay={0.1} className="mt-8">
-          <div className="relative overflow-hidden rounded-3xl border border-white/10 bg-[#161B22] p-6 text-white shadow-xl shadow-black/40 sm:p-8 lg:p-10">
-            <div className="dot-matrix-dark pointer-events-none absolute inset-0 opacity-80" />
-
-            <div className="relative grid grid-cols-1 items-center gap-8 lg:grid-cols-12">
-              <div className="min-w-0 lg:col-span-7">
-                <div className="inline-flex items-center gap-2 rounded-full bg-[#F59E0B] px-3.5 py-1 text-[11px] font-bold tracking-[0.1em] text-[#111827] uppercase">
-                  <ShieldAlert className="h-3.5 w-3.5" />
-                  <span>MEVCUT ALTYAPINIZ İÇİN TEKNİK DENETİM</span>
-                </div>
-
-                <h3 className="mt-4 font-display text-xl font-extrabold text-white sm:text-2xl lg:text-[1.7rem]">
-                  Aksayan Yazılım ve Otomasyon Kurulumlarını Onarıyoruz.
-                </h3>
-
-                <p className="mt-3 text-sm leading-relaxed text-[#CBD5E1] sm:text-[15px]">
-                  Kendi imkânlarınızla veya bakımsız bırakılmış araçlarla
-                  kurduğunuz web siteleri, otomasyonlar ve yazılımlar performans
-                  kaybı ya da veri riski yaratıyorsa sıfırdan başlamak zorunda
-                  değilsiniz. Mevcut sisteminizi baştan sona denetliyor; güvenlik
-                  açıklarını, hız sorunlarını ve kopuk entegrasyonları onararak
-                  kurumsal standarda taşıyoruz.
-                </p>
-
-                <div className="mt-6">
-                  <Link
-                    href="#iletisim"
-                    onClick={selectAuditTopic}
-                    className="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl bg-[#F59E0B] px-6 py-3.5 text-sm font-semibold text-[#111827] shadow-sm transition-colors hover:bg-[#FBBF24]"
-                  >
-                    <span>Sistem Denetimi Talep Edin</span>
-                    <ArrowRight className="h-4 w-4" />
-                  </Link>
-                </div>
-              </div>
-
-              <div className="min-w-0 lg:col-span-5">
-                <SystemAuditVisual />
-              </div>
+                );
+              })}
             </div>
-          </div>
-        </Reveal>
+          </Reveal>
+
+          {/* Right Column: Visual + Integration Flow Summary Strip */}
+          <Reveal delay={0.08} className="min-w-0 lg:col-span-6">
+            <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-md">
+              <img
+                src="/images/Screenshot_2.jpg"
+                alt="Kurumsal yazılım ve sistem entegrasyonu ekranı"
+                className="aspect-[16/10] w-full object-cover"
+              />
+            </div>
+
+            <div className="mt-4 flex flex-col gap-2 rounded-2xl border border-slate-200 bg-[#F4F6F9] px-5 py-4 sm:flex-row sm:items-center sm:justify-between">
+              <div className="flex items-center gap-2">
+                <Lock className="h-4 w-4 shrink-0 text-[#1C8BF2]" />
+                <span className="font-display text-xs font-bold text-[#161D27] sm:text-sm">
+                  Merkezi Entegrasyon Akışı:
+                </span>
+              </div>
+              <p className="text-xs font-medium text-[#475569]">
+                {FLOW_NODES.join(" · ")}
+              </p>
+            </div>
+          </Reveal>
+        </div>
       </div>
     </section>
   );

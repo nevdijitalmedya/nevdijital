@@ -9,7 +9,7 @@ import {
   UserCheck,
   XCircle,
 } from "lucide-react";
-import { Reveal, StaggerGroup, StaggerItem } from "@/components/MotionPrimitives";
+import { Reveal } from "@/components/MotionPrimitives";
 
 const COMPARISON_ROWS = [
   {
@@ -59,7 +59,7 @@ const GOVERNANCE_STRIP = [
   },
   {
     icon: Activity,
-    accent: "#38BDF8",
+    accent: "#1C8BF2",
     title: "7/24 İzleme & Bakım",
     description:
       "Düzenli güvenlik denetimleri ve hız optimizasyonu ile kesintisiz altyapı.",
@@ -77,14 +77,14 @@ export function WhyNevSection() {
   return (
     <section
       id="neden-nev"
-      className="scroll-mt-24 border-b border-white/10 bg-[#161B22] py-16 lg:py-20"
+      className="scroll-mt-24 bg-white py-16 lg:py-24"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal className="max-w-3xl">
-          <h2 className="font-display text-2xl font-extrabold text-white sm:text-3xl lg:text-4xl">
+          <h2 className="font-display text-2xl font-extrabold text-[#161D27] sm:text-3xl lg:text-4xl">
             Neden NEV Dijital?
           </h2>
-          <p className="mt-3 text-base leading-relaxed text-[#CBD5E1]">
+          <p className="mt-3 text-base leading-relaxed text-[#475569]">
             Kurumsal olmayan, bakımsız bırakılan ve muhatabı bulunmayan teknik
             kurulumlar yerine; güvenliği, sürekliliği ve iş sonucunu garanti
             altına alan mühendislik disipliniyle çalışıyoruz.
@@ -93,11 +93,11 @@ export function WhyNevSection() {
 
         {/* Responsive Comparison Table */}
         <Reveal delay={0.08} className="mt-9">
-          <div className="overflow-hidden rounded-2xl border border-white/10 bg-[#222832] shadow-lg">
+          <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
             {/* Dark Table Header */}
-            <div className="hidden grid-cols-12 border-b border-white/10 bg-[#141920] px-6 py-3.5 text-xs font-bold tracking-[0.08em] text-white uppercase md:grid">
+            <div className="hidden grid-cols-12 bg-[#161D27] px-6 py-4 text-xs font-bold tracking-[0.08em] text-white uppercase md:grid">
               <div className="col-span-3">KRİTER</div>
-              <div className="col-span-4 text-[#FCA5A5]">
+              <div className="col-span-4 text-slate-300">
                 KURUMSAL OLMAYAN &amp; DAĞINIK ÇÖZÜMLER
               </div>
               <div className="col-span-5 text-[#F59E0B]">
@@ -105,35 +105,35 @@ export function WhyNevSection() {
               </div>
             </div>
 
-            <div className="divide-y divide-white/10">
+            <div className="divide-y divide-slate-200">
               {COMPARISON_ROWS.map((row, idx) => (
                 <div
                   key={row.criterion}
                   className={`grid grid-cols-1 gap-4 px-5 py-4 md:grid-cols-12 md:items-center md:gap-6 md:px-6 ${
-                    idx % 2 === 0 ? "bg-[#222832]" : "bg-[#1B2028]"
+                    idx % 2 === 0 ? "bg-white" : "bg-[#F8FAFC]"
                   }`}
                 >
                   <div className="md:col-span-3">
-                    <span className="font-display text-sm font-bold text-white">
+                    <span className="font-display text-sm font-bold text-[#161D27]">
                       {row.criterion}
                     </span>
                   </div>
 
                   <div className="md:col-span-4">
-                    <span className="mb-1.5 block text-[11px] font-bold tracking-wider text-[#FCA5A5] uppercase md:hidden">
+                    <span className="mb-1.5 block text-[11px] font-bold tracking-wider text-rose-700 uppercase md:hidden">
                       Kurumsal Olmayan &amp; Dağınık Çözümler
                     </span>
-                    <div className="flex items-start gap-2.5 text-sm leading-relaxed text-[#94A3B8]">
-                      <XCircle className="mt-0.5 h-4 w-4 shrink-0 text-[#F87171]" />
+                    <div className="flex items-start gap-2.5 text-sm leading-relaxed text-[#475569]">
+                      <XCircle className="mt-0.5 h-4 w-4 shrink-0 text-rose-500" />
                       <span>{row.oldWay}</span>
                     </div>
                   </div>
 
                   <div className="md:col-span-5">
-                    <span className="mb-1.5 block text-[11px] font-bold tracking-wider text-[#F59E0B] uppercase md:hidden">
+                    <span className="mb-1.5 block text-[11px] font-bold tracking-wider text-[#1C8BF2] uppercase md:hidden">
                       NEV Dijital Mühendislik Disiplini
                     </span>
-                    <div className="flex items-start gap-2.5 rounded-xl border border-[#38BDF8]/25 bg-[#181D24] px-3.5 py-2.5 text-sm leading-relaxed font-medium text-[#E2E8F0]">
+                    <div className="flex items-start gap-2.5 text-sm leading-relaxed font-medium text-[#161D27]">
                       <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#10B981]" />
                       <span>{row.nevWay}</span>
                     </div>
@@ -144,29 +144,30 @@ export function WhyNevSection() {
           </div>
         </Reveal>
 
-        {/* Compact 4-Column Governance Summary Strip */}
-        <StaggerGroup className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {GOVERNANCE_STRIP.map((card) => {
-            const Icon = card.icon;
-            return (
-              <StaggerItem key={card.title} className="min-w-0">
-                <div className="matte-card flex h-full flex-col rounded-xl p-4">
-                  <div className="flex items-center gap-3">
-                    <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-white/10 bg-[#181D24]">
-                      <Icon className="h-4 w-4" style={{ color: card.accent }} />
-                    </span>
-                    <h3 className="font-display text-sm font-bold text-white">
+        {/* Unboxed Single-Row 4-Column Governance Assurance Row */}
+        <Reveal delay={0.12} className="mt-10 border-t border-slate-200 pt-10">
+          <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+            {GOVERNANCE_STRIP.map((card) => {
+              const Icon = card.icon;
+              return (
+                <div key={card.title} className="min-w-0">
+                  <div className="flex items-center gap-2.5">
+                    <Icon
+                      className="h-4 w-4 shrink-0"
+                      style={{ color: card.accent }}
+                    />
+                    <h3 className="font-display text-sm font-bold text-[#161D27]">
                       {card.title}
                     </h3>
                   </div>
-                  <p className="mt-2.5 text-xs leading-relaxed text-[#CBD5E1]">
+                  <p className="mt-2 text-xs leading-relaxed text-[#475569] sm:text-sm">
                     {card.description}
                   </p>
                 </div>
-              </StaggerItem>
-            );
-          })}
-        </StaggerGroup>
+              );
+            })}
+          </div>
+        </Reveal>
       </div>
     </section>
   );

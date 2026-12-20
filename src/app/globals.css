@@ -2,22 +2,21 @@
 @import "tailwindcss";
 
 :root {
-  /* 3-Layer Matte Dark Anthracite Architecture */
-  --bg-base: #161b22;
-  --bg-alt: #1b2028;
-  --bg-card: #222832;
-  --bg-card-hover: #252c37;
-  --bg-inner: #181d24;
+  /* Hybrid Frends + ChannelEngine Palette */
+  --bg-base: #ffffff;
+  --bg-alt: #f4f6f9;
+  --bg-dark: #161d27;
+  --bg-dark-elevated: #1e2633;
 
   /* Borders */
-  --border-card: rgba(255, 255, 255, 0.1);
-  --border-card-strong: rgba(255, 255, 255, 0.18);
-  --border-inner: rgba(255, 255, 255, 0.08);
+  --border-light: #e2e8f0;
+  --border-card: #e2e8f0;
+  --border-card-strong: #cbd5e1;
 
-  /* High-Contrast Typography on Dark Anthracite */
-  --text-primary: #ffffff;
-  --text-secondary: #cbd5e1;
-  --text-muted: #94a3b8;
+  /* High-Contrast Typography */
+  --text-primary: #161d27;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
 
   /* Brand & Product Accents */
   --accent-oasis: #f59e0b;
@@ -31,8 +30,7 @@
 @theme inline {
   --color-base: var(--bg-base);
   --color-alt: var(--bg-alt);
-  --color-card: var(--bg-card);
-  --color-inner: var(--bg-inner);
+  --color-dark: var(--bg-dark);
 
   --color-ink: var(--text-primary);
   --color-ink-secondary: var(--text-secondary);
@@ -49,14 +47,14 @@
 html {
   scroll-behavior: smooth;
   overflow-x: clip;
-  background-color: var(--bg-base);
-  color: var(--text-primary);
+  background-color: #ffffff;
+  color: #161d27;
 }
 
 body {
   overflow-x: clip;
-  background-color: var(--bg-base);
-  color: var(--text-primary);
+  background-color: #ffffff;
+  color: #161d27;
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -74,7 +72,7 @@ h6 {
   overflow-wrap: anywhere;
 }
 
-/* Subtle dot-matrix technological texture (opacity ~0.06) */
+/* Subtle dot-matrix technological texture for dark strategic bands */
 .dot-matrix-dark {
   background-image: radial-gradient(
     rgba(255, 255, 255, 0.06) 1.15px,
@@ -83,27 +81,25 @@ h6 {
   background-size: 24px 24px;
 }
 
-/* Matte dark anthracite card surface (#222832 + hairline border) */
-.matte-card {
-  background-color: var(--bg-card);
-  border: 1px solid var(--border-card);
-  box-shadow: 0 12px 32px -18px rgba(0, 0, 0, 0.55);
+/* Crisp light surface card */
+.surface-card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
   transition:
-    background-color 220ms ease,
-    border-color 220ms ease,
-    box-shadow 220ms ease,
-    transform 220ms ease;
+    border-color 200ms ease,
+    box-shadow 200ms ease,
+    transform 200ms ease;
 }
 
-.matte-card:hover {
-  background-color: var(--bg-card-hover);
-  border-color: var(--border-card-strong);
-  box-shadow: 0 18px 40px -20px rgba(0, 0, 0, 0.72);
+.surface-card:hover {
+  border-color: #cbd5e1;
+  box-shadow: 0 10px 26px -14px rgba(15, 23, 42, 0.14);
 }
 
 /* Keyboard focus accessibility */
 :focus-visible {
-  outline: 2px solid var(--accent-oasis);
+  outline: 2px solid var(--accent-pilot);
   outline-offset: 2px;
 }
 

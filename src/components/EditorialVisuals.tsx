@@ -89,7 +89,7 @@ export function SystemAuditVisual() {
   ];
 
   return (
-    <div className="rounded-2xl border border-white/10 bg-[#222832] p-5 sm:p-6">
+    <div className="rounded-2xl border border-white/10 bg-[#1E2633] p-5 sm:p-6">
       <div className="flex items-center justify-between border-b border-white/10 pb-3.5">
         <p className="font-display text-sm font-bold text-white">
           Sistem Denetimi &amp; Kurtarma Kontrolü
@@ -104,7 +104,7 @@ export function SystemAuditVisual() {
           return (
             <div
               key={item.title}
-              className="flex items-center justify-between gap-3 rounded-xl border border-white/[0.08] bg-[#181D24] px-3.5 py-2.5"
+              className="flex items-center justify-between gap-3 rounded-xl border border-white/[0.08] bg-[#161D27] px-3.5 py-2.5"
             >
               <span className="flex items-center gap-2.5 text-xs font-medium text-[#CBD5E1] sm:text-sm">
                 <Icon className="h-4 w-4 shrink-0" style={{ color: item.color }} />
