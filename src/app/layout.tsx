@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Inter, Plus_Jakarta_Sans } from "next/font/google";
+import { GoogleAnalytics } from "@/components/GoogleAnalytics";
 import "./globals.css";
 
 const plusJakartaSans = Plus_Jakarta_Sans({
@@ -76,6 +77,7 @@ export default function RootLayout({
     >
       <body className="min-h-screen bg-white text-[#161D27] selection:bg-[#1C8BF2]/15 selection:text-[#161D27]">
         {children}
+        <GoogleAnalytics />
       </body>
     </html>
   );
