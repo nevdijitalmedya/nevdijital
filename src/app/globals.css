@@ -122,6 +122,45 @@
   );
 }
 
+/* Infinite horizontal marquee for reference logos */
+@keyframes nevRefMarquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.nev-ref-marquee-track {
+  display: flex;
+  align-items: center;
+  width: max-content;
+  animation: nevRefMarquee 35s linear infinite;
+  will-change: transform;
+}
+
+.nev-ref-marquee-track:hover {
+  animation-play-state: paused;
+}
+
+.ref-marquee-mask {
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 8%,
+    black 92%,
+    transparent
+  );
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 8%,
+    black 92%,
+    transparent
+  );
+}
+
 /* Subtle dot-matrix technological texture for dark strategic bands */
 .dot-matrix-dark {
   background-image: radial-gradient(
@@ -157,7 +196,7 @@
   html {
     scroll-behavior: auto;
   }
-  *:not(.nev-marquee-track),
+  *:not(.nev-marquee-track):not(.nev-ref-marquee-track),
   *::before,
   *::after {
     animation-duration: 0.01ms !important;

@@ -5,6 +5,7 @@ import { HeroSection } from "@/components/home/HeroSection";
 import { CompatiblePlatformsSection } from "@/components/home/CompatiblePlatformsSection";
 import { TransformationSection } from "@/components/home/TransformationSection";
 import { ProcessSection } from "@/components/home/ProcessSection";
+import { ReferencesMarqueeSection } from "@/components/home/ReferencesMarqueeSection";
 import { ProductsSection } from "@/components/home/ProductsSection";
 import { TechnicalAuditSection } from "@/components/home/TechnicalAuditSection";
 import { SectorsAndPartnershipsSection } from "@/components/home/SectorsAndPartnershipsSection";
@@ -20,6 +21,7 @@ export default function HomePage() {
         <CompatiblePlatformsSection />
         <TransformationSection />
         <ProcessSection />
+        <ReferencesMarqueeSection />
         <ProductsSection />
         <TechnicalAuditSection />
         <SectorsAndPartnershipsSection />
