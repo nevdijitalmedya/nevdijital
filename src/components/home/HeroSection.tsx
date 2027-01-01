@@ -136,14 +136,13 @@ export function HeroSection() {
           {/* Right Column: Sharp Uncompressed Ecosystem Visual */}
           <div className="min-w-0 border-0 bg-transparent shadow-none lg:col-span-6 lg:-mt-2">
             <img
-              src="/images/nev_ana_sayfa_imaj_yeni.png"
+              src="/images/nev_ana_sayfa_imaj_yeni_son.png"
               alt="NEV Dijital Kapalı Devre Merkez — NevOasis, NevPilot ve NevCore ekosistemi"
-              width={2024}
-              height={1461}
+              width={800}
+              height={600}
               loading="eager"
               decoding="sync"
-              className="block h-auto w-full max-w-none bg-transparent"
-              style={{ imageRendering: "-webkit-optimize-contrast" }}
+              className="mx-auto block h-auto w-full max-w-[640px] bg-transparent object-contain xl:max-w-[680px]"
             />
           </div>
         </div>
