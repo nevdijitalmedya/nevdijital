@@ -45,7 +45,7 @@ export function ReferencesMarqueeSection() {
                       src={encodeURI(`/images/referance/${logo.file}`)}
                       alt={`${logo.name} logosu`}
                       loading="eager"
-                      className="h-9 w-auto max-w-[140px] select-none object-contain opacity-85 mix-blend-multiply transition-opacity duration-200 hover:opacity-100 sm:h-10"
+                      className="h-[54px] w-auto max-w-[210px] select-none object-contain opacity-85 mix-blend-multiply transition-opacity duration-200 hover:opacity-100 sm:h-[60px]"
                     />
                   </div>
                 ))}
@@ -57,3 +57,4 @@ export function ReferencesMarqueeSection() {
     </section>
   );
 }
+
