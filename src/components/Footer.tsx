@@ -43,7 +43,7 @@ export function Footer() {
                   href="/#urunler"
                   className="whitespace-nowrap text-[#CBD5E1] transition-colors hover:text-white"
                 >
-                  Sistemlerimiz
+                  Ürünlerimiz
                 </Link>
               </li>
               <li>
@@ -84,7 +84,7 @@ export function Footer() {
           {/* Column 3: Products */}
           <div className="lg:col-span-3">
             <h3 className="font-display text-xs font-semibold tracking-[0.12em] text-white uppercase">
-              Sistemlerimiz
+              Ürünlerimiz
             </h3>
             <ul className="mt-4 space-y-2.5 text-sm">
               {PRODUCT_SUMMARIES.map((product) => (

@@ -80,7 +80,7 @@ export function Navbar() {
               aria-haspopup="true"
               className="inline-flex items-center gap-1 whitespace-nowrap rounded-lg px-1 py-1.5 text-[13px] font-medium text-[#1E2633] transition-colors hover:text-[#1C8BF2]"
             >
-              Sistemlerimiz
+              Ürünlerimiz
               <ChevronDown
                 className={`h-4 w-4 text-slate-400 transition-transform duration-200 ${
                   dropdownOpen ? "rotate-180 text-[#1C8BF2]" : ""
@@ -95,11 +95,11 @@ export function Navbar() {
                   animate={{ opacity: 1, y: 0, scale: 1 }}
                   exit={{ opacity: 0, y: 6, scale: 0.98 }}
                   transition={{ duration: 0.16, ease: "easeOut" }}
-                  className="absolute left-1/2 top-full w-[440px] -translate-x-1/2 pt-2"
+                  className="absolute left-1/2 top-full w-max min-w-[410px] max-w-[92vw] -translate-x-1/2 pt-2"
                 >
                   <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white p-2 shadow-xl shadow-slate-900/10">
-                    <div className="px-3 py-2 text-[11px] font-semibold tracking-[0.12em] text-slate-500 uppercase">
-                      Canlı Büyüme ve Entegrasyon Sistemlerimiz
+                    <div className="px-3 py-1.5 text-[11px] font-semibold tracking-[0.12em] text-slate-500 uppercase">
+                      ÜRÜNLERİMİZ
                     </div>
                     <div className="space-y-1">
                       {PRODUCT_SUMMARIES.map((product) => (
@@ -107,9 +107,9 @@ export function Navbar() {
                           key={product.id}
                           href={product.href}
                           onClick={() => setDropdownOpen(false)}
-                          className="group flex items-start gap-3.5 rounded-xl p-3 transition-colors hover:bg-[#F4F6F9]"
+                          className="group flex items-center gap-3.5 rounded-xl px-3 py-2.5 transition-colors hover:bg-slate-50"
                         >
-                          <span className="mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-slate-200 bg-[#F8F9FB] p-1">
+                          <span className="flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-slate-200 bg-[#F8F9FB] p-1">
                             <BrandImage
                               src={product.iconSrc}
                               alt={`${product.name} ikonu`}
@@ -126,32 +126,27 @@ export function Navbar() {
                               }
                             />
                           </span>
-                          <span className="min-w-0 flex-1">
-                            <span className="flex items-center justify-between gap-2">
-                              <span
-                                className="font-display text-sm font-bold"
-                                style={{ color: PRODUCT_TITLE_COLORS[product.id] }}
-                              >
-                                {product.name}
-                              </span>
-                              <span className="rounded-full border border-slate-200 bg-[#F4F6F9] px-2.5 py-0.5 text-[10px] font-semibold whitespace-nowrap text-[#475569]">
-                                {product.subtitle}
-                              </span>
+                          <span className="flex min-w-0 flex-col items-start gap-1">
+                            <span
+                              className="font-display text-sm font-bold"
+                              style={{ color: PRODUCT_TITLE_COLORS[product.id] }}
+                            >
+                              {product.name}
                             </span>
-                            <span className="mt-1 block text-xs leading-relaxed text-[#475569]">
-                              {product.navDescription}
+                            <span className="rounded-full border border-slate-200 bg-[#F4F6F9] px-2.5 py-0.5 text-[10px] font-semibold tracking-[0.03em] whitespace-nowrap text-[#475569]">
+                              {product.subtitle}
                             </span>
                           </span>
                         </Link>
                       ))}
                     </div>
-                    <div className="mt-1 border-t border-slate-200 px-3 pt-2 pb-1.5">
+                    <div className="mt-1 border-t border-slate-200 px-3 pt-2 pb-1">
                       <Link
                         href="/#urunler"
                         onClick={() => setDropdownOpen(false)}
                         className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#1C8BF2] transition-colors hover:text-[#161D27]"
                       >
-                        Tüm sistemleri karşılaştırın
+                        Tüm ürünleri karşılaştırın
                         <ArrowRight className="h-3.5 w-3.5" />
                       </Link>
                     </div>
@@ -238,7 +233,7 @@ export function Navbar() {
                   onClick={() => setMobileProductsOpen((p) => !p)}
                   className="flex w-full items-center justify-between rounded-lg px-2 py-1.5 text-sm font-bold text-[#161D27]"
                 >
-                  <span>Sistemlerimiz</span>
+                  <span>Ürünlerimiz</span>
                   <ChevronDown
                     className={`h-4 w-4 text-slate-500 transition-transform ${
                       mobileProductsOpen ? "rotate-180" : ""
@@ -252,9 +247,9 @@ export function Navbar() {
                         key={product.id}
                         href={product.href}
                         onClick={() => setMobileOpen(false)}
-                        className="flex items-start gap-3 rounded-lg bg-white p-2.5 transition-colors hover:bg-slate-50"
+                        className="flex items-center gap-3 rounded-lg bg-white p-2.5 transition-colors hover:bg-slate-50"
                       >
-                        <span className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-slate-200 bg-[#F8F9FB] p-1">
+                        <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-slate-200 bg-[#F8F9FB] p-1">
                           <BrandImage
                             src={product.iconSrc}
                             alt={`${product.name} ikonu`}
