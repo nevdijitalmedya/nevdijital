@@ -39,22 +39,21 @@ export function WhyNevSection() {
   return (
     <section
       id="neden-nev"
-      className="scroll-mt-24 bg-white py-16 lg:py-24"
+      className="scroll-mt-24 bg-white py-12 lg:py-14"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <Reveal className="max-w-3xl">
+        <Reveal className="max-w-4xl">
           <h2 className="font-display text-2xl font-semibold leading-[1.2] tracking-[-0.02em] text-[#161D27] [text-wrap:balance] sm:text-3xl lg:text-4xl">
             Neden NEV Dijital?
           </h2>
-          <p className="mt-3 text-base leading-relaxed text-[#475569]">
-            Kurumsal olmayan, bakımsız bırakılan ve muhatabı bulunmayan teknik
-            kurulumlar yerine; güvenliği, sürekliliği ve iş sonucunu garanti
-            altına alan mühendislik disipliniyle çalışıyoruz.
+          <p className="mt-2 mb-6 text-sm text-slate-500 lg:text-[15px]">
+            Tek seferlik araçlar yerine; canlı veri takibi, mühendislik
+            disiplini ve tek kurumsal muhatap güvencesi.
           </p>
         </Reveal>
 
         {/* Responsive Comparison Table */}
-        <Reveal delay={0.08} className="mt-9">
+        <Reveal delay={0.08} className="mt-2">
           <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
             {/* Dark Table Header */}
             <div className="hidden bg-[#161D27] py-4 pl-5 pr-6 text-[11px] font-semibold tracking-[0.08em] text-white uppercase md:grid md:grid-cols-[minmax(0,2fr)_minmax(0,4fr)_minmax(0,4fr)] md:gap-5">
@@ -85,8 +84,8 @@ export function WhyNevSection() {
                     <span className="mb-1.5 block text-[11px] font-semibold tracking-wider text-rose-700 uppercase md:hidden">
                       Tek Seferlik Araçlar &amp; Dağınık Hizmetler
                     </span>
-                    <div className="flex min-w-0 items-start gap-2.5 text-sm leading-relaxed whitespace-normal break-words text-[#475569]">
-                      <XCircle className="mt-0.5 h-4 w-4 shrink-0 text-rose-500" />
+                    <div className="flex min-w-0 items-center gap-3 text-sm leading-relaxed whitespace-normal break-words text-[#475569]">
+                      <XCircle className="h-5 w-5 shrink-0 text-rose-500" />
                       <span className="min-w-0 whitespace-normal break-words">
                         {row.oldWay}
                       </span>
@@ -97,8 +96,8 @@ export function WhyNevSection() {
                     <span className="mb-1.5 block text-[11px] font-semibold tracking-wider text-[#1C8BF2] uppercase md:hidden">
                       NEV Dijital Canlı Verimlilik Sistemi
                     </span>
-                    <div className="flex min-w-0 items-start gap-2.5 text-sm leading-relaxed font-medium whitespace-normal break-words text-[#161D27]">
-                      <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#10B981]" />
+                    <div className="flex min-w-0 items-center gap-3 text-sm leading-relaxed font-medium whitespace-normal break-words text-[#161D27]">
+                      <CheckCircle2 className="h-5 w-5 shrink-0 text-[#10B981]" />
                       <span className="min-w-0 whitespace-normal break-words">
                         {row.nevWay}
                       </span>

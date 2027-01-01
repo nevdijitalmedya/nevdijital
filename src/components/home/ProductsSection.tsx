@@ -11,7 +11,7 @@ export function ProductsSection() {
   return (
     <section
       id="urunler"
-      className="scroll-mt-24 bg-white py-16 lg:py-24"
+      className="scroll-mt-24 bg-white py-12 lg:py-14"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal className="max-w-3xl">

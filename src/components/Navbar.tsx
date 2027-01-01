@@ -57,11 +57,11 @@ export function Navbar() {
         {/* Desktop Nav */}
         <nav
           aria-label="Ana gezinme"
-          className="hidden items-center gap-5 lg:flex"
+          className="hidden items-center gap-4 lg:flex lg:gap-5"
         >
           <Link
             href={NAV_LINKS[0].href}
-            className="whitespace-nowrap rounded-lg px-2 py-1.5 text-[13px] font-medium text-[#1E2633] transition-colors hover:text-[#1C8BF2]"
+            className="whitespace-nowrap rounded-lg px-1 py-1.5 text-[13px] font-medium text-[#1E2633] transition-colors hover:text-[#1C8BF2]"
           >
             {NAV_LINKS[0].label}
           </Link>
@@ -78,7 +78,7 @@ export function Navbar() {
               onClick={() => setDropdownOpen((prev) => !prev)}
               aria-expanded={dropdownOpen}
               aria-haspopup="true"
-              className="inline-flex items-center gap-1 whitespace-nowrap rounded-lg px-2 py-1.5 text-[13px] font-medium text-[#1E2633] transition-colors hover:text-[#1C8BF2]"
+              className="inline-flex items-center gap-1 whitespace-nowrap rounded-lg px-1 py-1.5 text-[13px] font-medium text-[#1E2633] transition-colors hover:text-[#1C8BF2]"
             >
               Sistemlerimiz
               <ChevronDown
@@ -165,7 +165,7 @@ export function Navbar() {
             <Link
               key={item.href}
               href={item.href}
-              className="whitespace-nowrap rounded-lg px-2 py-1.5 text-[13px] font-medium text-[#1E2633] transition-colors hover:text-[#1C8BF2]"
+              className="whitespace-nowrap rounded-lg px-1 py-1.5 text-[13px] font-medium text-[#1E2633] transition-colors hover:text-[#1C8BF2]"
             >
               {item.label}
             </Link>

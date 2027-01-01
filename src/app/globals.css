@@ -85,7 +85,7 @@
 }
 
 /* Infinite horizontal marquee for compatible platforms */
-@keyframes nev-marquee {
+@keyframes nevMarquee {
   0% {
     transform: translateX(0);
   }
@@ -94,13 +94,14 @@
   }
 }
 
-.animate-nev-marquee {
+.nev-marquee-track {
   display: flex;
   width: max-content;
-  animation: nev-marquee 32s linear infinite;
+  animation: nevMarquee 32s linear infinite;
+  will-change: transform;
 }
 
-.animate-nev-marquee:hover {
+.nev-marquee-track:hover {
   animation-play-state: paused;
 }
 
@@ -156,7 +157,7 @@
   html {
     scroll-behavior: auto;
   }
-  *,
+  *:not(.nev-marquee-track),
   *::before,
   *::after {
     animation-duration: 0.01ms !important;

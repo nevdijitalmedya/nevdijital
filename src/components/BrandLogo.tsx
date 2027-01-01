@@ -20,7 +20,7 @@ export function BrandLogo({
         <span className="inline-flex shrink-0 items-center rounded-lg bg-slate-200/95 px-2.5 py-1 shadow-xs">
           <BrandImage
             src="/brand/nev-logo.png"
-            alt="NEV Dijital — Dijital Gelişim ve Dönüşüm Sistemleri"
+            alt="NEV Dijital — Dijital Gelişim ve Dönüşüm"
             width={145}
             height={38}
             className="h-6 w-auto object-contain sm:h-7"
@@ -34,7 +34,7 @@ export function BrandLogo({
       ) : (
         <BrandImage
           src="/brand/nev-logo.png"
-          alt="NEV Dijital — Veriye Dayalı Büyüme ve Yazılım Sistemleri"
+          alt="NEV Dijital — Dijital Gelişim ve Dönüşüm"
           width={145}
           height={38}
           className="h-6 w-auto object-contain sm:h-7"
@@ -47,11 +47,11 @@ export function BrandLogo({
       )}
       {showSubtitle && (
         <span
-          className={`mt-0.5 text-[10.5px] font-medium tracking-[0.02em] whitespace-nowrap sm:text-[11px] ${
+          className={`mt-1.5 text-[10.5px] font-medium tracking-[0.02em] whitespace-nowrap sm:text-[11px] ${
             variant === "dark" ? "text-[#CBD5E1]" : "text-[#1E2633]"
           }`}
         >
-          Dijital Gelişim ve Dönüşüm Sistemleri
+          Dijital Gelişim ve Dönüşüm
         </span>
       )}
     </span>

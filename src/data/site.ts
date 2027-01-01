@@ -46,7 +46,7 @@ export const PRODUCT_SUMMARIES: ProductSummary[] = [
       "Pazar istihbaratı, reklam bütçesi planlaması ve strateji rehberliğiyle yeni ürün, kampanya veya ihracat adımlarınızı 72 saatte doğrulayın; reklam ve pazarlama araçlarınızı hizalayıp bütçenizi gerçek saha verisiyle yönetin.",
     bullets: [
       "72 saatte 32 demografik hücre ve Tersine Risk analizi",
-      "7 kanal bütçe planlaması, dijital imaj yönlendirme ve aktif reklam yönetimi",
+      "Çoklu reklam bütçesi planlaması, dijital imaj yönlendirme ve aktif reklam yönetimi",
       "15 günlük nabız ve aylık gerçek satış verisiyle canlı strateji güncellemesi",
     ],
     ctaLabel: "NevOasis'i İncele",

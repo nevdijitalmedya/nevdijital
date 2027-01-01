@@ -18,7 +18,7 @@ export function TechnicalAuditSection() {
   };
 
   return (
-    <section className="relative overflow-hidden bg-[#161D27] py-16 text-white lg:py-20">
+    <section className="relative overflow-hidden bg-[#161D27] py-12 text-white lg:py-14">
       <div
         aria-hidden="true"
         className="dot-matrix-dark pointer-events-none absolute inset-0 opacity-80"

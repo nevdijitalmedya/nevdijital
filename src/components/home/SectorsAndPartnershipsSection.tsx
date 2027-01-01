@@ -56,7 +56,7 @@ const SECTORS: SectorItem[] = [
     summary:
       "Çok kanallı satış, aktif reklam verimliliği ve finansal ayrıştırma.",
     highlights: [
-      "7 dijital kanalda reklam bütçesi planlaması, aktif reklam yönetimi ve reklam yorgunluğu takibi",
+      "Dijital kanallarda reklam bütçesi planlaması, aktif reklam yönetimi ve reklam yorgunluğu takibi",
       "Trendyol, Hepsiburada, Amazon ve web siteniz arasında anlık stok eşitlemesi",
       "Yurt içi TL ve ihracat USD kasalarının birbirine karışmadan ayrı takip edilmesi",
     ],
@@ -110,7 +110,7 @@ export function SectorsAndPartnershipsSection() {
   return (
     <section
       id="sektorler"
-      className="scroll-mt-24 border-y border-slate-200 bg-[#F4F6F9] py-16 lg:py-20"
+      className="scroll-mt-24 border-y border-slate-200 bg-[#F4F6F9] py-12 lg:py-14"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal className="mb-6 max-w-4xl">
@@ -170,12 +170,12 @@ export function SectorsAndPartnershipsSection() {
                     <span className="block text-[11px] font-semibold text-[#64748B]">
                       İlgili Çözümler
                     </span>
-                    <div className="mt-2 flex flex-wrap items-center gap-1.5">
+                    <div className="mt-2 flex flex-nowrap items-center gap-1">
                       {sector.recommendedProducts.map((prod) => (
                         <Link
                           key={prod.href}
                           href={prod.href}
-                          className="inline-flex items-center gap-1 whitespace-nowrap rounded-lg border border-slate-200 bg-[#F4F6F9] px-2 py-0.5 text-[11px] font-semibold text-[#161D27] transition-colors hover:border-[#1C8BF2] hover:text-[#1C8BF2]"
+                          className="inline-flex items-center gap-1 whitespace-nowrap rounded-md border border-slate-200 bg-[#F4F6F9] px-1.5 py-0.5 text-[10.5px] font-semibold text-[#161D27] transition-colors hover:border-[#1C8BF2] hover:text-[#1C8BF2]"
                         >
                           <span
                             className="h-1.5 w-1.5 shrink-0 rounded-full"
@@ -240,7 +240,7 @@ export function SectorsAndPartnershipsSection() {
                       );
                     }
                   }}
-                  className="inline-flex w-full items-center justify-center gap-2 whitespace-nowrap rounded-full bg-[#F59E0B] px-5 py-3.5 text-sm font-semibold text-[#111827] shadow-sm transition-colors hover:bg-[#FBBF24] lg:w-auto"
+                  className="inline-flex w-full items-center justify-center gap-2 whitespace-nowrap rounded-full bg-[#F59E0B] px-5 py-2.5 text-[13px] font-semibold text-[#111827] shadow-sm transition-colors hover:bg-[#FBBF24] lg:w-auto"
                 >
                   <span>Kurumsal İş Birliği Görüşmesi Planlayın</span>
                   <ArrowRight className="h-4 w-4" />

@@ -2,7 +2,7 @@ import React from "react";
 
 const PLATFORMS = [
   "Meta & Google Ads",
-  "TikTok & LinkedIn",
+  "LinkedIn",
   "Trendyol",
   "Hepsiburada",
   "Amazon",
@@ -23,12 +23,12 @@ export function CompatiblePlatformsSection() {
         </p>
 
         <div className="marquee-mask overflow-hidden">
-          <div className="animate-nev-marquee">
+          <div className="nev-marquee-track">
             {[0, 1].map((dupIdx) => (
               <div
                 key={dupIdx}
                 aria-hidden={dupIdx === 1}
-                className="flex shrink-0 items-center gap-10 pr-10 whitespace-nowrap"
+                className="flex shrink-0 items-center gap-10 px-5 whitespace-nowrap"
               >
                 {PLATFORMS.map((platform) => (
                   <span

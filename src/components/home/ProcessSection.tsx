@@ -18,7 +18,7 @@ const PROCESS_STEPS = [
   {
     code: "Kurulum ve Hizalama",
     description:
-      "Reklam ve pazarlama araçlarınızı gerçek alıcı itirazlarına göre yönlendiriyor, 7 dijital kanalda bütçe planınızı kuruyor; ihtiyacınıza göre ERP, depo ve pazaryeri entegrasyonlarınızı devreye alıyoruz.",
+      "Reklam ve pazarlama araçlarınızı gerçek alıcı itirazlarına göre yönlendiriyor, dijital kanallarda bütçe planınızı kuruyor; ihtiyacınıza göre ERP, depo ve pazaryeri entegrasyonlarınızı devreye alıyoruz.",
     image: "/images/business4.jpg",
     imageAlt: "Reklam kanalları, dijital imaj ve sistem entegrasyonu",
     imagePosition: "object-top",
@@ -39,7 +39,7 @@ const PROCESS_STEPS = [
 
 export function ProcessSection() {
   return (
-    <section className="bg-[#F4F6F9] py-16 lg:py-24">
+    <section className="bg-[#F4F6F9] py-12 lg:py-14">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal className="max-w-4xl">
           <h2 className="font-display text-2xl font-semibold leading-[1.2] tracking-[-0.02em] text-slate-900 [text-wrap:balance] sm:text-3xl lg:whitespace-nowrap lg:text-[2.1rem]">
