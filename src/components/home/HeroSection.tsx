@@ -131,7 +131,7 @@ export function HeroSection() {
           </div>
 
           {/* Right Column: Transparent Ecosystem Visual */}
-          <div className="min-w-0 lg:col-span-6">
+          <div className="min-w-0 border-0 bg-transparent shadow-none lg:col-span-6">
             <motion.div
               initial={{ opacity: 0, y: 18 }}
               animate={{ opacity: 1, y: 0 }}
@@ -140,15 +140,15 @@ export function HeroSection() {
                 delay: 0.12,
                 ease: [0.22, 1, 0.36, 1],
               }}
-              className="flex items-center justify-center"
+              className="flex items-center justify-center border-0 bg-transparent shadow-none"
             >
               <img
-                src="/images/nev_ana_sayfa_imaj.png"
+                src="/images/nev_ana_sayfa_imaj_yeni.png"
                 alt="NEV Dijital Kapalı Devre Merkez — NevOasis, NevPilot ve NevCore ekosistemi"
                 width={2304}
                 height={1728}
                 loading="eager"
-                className="h-auto w-full object-contain drop-shadow-2xl"
+                className="block h-auto w-auto max-w-full object-contain"
               />
             </motion.div>
           </div>

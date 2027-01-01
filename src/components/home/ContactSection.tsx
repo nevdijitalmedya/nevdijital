@@ -159,13 +159,15 @@ export function ContactSection({ defaultTopic }: ContactSectionProps) {
               </div>
             </div>
 
-            {/* Compact Office Building Image below Contact Details */}
-            <div className="mt-4 overflow-hidden rounded-2xl border border-slate-200/70 bg-white shadow-sm">
+            {/* Office Building Image below Contact Details (Uncropped Natural Aspect) */}
+            <div className="mt-4">
               <img
-                src="/images/nev_iletisim_imaj.jpg"
+                src="/images/nev_iletisim_imaj_yeni.jpg"
                 alt="NEV Dijital İstanbul ofisi — Batışehir K2 Rezidans"
+                width={2166}
+                height={1443}
                 loading="eager"
-                className="h-48 max-h-[210px] w-full object-cover object-[center_22%]"
+                className="block h-auto w-full rounded-2xl border border-slate-200/70 shadow-sm"
               />
             </div>
           </Reveal>
