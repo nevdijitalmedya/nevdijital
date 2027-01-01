@@ -6,27 +6,27 @@ import { Reveal, StaggerGroup, StaggerItem } from "@/components/MotionPrimitives
 
 const PROCESS_STEPS = [
   {
-    code: "01 / Teşhis (72 Saat)",
+    code: "Teşhis (72 Saat)",
     description:
-      "NevOasis ile TÜİK, ETBİS, BDDK ve canlı saha verilerini analiz ediyor; pazar tepkisini, dijital vitrininizdeki güven açıklarını ve mevcut iç sistem ihtiyaçlarınızı 3 iş gününde netleştiriyoruz.",
+      "NevOasis ile TÜİK, ETBİS, BDDK ve canlı saha verilerini analiz ediyor; pazar tepkisini, dijital vitrininizdeki güven açıklarını ve mevcut sistem ihtiyaçlarınızı 3 iş gününde netleştiriyoruz.",
     image: "/images/business3.jpg",
-    imageAlt: "72 saatte pazar, dijital vitrin ve iç sistem teşhisi",
+    imageAlt: "72 saatte pazar, dijital vitrin ve sistem teşhisi",
     imagePosition: "object-center",
     icon: Link2,
     accent: "#1C8BF2",
   },
   {
-    code: "02 / Kurulum & Hizalama",
+    code: "Kurulum ve Hizalama",
     description:
       "Reklam ve pazarlama araçlarınızı gerçek alıcı itirazlarına göre yönlendiriyor, 7 dijital kanalda bütçe planınızı kuruyor; ihtiyacınıza göre ERP, depo ve pazaryeri entegrasyonlarınızı devreye alıyoruz.",
     image: "/images/business4.jpg",
-    imageAlt: "Reklam kanalları, dijital imaj ve iç sistem entegrasyonu",
+    imageAlt: "Reklam kanalları, dijital imaj ve sistem entegrasyonu",
     imagePosition: "object-top",
     icon: Zap,
     accent: "#10B981",
   },
   {
-    code: "03 / Düzenli Takip & Canlı Optimizasyon",
+    code: "Canlı Takip ve Optimizasyon",
     description:
       "Tek seferlik rapor verip çekilmiyoruz. Talep eden firmalarda reklam hesaplarını aktif yönetiyor, sahadan gelen gerçek satış ve talep verileriyle stratejinizi ve bütçenizi her ay yeniden dengeliyoruz.",
     image: "/images/business5.jpg",
@@ -41,9 +41,9 @@ export function ProcessSection() {
   return (
     <section className="bg-[#F4F6F9] py-16 lg:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <Reveal className="max-w-3xl">
-          <h2 className="font-display text-2xl font-extrabold text-[#161D27] sm:text-3xl lg:text-4xl">
-            İşletmenizi 3 Aşamalı Canlı Verimlilik Modeline Taşıyoruz.
+        <Reveal className="max-w-4xl">
+          <h2 className="font-display text-2xl font-bold leading-[1.24] tracking-[-0.01em] text-[#161D27] sm:text-3xl lg:whitespace-nowrap lg:text-[2.1rem]">
+            3 Aşamalı Canlı Verimlilik Modelimiz
           </h2>
         </Reveal>
 
@@ -63,7 +63,7 @@ export function ProcessSection() {
 
                   <div className="flex flex-1 flex-col p-6">
                     <div className="flex items-center justify-between gap-3">
-                      <h3 className="font-display text-lg font-bold text-[#161D27]">
+                      <h3 className="font-display text-base font-semibold leading-snug whitespace-nowrap text-[#161D27] sm:text-[17px]">
                         {step.code}
                       </h3>
                       <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#F4F6F9]">

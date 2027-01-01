@@ -8,23 +8,23 @@ const SOLUTION_POINTS = [
   {
     icon: ShieldCheck,
     color: "#F59E0B",
-    title: "Harcama Öncesi Pazar ve Bütçe Doğrulaması:",
+    title: "Körlemesine Harcanan Bütçeler:",
     description:
-      "Yeni ürün, kampanya veya ihracat yatırımı öncesinde gerçek piyasa tepkisini 72 saatte ölçerek sermayenizi plansız denemelerden koruyun.",
+      "Pazar tepkisi ve gerçek müşteri itirazları harcama öncesi ölçülmediğinde; yeni ürün, reklam ve ihracat bütçelerinin önemli bir bölümü dönüşüm getirmeden erir.",
   },
   {
     icon: ArrowLeftRight,
     color: "#1C8BF2",
-    title: "Dijital İmaj ve Aktif Reklam Verimliliği:",
+    title: "Güven Vermeyen Dijital Vitrin ve Reklam Yorgunluğu:",
     description:
-      "Web sitenizi, teklif dilinizi ve reklam ve pazarlama araçlarınızı alıcı itirazlarına göre hizalayın; reklam bütçenizi planlayıp saha verisiyle canlı optimize edin.",
+      "Reklam ve pazarlama araçları hedef kitlenin beklentisiyle örtüşmediğinde ziyaretçiler satın almadan çıkar; düzenli takip edilmeyen kampanyalar kısa sürede verimini kaybeder.",
   },
   {
     icon: TrendingUp,
     color: "#10B981",
-    title: "Mevcut Programlarınızı Bozmadan Tek Merkezde Bütünlük:",
+    title: "Birbiriyle Konuşmayan Programlar ve Manuel İş Yükü:",
     description:
-      "Muhasebe, ERP, depo, pazaryerleri ve TL/USD kasa akışınızı şifreli ve çift yönlü bağlayarak ekip büyütmeden kâr marjınızı büyütün.",
+      "ERP, muhasebe, depo, pazaryeri ve kasa ekranları ayrı çalıştığında ekip zamanı veri aktarmaya gider; hata payı artar ve sağlıklı ölçeklenmek zorlaşır.",
   },
 ];
 
@@ -45,9 +45,9 @@ export function TransformationSection() {
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12">
           {/* Left Column: Problem -> Solution */}
           <Reveal className="min-w-0 lg:col-span-6">
-            <h2 className="font-display text-2xl font-extrabold leading-tight text-[#161D27] sm:text-3xl lg:text-4xl">
-              Plansız Reklam Bütçesi, Kopuk Dijital İmaj ve Dağınık İç Sistemler
-              Büyümenizi Neden Yavaşlatıyor?
+            <h2 className="font-display text-2xl font-bold leading-[1.24] tracking-[-0.01em] text-[#161D27] sm:text-3xl lg:text-[2.1rem]">
+              Plansız Bütçe, Kopuk İmaj ve Dağınık Sistemler Büyümenizi Neden
+              Yavaşlatıyor?
             </h2>
 
             <div className="mt-8 space-y-5">
@@ -84,7 +84,7 @@ export function TransformationSection() {
               <div className="flex items-center gap-2">
                 <Lock className="h-4 w-4 shrink-0 text-[#1C8BF2]" />
                 <span className="font-display text-xs font-bold text-[#161D27] sm:text-sm">
-                  Bütünleşik Büyüme Akışı:
+                  Tek Merkezden Büyüme Akışı:
                 </span>
               </div>
               <p className="text-xs font-medium text-[#475569]">

@@ -23,7 +23,7 @@ const NEVCORE_CONFIG: ProductPageConfig = {
   accentTextColor: "#047857",
   softBgColor: "#ECFDF5",
   softBorderColor: "#A7F3D0",
-  contactTopic: "İç Sistem Entegrasyonu & Otomasyon (NevCore / NevPilot)",
+  contactTopic: "Sistem Entegrasyonu & Otomasyon (NevCore / NevPilot)",
   previewTitle: "NevCore Yönetici Ekranı — Canlı Operasyon Özeti",
   previewSubtitle: "Pazaryerleri, ayrı döviz kasaları ve otomatik stok uyumu",
   previewMetrics: [

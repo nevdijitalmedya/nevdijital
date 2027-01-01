@@ -23,7 +23,7 @@ const NEVPILOT_CONFIG: ProductPageConfig = {
   accentTextColor: "#0369A1",
   softBgColor: "#EFF6FF",
   softBorderColor: "#BFDBFE",
-  contactTopic: "İç Sistem Entegrasyonu & Otomasyon (NevCore / NevPilot)",
+  contactTopic: "Sistem Entegrasyonu & Otomasyon (NevCore / NevPilot)",
   previewTitle: "NevPilot Otopilot Yayın & Gelen Kutusu",
   previewSubtitle: "Marka korumalı üretim ve mobilden tek tık onay akışı",
   previewMetrics: [

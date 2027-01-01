@@ -43,7 +43,7 @@ export const PRODUCT_SUMMARIES: ProductSummary[] = [
     heroBadge: "Risk Koruması Aktif",
     heroBenefit: "Harcama öncesi 72 saatte senaryo ve bütçe doğrulaması",
     summary:
-      "Yeni ürün, kampanya veya ihracat adımlarınızı 72 saatte doğrulayın; reklam ve pazarlama araçlarınızı hizalayıp bütçenizi gerçek saha verisiyle yönetin.",
+      "Pazar istihbaratı, reklam bütçesi planlaması ve strateji rehberliğiyle yeni ürün, kampanya veya ihracat adımlarınızı 72 saatte doğrulayın; reklam ve pazarlama araçlarınızı hizalayıp bütçenizi gerçek saha verisiyle yönetin.",
     bullets: [
       "72 saatte 32 demografik hücre ve Tersine Risk analizi",
       "7 kanal bütçe planlaması, dijital imaj yönlendirme ve aktif reklam yönetimi",
@@ -71,7 +71,7 @@ export const PRODUCT_SUMMARIES: ProductSummary[] = [
     heroBenefit:
       "Marka kalkanıyla çoklu kanal yayın takvimi, SEO ve gelen kutusu",
     summary:
-      "Tüm dijital kanallarınızda kurumsal dilinizi bozmadan düzenli içerik akışı oluşturun ve gelen müşteri iletişimini tek panelden yönetin.",
+      "Kurumsal sosyal medya otomasyon altyapımızla tüm dijital kanallarınızda marka dilinizi bozmadan düzenli içerik akışı oluşturun ve gelen müşteri iletişimini tek panelden yönetin.",
     bullets: [
       "Kuruma özel marka kuralları ve yasaklı kelime kalkanı",
       "Yapay zekâ sınıflandırmalı birleşik gelen kutusu",
@@ -99,7 +99,7 @@ export const PRODUCT_SUMMARIES: ProductSummary[] = [
     heroBenefit:
       "Pazaryeri siparişleri, anlık stok düşümü ve ayrı TL / USD kasalar",
     summary:
-      "Çoklu pazaryeri satışlarınızı, depo envanterinizi, mevcut ERP programlarınızı ve iç/dış piyasa kasa akışınızı tek yönetici ekranında birleştirin.",
+      "Operasyon, entegrasyon ve kasa yönetimi altyapımızla çoklu pazaryeri satışlarınızı, depo envanterinizi, mevcut ERP programlarınızı ve iç/dış piyasa kasa akışınızı tek yönetici ekranında birleştirin.",
     bullets: [
       "Trendyol, Hepsiburada, Amazon ve web sitesi canlı stok senkronu",
       "Birbirine karışmayan ayrı TL ve USD kasa takibi",
@@ -134,6 +134,6 @@ export const LEGAL_LINKS = [
 export const CONTACT_TOPICS = [
   "Pazar Analizi, Reklam Bütçesi & İmaj Yönlendirme (NevOasis)",
   "Aktif Reklam Yönetimi & Canlı Optimizasyon",
-  "İç Sistem Entegrasyonu & Otomasyon (NevCore / NevPilot)",
+  "Sistem Entegrasyonu & Otomasyon (NevCore / NevPilot)",
   "Kurumsal İş Birliği & Ortak Doğrulama Merkezi",
 ] as const;

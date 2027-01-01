@@ -19,7 +19,7 @@ export function Footer() {
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-[#CBD5E1]">
               KVKK uyumlu kapalı devre altyapı, canlı veri takibi ve tek kurumsal
               muhataplık disipliniyle pazar istihbaratı, reklam bütçesi
-              yönetimi, dijital imaj yönlendirmesi ve iç sistem entegrasyonu
+              yönetimi, dijital imaj yönlendirmesi ve sistem entegrasyonu
               sunuyoruz.
             </p>
           </div>
@@ -91,13 +91,9 @@ export function Footer() {
                 <li key={product.id}>
                   <Link
                     href={product.href}
-                    className="inline-flex items-center gap-2 whitespace-nowrap text-[#CBD5E1] transition-colors hover:text-white"
+                    className="whitespace-nowrap text-[#CBD5E1] transition-colors hover:text-white"
                   >
-                    <span
-                      className="h-2 w-2 shrink-0 rounded-full"
-                      style={{ backgroundColor: product.accentColor }}
-                    />
-                    <span>{product.name}</span>
+                    {product.name}
                   </Link>
                 </li>
               ))}
@@ -138,7 +134,7 @@ export function Footer() {
 
         {/* Bottom Legal Strip */}
         <div className="mt-12 flex flex-col items-start justify-between gap-4 border-t border-white/10 pt-6 text-xs text-[#CBD5E1] sm:flex-row sm:items-center">
-          <p>© 2026 NEV Dijital. Tüm hakları saklıdır.</p>
+          <p>© 2027 NEV Dijital. Tüm hakları saklıdır.</p>
           <nav aria-label="Yasal bağlantılar" className="flex flex-wrap gap-x-5 gap-y-2">
             {LEGAL_LINKS.map((item) => (
               <Link

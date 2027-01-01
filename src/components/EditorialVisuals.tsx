@@ -82,7 +82,7 @@ export function SystemAuditVisual() {
     },
     {
       icon: Activity,
-      title: "Ay Sonu — Gerçek Satış Verisiyle Yeni Strateji",
+      title: "Ay Sonu — Satış Verisiyle Yeni Strateji",
       status: "Canlı Döngü",
       color: "#10B981",
     },

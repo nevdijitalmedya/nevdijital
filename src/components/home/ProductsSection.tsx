@@ -15,9 +15,13 @@ export function ProductsSection() {
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal className="max-w-3xl">
-          <h2 className="font-display text-2xl font-extrabold text-[#161D27] sm:text-3xl lg:text-4xl">
+          <h2 className="font-display text-2xl font-bold leading-[1.24] tracking-[-0.01em] text-[#161D27] sm:text-3xl lg:text-4xl">
             Canlı Büyüme ve Entegrasyon Sistemlerimiz
           </h2>
+          <p className="mt-2.5 text-sm text-[#475569] sm:text-base">
+            İhtiyacınıza göre tek başına veya birbirine bağlı olarak devreye
+            alınabilen altyapılarımız.
+          </p>
         </Reveal>
 
         <StaggerGroup className="mt-10 grid grid-cols-1 gap-6 lg:grid-cols-3">
@@ -50,15 +54,12 @@ export function ProductsSection() {
                       height={60}
                       className="h-auto w-[225px] max-w-full object-contain object-left"
                       fallbackNode={
-                        <span className="font-display text-lg font-extrabold text-[#161D27]">
+                        <span className="font-display text-lg font-bold text-[#161D27]">
                           {product.name}
                         </span>
                       }
                     />
                   </div>
-                  <p className="mt-2 text-[11px] font-bold tracking-[0.06em] text-[#475569] uppercase">
-                    {product.subtitle}
-                  </p>
 
                   <p className="mt-4 text-sm leading-relaxed text-[#475569]">
                     {product.summary}

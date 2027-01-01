@@ -98,7 +98,7 @@ export function ProductDetailTemplate({ config }: { config: ProductPageConfig })
                   />
                 </div>
 
-                <h1 className="font-display text-3xl leading-[1.12] font-extrabold text-white sm:text-4xl lg:text-5xl">
+                <h1 className="font-display text-3xl leading-[1.22] font-bold tracking-[-0.01em] text-white sm:text-4xl lg:text-5xl">
                   {config.name}:{" "}
                   <span style={{ color: brightAccent }}>{config.headline}</span>
                 </h1>
@@ -199,7 +199,7 @@ export function ProductDetailTemplate({ config }: { config: ProductPageConfig })
               >
                 TEMEL YETENEKLER
               </p>
-              <h2 className="mt-3 font-display text-2xl font-extrabold text-[#161D27] sm:text-3xl">
+              <h2 className="mt-3 font-display text-2xl font-bold leading-[1.24] tracking-[-0.01em] text-[#161D27] sm:text-3xl">
                 {config.featuresHeading}
               </h2>
             </Reveal>
@@ -241,7 +241,7 @@ export function ProductDetailTemplate({ config }: { config: ProductPageConfig })
                   >
                     NASIL İLERLİYOR?
                   </p>
-                  <h2 className="mt-3 font-display text-2xl font-extrabold text-[#161D27] sm:text-3xl">
+                  <h2 className="mt-3 font-display text-2xl font-bold leading-[1.24] tracking-[-0.01em] text-[#161D27] sm:text-3xl">
                     {config.stepsHeading}
                   </h2>
                 </Reveal>

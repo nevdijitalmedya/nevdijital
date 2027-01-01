@@ -19,7 +19,7 @@ export function CompatiblePlatformsSection() {
     >
       <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-3 px-4 sm:px-6 lg:flex-row lg:items-center lg:px-8">
         <p className="shrink-0 text-xs font-semibold text-[#475569] sm:text-sm">
-          Mevcut reklam kanallarınız, pazaryerleriniz ve iç altyapınızla tam uyumlu:
+          Mevcut reklam kanallarınız, pazaryerleriniz ve altyapınızla tam uyumlu:
         </p>
 
         <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5 text-xs font-semibold text-[#161D27] sm:text-sm">

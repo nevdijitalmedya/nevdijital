@@ -38,7 +38,7 @@ export function LegalPageLayout({
             <p className="text-xs font-semibold tracking-[0.14em] text-[#1C8BF2] uppercase">
               {eyebrow}
             </p>
-            <h1 className="mt-3 font-display text-2xl font-extrabold text-[#161D27] sm:text-3xl lg:text-4xl">
+            <h1 className="mt-3 font-display text-2xl font-bold leading-[1.24] tracking-[-0.01em] text-[#161D27] sm:text-3xl lg:text-4xl">
               {title}
             </h1>
             <p className="mt-2 text-xs font-medium text-[#64748B]">

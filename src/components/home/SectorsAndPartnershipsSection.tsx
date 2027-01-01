@@ -35,7 +35,7 @@ const SECTORS: SectorItem[] = [
     image: "/images/Screenshot_14.jpg",
     imageAlt: "Üretim, Fabrika ve İhracat çözümleri",
     summary:
-      "Üretim ve ihracat operasyonları için pazar doğrulaması ve bütünleşik yazılım.",
+      "Üretim ve ihracat operasyonları için pazar doğrulaması ve entegre yazılım.",
     highlights: [
       "Yeni ürün ve ihracat pazarları için 72 saatte pazar doğrulaması ve reklam bütçesi kalkanı",
       "Muhasebe, depo ve üretim programlarınız arasında çift yönlü veri akışı",
@@ -113,9 +113,9 @@ export function SectorsAndPartnershipsSection() {
       className="scroll-mt-24 border-y border-slate-200 bg-[#F4F6F9] py-16 lg:py-20"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <Reveal className="mb-6 max-w-3xl">
-          <h2 className="font-display text-2xl font-extrabold text-[#161D27] sm:text-3xl lg:text-4xl">
-            Her Sektörün İşleyişine Uygun Bütünleşik Çözümler.
+        <Reveal className="mb-6 max-w-4xl">
+          <h2 className="font-display text-2xl font-bold leading-[1.24] tracking-[-0.01em] text-[#161D27] sm:text-3xl lg:whitespace-nowrap lg:text-[2.1rem]">
+            Her Sektörün İşleyişine Uygun Çözümler.
           </h2>
         </Reveal>
 
@@ -166,24 +166,26 @@ export function SectorsAndPartnershipsSection() {
                     </ul>
                   </div>
 
-                  <div className="mt-3 flex flex-wrap items-center gap-1.5 border-t border-slate-200 pt-3">
-                    <span className="text-xs font-semibold text-[#64748B]">
-                      İlgili Çözümler:
+                  <div className="mt-3 border-t border-slate-200 pt-3">
+                    <span className="block text-[11px] font-semibold text-[#64748B]">
+                      İlgili Çözümler
                     </span>
-                    {sector.recommendedProducts.map((prod) => (
-                      <Link
-                        key={prod.href}
-                        href={prod.href}
-                        className="inline-flex items-center gap-1.5 whitespace-nowrap rounded-lg border border-slate-200 bg-[#F4F6F9] px-2.5 py-1 text-xs font-semibold text-[#161D27] transition-colors hover:border-[#1C8BF2] hover:text-[#1C8BF2]"
-                      >
-                        <span
-                          className="h-2 w-2 rounded-full"
-                          style={{ backgroundColor: prod.color }}
-                        />
-                        <span>{prod.name}</span>
-                        <ArrowRight className="h-3 w-3 text-[#64748B]" />
-                      </Link>
-                    ))}
+                    <div className="mt-2 flex flex-nowrap items-center gap-1.5">
+                      {sector.recommendedProducts.map((prod) => (
+                        <Link
+                          key={prod.href}
+                          href={prod.href}
+                          className="inline-flex items-center gap-1 whitespace-nowrap rounded-lg border border-slate-200 bg-[#F4F6F9] px-2 py-1 text-[11px] font-semibold text-[#161D27] transition-colors hover:border-[#1C8BF2] hover:text-[#1C8BF2]"
+                        >
+                          <span
+                            className="h-1.5 w-1.5 shrink-0 rounded-full"
+                            style={{ backgroundColor: prod.color }}
+                          />
+                          <span>{prod.name}</span>
+                          <ArrowRight className="h-2.5 w-2.5 shrink-0 text-[#64748B]" />
+                        </Link>
+                      ))}
+                    </div>
                   </div>
                 </div>
               </article>
@@ -206,16 +208,16 @@ export function SectorsAndPartnershipsSection() {
                   <span>KURUMSAL İŞ BİRLİĞİ PROGRAMI</span>
                 </div>
 
-                <h3 className="mt-4 font-display text-2xl font-extrabold text-white sm:text-3xl">
-                  STK&apos;lar, İş Dernekleri, İhracatçı Birlikleri ve
-                  Teknoparklar İçin Ortak Doğrulama Merkezi
+                <h3 className="mt-4 font-display text-2xl font-bold leading-[1.24] tracking-[-0.01em] text-white sm:text-3xl">
+                  İş Dernekleri, İhracatçı Birlikleri ve Ajanslar İçin Ortak
+                  Doğrulama Merkezi
                 </h3>
 
                 <p className="mt-4 text-sm leading-relaxed text-[#CBD5E1] sm:text-base">
                   Sabit yazılım veya teknik ekip maliyeti üstlenmeden
-                  üyelerinize kendi kurumsal çatınız altında pazar, ihracat ve
-                  bütçe doğrulama hizmeti sunun; ortak merkez kurun veya
-                  komisyon gruplarınız için toplu değerlendirme programları
+                  üyelerinize veya müşterilerinize kendi kurumsal çatınız
+                  altında pazar, ihracat ve bütçe doğrulama hizmeti sunun;
+                  ortak merkez kurun veya toplu değerlendirme programları
                   oluşturun.
                 </p>
               </div>

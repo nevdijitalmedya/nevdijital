@@ -20,7 +20,7 @@ export function BrandLogo({
         <span className="inline-flex shrink-0 items-center rounded-lg bg-slate-200/95 px-2.5 py-1 shadow-xs">
           <BrandImage
             src="/brand/nev-logo.png"
-            alt="NEV Dijital — Veriye Dayalı Büyüme ve Yazılım Sistemleri"
+            alt="NEV Dijital — Dijital Gelişim ve Dönüşüm Sistemleri"
             width={145}
             height={38}
             className="h-6 w-auto object-contain sm:h-7"
@@ -51,7 +51,7 @@ export function BrandLogo({
             variant === "dark" ? "text-[#CBD5E1]" : "text-[#1E2633]"
           }`}
         >
-          Veriye Dayalı Büyüme &amp; Yazılım Sistemleri
+          Dijital Gelişim ve Dönüşüm Sistemleri
         </span>
       )}
     </span>

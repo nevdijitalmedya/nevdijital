@@ -3,14 +3,15 @@
 import React from "react";
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { Activity, ArrowRight, Lock, UserCheck } from "lucide-react";
+import { Activity, ArrowRight, Database, Lock, ShieldCheck } from "lucide-react";
 import { BrandImage } from "@/components/BrandImage";
 import { PRODUCT_SUMMARIES } from "@/data/site";
 
 const TRUST_ITEMS = [
-  { icon: Lock, label: "KVKK & Kapalı Devre", color: "#10B981" },
-  { icon: Activity, label: "Canlı Takip & Optimizasyon", color: "#38BDF8" },
-  { icon: UserCheck, label: "Tek Kurumsal Muhatap", color: "#F59E0B" },
+  { icon: Lock, label: "KVKK Uyumlu", color: "#10B981" },
+  { icon: ShieldCheck, label: "Yerli & Kapalı Devre Altyapı", color: "#38BDF8" },
+  { icon: Activity, label: "Canlı Takip", color: "#F59E0B" },
+  { icon: Database, label: "Yüksek Veri Güvenliği", color: "#10B981" },
 ];
 
 const PRODUCT_TITLE_COLORS: Record<string, string> = {
@@ -79,10 +80,10 @@ export function HeroSection() {
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
-              className="font-display text-3xl leading-[1.15] font-bold tracking-tight text-white sm:text-4xl lg:text-[2.6rem] xl:text-[2.85rem]"
+              className="font-display text-3xl leading-[1.24] font-semibold tracking-[-0.01em] text-white sm:text-4xl lg:text-[2.45rem] xl:text-[2.65rem]"
             >
               Reklam ve Pazarlama Verimliliğinizi Canlı Veriyle Yönetin,{" "}
-              <span className="text-[#F59E0B]">İç Sistemlerinizi</span>{" "}
+              <span className="text-[#F59E0B]">Dağınık Sistemlerinizi</span>{" "}
               <span className="text-[#38BDF8]">Tek Merkezde Birleştirin.</span>
             </motion.h1>
 
@@ -96,10 +97,10 @@ export function HeroSection() {
               }}
               className="mt-6 max-w-xl text-base leading-relaxed text-slate-200 sm:text-lg"
             >
-              Harcama yapmadan önce pazar tepkisini ve dijital vitrininizi 72
-              saatte analiz ediyor; reklam bütçenizi planlayıp talep ederseniz
-              aktif yönetiyor, mevcut ERP, depo ve satış kanallarınızı
-              değiştirmeden tek kapalı devre merkezde bağlıyoruz.
+              Harcama yapmadan önce pazar tepkisini ve dijital varlıklarınızı
+              gerçek verilerle analiz ediyor; reklam bütçenizi planlayıp
+              kampanyalarınızı yüksek verimlilikle yönetiyor, mevcut sistem ve
+              kanallarınızı değiştirmeden tek kapalı devre merkezde topluyoruz.
             </motion.p>
 
             <motion.div

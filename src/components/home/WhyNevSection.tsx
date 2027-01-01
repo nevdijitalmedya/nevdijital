@@ -15,7 +15,7 @@ const COMPARISON_ROWS = [
   {
     criterion: "Pazarlama ve Altyapı Bütünlüğü",
     oldWay:
-      "Birbirinden habersiz çalışan reklam harcamaları, zayıf dijital vitrin ve kopuk iç operasyon programları.",
+      "Birbirinden habersiz çalışan reklam harcamaları, zayıf dijital vitrin ve kopuk operasyon programları.",
     nevWay:
       "Pazar istihbaratı, reklam bütçesi yönetimi, dijital imaj ve ERP/kasa entegrasyonunu birleştiren tek merkez.",
   },
@@ -43,7 +43,7 @@ export function WhyNevSection() {
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal className="max-w-3xl">
-          <h2 className="font-display text-2xl font-extrabold text-[#161D27] sm:text-3xl lg:text-4xl">
+          <h2 className="font-display text-2xl font-bold leading-[1.24] tracking-[-0.01em] text-[#161D27] sm:text-3xl lg:text-4xl">
             Neden NEV Dijital?
           </h2>
           <p className="mt-3 text-base leading-relaxed text-[#475569]">
@@ -63,7 +63,7 @@ export function WhyNevSection() {
                 TEK SEFERLİK ARAÇLAR &amp; DAĞINIK HİZMETLER
               </div>
               <div className="col-span-5 text-[#F59E0B]">
-                NEV DİJİTAL BÜTÜNLEŞİK SİSTEMİ
+                NEV DİJİTAL CANLI VERİMLİLİK SİSTEMİ
               </div>
             </div>
 
@@ -93,7 +93,7 @@ export function WhyNevSection() {
 
                   <div className="md:col-span-5">
                     <span className="mb-1.5 block text-[11px] font-bold tracking-wider text-[#1C8BF2] uppercase md:hidden">
-                      NEV Dijital Bütünleşik Sistemi
+                      NEV Dijital Canlı Verimlilik Sistemi
                     </span>
                     <div className="flex items-start gap-2.5 text-sm leading-relaxed font-medium text-[#161D27]">
                       <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#10B981]" />

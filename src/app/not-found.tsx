@@ -13,7 +13,7 @@ export default function NotFound() {
           <p className="text-xs font-semibold tracking-[0.14em] text-[#1C8BF2] uppercase">
             404 · SAYFA BULUNAMADI
           </p>
-          <h1 className="mt-3 font-display text-3xl font-extrabold text-[#161D27] sm:text-4xl">
+          <h1 className="mt-3 font-display text-3xl font-bold leading-[1.24] tracking-[-0.01em] text-[#161D27] sm:text-4xl">
             Aradığınız Sayfa Taşınmış Olabilir.
           </h1>
           <p className="mt-4 text-sm leading-relaxed text-[#475569]">

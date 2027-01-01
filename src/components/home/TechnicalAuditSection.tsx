@@ -33,7 +33,7 @@ export function TechnicalAuditSection() {
                 <span>CANLI ÇALIŞMA RİTMİMİZ</span>
               </div>
 
-              <h2 className="mt-4 font-display text-2xl font-extrabold leading-tight text-white sm:text-3xl lg:text-4xl">
+              <h2 className="mt-4 font-display text-2xl font-bold leading-[1.24] tracking-[-0.01em] text-white sm:text-3xl lg:text-4xl">
                 Tek Seferlik Rapor Değil, Gerçek Satış Verisiyle Yaşayan Bir
                 Verimlilik Sistemi.
               </h2>
@@ -43,7 +43,7 @@ export function TechnicalAuditSection() {
                 72 saatte teşhisi koyuyor, reklam ve pazarlama araçlarınızı
                 hizalayıp bütçenizi devreye alıyoruz. Ardından 15. gün hızlı saha
                 nabzı ve ay sonu gerçek satış verisi kalibrasyonuyla reklam
-                yorgunluğu başlamadan gardınızı almanızı sağlıyoruz.
+                yorgunluğu başlamadan önce önlemler almanızı sağlıyoruz.
               </p>
 
               <div className="mt-7">

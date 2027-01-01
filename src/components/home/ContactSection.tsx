@@ -81,14 +81,14 @@ export function ContactSection({ defaultTopic }: ContactSectionProps) {
         <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-12">
           {/* Left Side */}
           <Reveal className="min-w-0 lg:col-span-5">
-            <h2 className="font-display text-2xl font-extrabold text-[#161D27] sm:text-3xl lg:text-4xl">
+            <h2 className="font-display text-2xl font-bold leading-[1.24] tracking-[-0.01em] text-[#161D27] sm:text-3xl lg:text-4xl">
               İşletmenizin Verimliliğini Birlikte İnceleyelim.
             </h2>
 
-            <p className="mt-3 text-sm leading-relaxed text-[#475569] sm:text-base">
-              Teknik ekibimiz mevcut reklam, dijital vitrin ve iç sistem
-              yapınızı değerlendirsin; işletmenize en uygun yol haritasını
-              birlikte çıkaralım.
+            <p className="mt-3 text-sm leading-relaxed text-[#1E293B] sm:text-base">
+              Teknik ekibimiz mevcut reklam, dijital vitrin ve sistem yapınızı
+              değerlendirsin; işletmenize en uygun yol haritasını birlikte
+              çıkaralım.
             </p>
 
             <div className="mt-5 inline-flex items-center gap-2.5 rounded-full border border-slate-200 bg-white px-4 py-2 text-xs font-semibold text-[#161D27] shadow-xs sm:text-sm">
@@ -204,7 +204,7 @@ export function ContactSection({ defaultTopic }: ContactSectionProps) {
                     </h3>
                     <p className="mt-1 text-xs text-[#64748B]">
                       Bilgilerinizi bırakın, mevcut reklam, dijital vitrin ve
-                      iç sistem yapınızı değerlendirmek üzere aynı iş günü içinde
+                      sistem yapınızı değerlendirmek üzere aynı iş günü içinde
                       sizinle iletişime geçelim.
                     </p>
                   </div>
