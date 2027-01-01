@@ -3,20 +3,31 @@ import {
   ProductDetailTemplate,
   type ProductPageConfig,
 } from "@/components/products/ProductDetailTemplate";
+import {
+  AdAlignmentVector,
+  IdealForVectorBadge,
+  PulseCalibrationVector,
+  RiskRadarVector,
+  StepAlignmentIcon,
+  StepDiagnosisIcon,
+  StepPulseIcon,
+  VerificationHubVector,
+  WorkflowDiagramVector,
+} from "@/components/products/NevOasisVectors";
 
 export const metadata: Metadata = {
   title: "NevOasis — Stratejik Karar Mimarisi",
   description:
-    "Kampanya, yeni ürün, fiyat ve ihracat kararlarınızı gerçek sermaye harcamadan önce 72 saat (3 iş günü) içinde test edin. Riskleri bütçe yanmadan görün.",
+    "Yeni ürün, kampanya ve ihracat adımlarınızı harcama öncesi 72 saatte analiz edin; dijital vitrininizi hizalayıp reklam bütçenizi canlı saha verisiyle yönetin.",
 };
 
 const NEVOASIS_CONFIG: ProductPageConfig = {
   id: "nevoasis",
   badge: "Stratejik Karar Mimarisi",
   name: "NevOasis",
-  headline: "Bütçe Yanmadan Önce Riskleri Görün.",
+  headline: "Bütçenizi Korumakla Kalmayın, Canlı Veriyle Yönetin.",
   subtitle:
-    "Kampanya, yeni ürün, fiyatlandırma ve ihracat kararlarınızı gerçek sermaye harcamadan önce 72 saat (3 iş günü) içinde test edin. Tahmin yerine doğrulanmış senaryolarla ilerleyin.",
+    "Yeni ürün, kampanya ve ihracat adımlarınızı harcama öncesi 72 saatte analiz ediyor; dijital vitrininizi ve reklam araçlarınızı alıcı itirazlarına göre hizalayıp bütçenizi 15 günlük saha nabzı ve aylık gerçek satış verisiyle canlı optimize ediyoruz.",
   logoSrc: "/brand/nev-oasis-logo.png",
   iconSrc: "/brand/nev-oasis-icon.png",
   accentColor: "#F59E0B",
@@ -24,87 +35,99 @@ const NEVOASIS_CONFIG: ProductPageConfig = {
   softBgColor: "#FFFBEB",
   softBorderColor: "#FDE68A",
   contactTopic: "Pazar Analizi, Reklam Bütçesi & İmaj Yönlendirme (NevOasis)",
-  previewTitle: "NevOasis Karar & Bütçe Kalkanı",
-  previewSubtitle: "Harcama öncesi senaryo doğrulama özeti",
+  secondaryCtaLabel: "Çalışma Akışını İncele",
+  secondaryCtaHref: "#calisma-akisi",
+  previewTitle: "NevOasis Canlı Karar & Verimlilik Özeti",
+  previewSubtitle: "Harcama öncesi teşhisten aylık canlı optimizasyona tek mimari",
   previewMetrics: [
     {
-      label: "Teslim Süresi",
+      label: "Teşhis Süresi",
       value: "72 Saat (3 İş Günü)",
-      note: "Haftalarca beklemeden hızlı ve uygulanabilir değerlendirme raporu.",
+      note: "TÜİK, ETBİS, BDDK ve canlı saha verileriyle 32 demografik hücre ve Tersine Risk analizi.",
     },
     {
-      label: "Erken Uyarı Bariyeri",
-      value: "İsrafı Önceden Yakalar",
-      note: "Zayıf teklif, yanlış fiyat veya hedef kitle uyumsuzluğunu harcama öncesi işaretler.",
+      label: "İmaj & Bütçe Hizalama",
+      value: "Aktif Reklam Verimliliği",
+      note: "Dijital vitrin ve reklam araçlarını alıcı itirazlarına göre yönlendirir; talep eden firmalarda reklamları aktif yönetir.",
     },
     {
-      label: "Karar Güvencesi",
-      value: "Ölçülebilir Aksiyon Planı",
-      note: "Neyin çalışıp neyin risk taşıdığını net öncelik sırasıyla sunar.",
+      label: "Süreklilik Ritmi",
+      value: "15 Günlük Nabız & Kalibrasyon",
+      note: "Rafa kalkan tek seferlik rapor yerine, gerçek satış verisiyle reklam yorgunluğu başlamadan önlem alır.",
     },
     {
-      label: "Başlangıç Esnekliği",
-      value: "Tek Seferlik Test İmkânı",
-      note: "Ağır sözleşme olmadan tek bir proje veya kampanya ile deneyebilirsiniz.",
+      label: "Veri Güvencesi",
+      value: "KVKK & Kapalı Devre",
+      note: "Ticari sırlarınız açık yapay zekâ araçlarına aktarılmaz; yerli ve şifreli kapalı devre altyapıda korunur.",
     },
   ],
   previewTags: [
-    "İhracat Pazar Testi",
-    "Yeni Ürün Doğrulama",
-    "Fiyat & Teklif Senaryosu",
-    "Reklam Bütçesi Koruma",
+    "Pazar & İhracat Teşhisi",
+    "Çoklu Reklam Bütçesi",
+    "Dijital İmaj Yönlendirme",
+    "Canlı Satış Kalibrasyonu",
   ],
   featuresHeading:
-    "Büyük Yatırımlara ve Kampanyalara Girmeden Önce Size Neler Kazandırır?",
+    "NevOasis İşletmenize Harcama Öncesi ve Sonrasında Neler Kazandırır?",
   features: [
     {
-      title: "Harcama Öncesi Senaryo ve Risk Testi",
+      title: "72 Saatte Pazar, Fiyat ve Tersine Risk Analizi",
       description:
-        "Yeni bir ürüne üretim bandı açmadan, yeni bir ülkeye ihracat bütçesi ayırmadan veya yüksek tutarlı kampanyaya çıkmadan önce zayıf noktaları önceden görün.",
+        "Yeni ürün, kampanya veya ihracat yatırımı öncesinde gerçek piyasa tepkisini ve alıcı itirazlarını 32 demografik hücrede ölçün; sermayenizi plansız denemelerden koruyun.",
+      vector: <RiskRadarVector />,
     },
     {
-      title: "Reklam İsrafını Önleyen Erken Uyarı",
+      title: "Dijital İmaj Yönlendirme ve Aktif Reklam Yönetimi",
       description:
-        "Mesajınızın, fiyatınızın veya kanal seçiminizin nerede takılacağını bütçe yanmadan tespit edin; paranızı sonuç vermeyecek denemelere harcamayın.",
+        "Web sitenizi, teklif dilinizi ve reklam-pazarlama araçlarınızı alıcı beklentisine göre hizalayın. Çoklu reklam bütçenizi planlayıp, talep ederseniz kampanyalarınızı doğrudan yönetelim.",
+      vector: <AdAlignmentVector />,
     },
     {
-      title: "Net ve Ölçülebilir Aksiyon Planı",
+      title: "15 Günlük Saha Nabzı ve Aylık Canlı Kalibrasyon",
       description:
-        "Karmaşık teorik raporlar yerine; ekibinizin ertesi gün doğrudan uygulayabileceği sade, anlaşılır ve önceliklendirilmiş bir yol haritası alın.",
+        "Tek seferlik analizle yetinmeyin. Kampanya yayına alındıktan 15 gün sonra hızlı saha nabzı alıyor, ay sonunda gerçek satış verilerinizle strateji ve bütçenizi yeniden dengeliyoruz.",
+      vector: <PulseCalibrationVector />,
     },
     {
-      title: "Kurumlar İçin Ortak Simülasyon Merkezi Modeli",
+      title: "Kurumlar İçin Ortak Doğrulama Merkezi Modeli",
       description:
-        "STK'lar, ihracatçı birlikleri, teknoparklar ve yatırım fonları sabit yazılım veya teknik ekip maliyeti üstlenmeden üyelerine kendi logolarıyla pazar doğrulama hizmeti sunabilir.",
+        "İş dernekleri, ihracatçı birlikleri ve ajanslar; sabit yazılım veya teknik ekip maliyeti üstlenmeden üyelerine ya da müşterilerine kendi kurumsal çatıları altında pazar ve bütçe doğrulama hizmeti sunabilir.",
+      vector: <VerificationHubVector />,
     },
   ],
-  stepsHeading: "NevOasis İle 3 Adımda Risksiz Karar Süreci",
+  stepsEyebrow: "CANLI ÇALIŞMA AKIŞI",
+  stepsHeading: "NevOasis İle 3 Aşamada Yaşayan Verimlilik Süreci",
+  workflowDiagram: <WorkflowDiagramVector />,
   steps: [
     {
       step: "01",
-      title: "Hedefinizi ve Karar Senaryonuzu Paylaşın",
+      title: "Teşhis ve Dijital Vitrin Analizi (72 Saat)",
       description:
-        "Test etmek istediğiniz kampanya, fiyat değişikliği, yeni ürün veya ihracat pazarını sade bir brief ile aktarın.",
+        "Hedef ürün, kampanya veya ihracat planınızı kısa bir ön görüşmeyle alır; pazar tepkisini, alıcı itirazlarını ve mevcut dijital vitrininizdeki güven açıklarını 3 iş gününde netleştiririz.",
+      icon: <StepDiagnosisIcon />,
     },
     {
       step: "02",
-      title: "72 Saatte Çok Yönlü Senaryo Testi",
+      title: "İmaj Hizalama, Bütçe Planlama ve Aktif Yönetim",
       description:
-        "NevOasis, teklifinizin güçlü ve kırılgan yönlerini değerlendirir; olası bütçe kaybı noktalarını ortaya çıkarır.",
+        "Reklam ve pazarlama araçlarınızı gerçek alıcı itirazlarına göre yönlendirir, dijital kanallarda çoklu reklam bütçenizi planlar ve talep eden firmalarda kampanyaları aktif olarak yönetiriz.",
+      icon: <StepAlignmentIcon />,
     },
     {
       step: "03",
-      title: "Uygulanabilir Aksiyon Planıyla Güvenle İlerleyin",
+      title: "15 Günlük Saha Nabzı ve Aylık Canlı Optimizasyon",
       description:
-        "Riskleri giderilmiş teklifiniz, net öncelik listeniz ve karar güveniyle pazara çok daha güçlü çıkın.",
+        "Piyasa her hafta değişir. 15. gün hızlı saha nabzı ve ay sonu gerçek satış verisi kalibrasyonuyla reklam yorgunluğu başlamadan önce önlemler almanızı sağlarız.",
+      icon: <StepPulseIcon />,
     },
   ],
+  idealForBadge: <IdealForVectorBadge />,
   idealForHeading: "NevOasis Hangi Kurumlar İçin Kritik Değer Üretir?",
   idealFor: [
-    "Yeni pazara açılacak veya üretim yatırımı planlayan sanayi ve ihracat firmaları",
-    "Yüksek reklam bütçesini verimsiz kampanyalarda yakmak istemeyen markalar ve ajanslar",
-    "Büyük geliştirme maliyetine girmeden ürün-pazar uyumunu doğrulamak isteyen girişimler",
-    "Üyelerine veya kuluçka gruplarına pazar doğrulama desteği sunmak isteyen birlikler, teknoparklar ve fonlar",
+    "Yeni pazara açılacak, yeni ürün çıkaracak veya ihracat yatırımı planlayan üretim ve sanayi firmaları",
+    "Reklam bütçesini verimsiz kampanyalarda eritmek istemeyen, dijital vitrinini ve dönüşümünü güçlendirmek isteyen markalar ve e-ticaret işletmeleri",
+    "Müşterileri için kampanya öncesi bütçe koruma ve dönüşüm odaklı imaj yönlendirme sunmak isteyen ajanslar ve pazarlama ekipleri",
+    "Üyelerine veya müşterilerine ortak doğrulama merkezi desteği sunmak isteyen iş dernekleri ve ihracatçı birlikleri",
   ],
 };
 
