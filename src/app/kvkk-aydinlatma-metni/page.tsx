@@ -34,7 +34,7 @@ export default function KvkkPage() {
           2. İşlenen Kişisel Veriler
         </h2>
         <p>
-          Web sitemizde yer alan ücretsiz demo ve ön görüşme formu aracılığıyla;
+          Web sitemizde yer alan ücretsiz ön inceleme formu aracılığıyla;
           adınız soyadınız, işletme veya kurum adınız, telefon numaranız veya
           e-posta adresiniz, ilgilendiğiniz hizmet/ürün bilgisi ve varsa
           paylaştığınız kısa not bilgileriniz işlenebilmektedir.
@@ -46,7 +46,7 @@ export default function KvkkPage() {
           3. Kişisel Verilerin İşlenme Amaçları ve Hukuki Sebepleri
         </h2>
         <p>
-          Toplanan kişisel verileriniz; ön görüşme ve canlı demo taleplerinizin
+          Toplanan kişisel verileriniz; ön inceleme taleplerinizin
           yanıtlanması, kurumsal yazılım, sistem denetimi veya entegrasyon
           ihtiyaçlarınızın değerlendirilmesi ve sizinle iletişim kurulması
           amaçlarıyla KVKK&apos;nın 5. maddesinde belirtilen bir sözleşmenin

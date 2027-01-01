@@ -8,31 +8,31 @@ const SOLUTION_POINTS = [
   {
     icon: ShieldCheck,
     color: "#F59E0B",
-    title: "Kara Kutu Yok, Tam Kontrol:",
+    title: "Harcama Öncesi Pazar ve Bütçe Doğrulaması:",
     description:
-      "Her otomasyon adımı izlenebilir; siz onaylarsınız, gerisini sistem yürütür.",
+      "Yeni ürün, kampanya veya ihracat yatırımı öncesinde gerçek piyasa tepkisini 72 saatte ölçerek sermayenizi plansız denemelerden koruyun.",
   },
   {
     icon: ArrowLeftRight,
     color: "#1C8BF2",
-    title: "Mevcut Programlarınızı Bozmadan Bağlayın:",
+    title: "Dijital İmaj ve Aktif Reklam Verimliliği:",
     description:
-      "Muhasebe, ERP, depo ve satış ekranlarınız çift yönlü ve şifreli haberleşir.",
+      "Web sitenizi, teklif dilinizi ve reklam ve pazarlama araçlarınızı alıcı itirazlarına göre hizalayın; reklam bütçenizi planlayıp saha verisiyle canlı optimize edin.",
   },
   {
     icon: TrendingUp,
     color: "#10B981",
-    title: "Ekip Büyütmeden İşinizi Büyütün:",
+    title: "Mevcut Programlarınızı Bozmadan Tek Merkezde Bütünlük:",
     description:
-      "Yeni kanal ve bayiler eklenirken operasyon yükünü değil, kâr marjınızı büyütün.",
+      "Muhasebe, ERP, depo, pazaryerleri ve TL/USD kasa akışınızı şifreli ve çift yönlü bağlayarak ekip büyütmeden kâr marjınızı büyütün.",
   },
 ];
 
 const FLOW_NODES = [
-  "Muhasebe & Finans",
-  "Depo & Stok",
+  "Pazar İstihbaratı",
+  "Reklam & İmaj",
   "Pazaryerleri",
-  "Bayi Portalları",
+  "ERP & Kasa",
 ];
 
 export function TransformationSection() {
@@ -46,14 +46,9 @@ export function TransformationSection() {
           {/* Left Column: Problem -> Solution */}
           <Reveal className="min-w-0 lg:col-span-6">
             <h2 className="font-display text-2xl font-extrabold leading-tight text-[#161D27] sm:text-3xl lg:text-4xl">
-              Dağınık Sistemler ve Manuel İş Yükü Büyümenizi Neden Yavaşlatıyor?
+              Plansız Reklam Bütçesi, Kopuk Dijital İmaj ve Dağınık İç Sistemler
+              Büyümenizi Neden Yavaşlatıyor?
             </h2>
-            <p className="mt-5 text-base leading-relaxed text-[#475569]">
-              Ekipler haftasının üçte birini stok eşitleme, fiyat güncelleme,
-              manuel fatura takibi ve kopuk ekranlar arasında veri taşımaya
-              harcıyor. Yeni bir pazaryerine veya ihracata açılmak aylar
-              sürerken operasyonel kontrol kayboluyor.
-            </p>
 
             <div className="mt-8 space-y-5">
               {SOLUTION_POINTS.map((item) => {
@@ -89,7 +84,7 @@ export function TransformationSection() {
               <div className="flex items-center gap-2">
                 <Lock className="h-4 w-4 shrink-0 text-[#1C8BF2]" />
                 <span className="font-display text-xs font-bold text-[#161D27] sm:text-sm">
-                  Merkezi Entegrasyon Akışı:
+                  Bütünleşik Büyüme Akışı:
                 </span>
               </div>
               <p className="text-xs font-medium text-[#475569]">

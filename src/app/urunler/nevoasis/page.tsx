@@ -7,7 +7,7 @@ import {
 export const metadata: Metadata = {
   title: "NevOasis — Stratejik Karar Mimarisi",
   description:
-    "Kampanya, yeni ürün, fiyat ve ihracat kararlarınızı gerçek sermaye harcamadan önce 1–2 iş gününde test edin. Riskleri bütçe yanmadan görün.",
+    "Kampanya, yeni ürün, fiyat ve ihracat kararlarınızı gerçek sermaye harcamadan önce 72 saat (3 iş günü) içinde test edin. Riskleri bütçe yanmadan görün.",
 };
 
 const NEVOASIS_CONFIG: ProductPageConfig = {
@@ -16,20 +16,20 @@ const NEVOASIS_CONFIG: ProductPageConfig = {
   name: "NevOasis",
   headline: "Bütçe Yanmadan Önce Riskleri Görün.",
   subtitle:
-    "Kampanya, yeni ürün, fiyatlandırma ve ihracat kararlarınızı gerçek sermaye harcamadan önce 1–2 iş gününde test edin. Tahmin yerine doğrulanmış senaryolarla ilerleyin.",
+    "Kampanya, yeni ürün, fiyatlandırma ve ihracat kararlarınızı gerçek sermaye harcamadan önce 72 saat (3 iş günü) içinde test edin. Tahmin yerine doğrulanmış senaryolarla ilerleyin.",
   logoSrc: "/brand/nev-oasis-logo.png",
   iconSrc: "/brand/nev-oasis-icon.png",
   accentColor: "#F59E0B",
   accentTextColor: "#B45309",
   softBgColor: "#FFFBEB",
   softBorderColor: "#FDE68A",
-  contactTopic: "NevOasis — Stratejik Karar Mimarisi",
+  contactTopic: "Pazar Analizi, Reklam Bütçesi & İmaj Yönlendirme (NevOasis)",
   previewTitle: "NevOasis Karar & Bütçe Kalkanı",
   previewSubtitle: "Harcama öncesi senaryo doğrulama özeti",
   previewMetrics: [
     {
       label: "Teslim Süresi",
-      value: "1–2 İş Günü",
+      value: "72 Saat (3 İş Günü)",
       note: "Haftalarca beklemeden hızlı ve uygulanabilir değerlendirme raporu.",
     },
     {
@@ -88,7 +88,7 @@ const NEVOASIS_CONFIG: ProductPageConfig = {
     },
     {
       step: "02",
-      title: "1–2 İş Gününde Çok Yönlü Senaryo Testi",
+      title: "72 Saatte Çok Yönlü Senaryo Testi",
       description:
         "NevOasis, teklifinizin güçlü ve kırılgan yönlerini değerlendirir; olası bütçe kaybı noktalarını ortaya çıkarır.",
     },

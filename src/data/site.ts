@@ -37,17 +37,17 @@ export const PRODUCT_SUMMARIES: ProductSummary[] = [
     id: "nevoasis",
     name: "NevOasis",
     monogram: "NO",
-    subtitle: "Stratejik Karar Mimarisi",
+    subtitle: "PAZAR İSTİHBARATI, REKLAM BÜTÇESİ & STRATEJİ REHBERLİĞİ",
     navDescription:
-      "Kampanya, fiyat ve ihracat kararlarını harcama öncesi 1–2 iş gününde test edin.",
+      "Yeni ürün, kampanya ve ihracat kararlarını 72 saatte doğrulayın; bütçenizi canlı saha verisiyle yönetin.",
     heroBadge: "Risk Koruması Aktif",
-    heroBenefit: "Harcama öncesi 1–2 iş gününde senaryo ve bütçe doğrulaması",
+    heroBenefit: "Harcama öncesi 72 saatte senaryo ve bütçe doğrulaması",
     summary:
-      "Yeni ürün, fiyatlandırma, kampanya veya ihracat yatırımlarınızı gerçek sermaye bağlamadan önce 1–2 iş gününde simüle edin.",
+      "Yeni ürün, kampanya veya ihracat adımlarınızı 72 saatte doğrulayın; reklam ve pazarlama araçlarınızı hizalayıp bütçenizi gerçek saha verisiyle yönetin.",
     bullets: [
-      "Harcama öncesi çoklu senaryo ve bütçe testi",
-      "Reklam ve pazar israfını önleyen erken risk uyarısı",
-      "Yönetim kuruluna hazır, ölçülebilir aksiyon raporu",
+      "72 saatte 32 demografik hücre ve Tersine Risk analizi",
+      "7 kanal bütçe planlaması, dijital imaj yönlendirme ve aktif reklam yönetimi",
+      "15 günlük nabız ve aylık gerçek satış verisiyle canlı strateji güncellemesi",
     ],
     ctaLabel: "NevOasis'i İncele",
     href: "/urunler/nevoasis",
@@ -64,18 +64,18 @@ export const PRODUCT_SUMMARIES: ProductSummary[] = [
     id: "nevpilot",
     name: "NevPilot",
     monogram: "NP",
-    subtitle: "Sosyal Medya Yönetim Otomasyonu",
+    subtitle: "SOSYAL MEDYA OTOMASYON ALTYAPISI",
     navDescription:
-      "Marka kurallarınıza sadık içerik üretimi ve tek merkezden mesaj yönetimi.",
+      "Kurumsal dilinizi bozmadan düzenli içerik akışı ve tek panelden müşteri iletişimi.",
     heroBadge: "Tek Tık Onay",
     heroBenefit:
       "Marka kalkanıyla çoklu kanal yayın takvimi, SEO ve gelen kutusu",
     summary:
-      "Tüm dijital kanallarınızda marka dilinizi bozmadan düzenli içerik üretin ve müşteri iletişimini tek panelden yönetin.",
+      "Tüm dijital kanallarınızda kurumsal dilinizi bozmadan düzenli içerik akışı oluşturun ve gelen müşteri iletişimini tek panelden yönetin.",
     bullets: [
       "Kuruma özel marka kuralları ve yasaklı kelime kalkanı",
       "Yapay zekâ sınıflandırmalı birleşik gelen kutusu",
-      "İster tam otopilot, ister mobilden tek tık onay akışı",
+      "İster tam otomasyon, ister mobilden tek tık onay akışı",
     ],
     ctaLabel: "NevPilot'u İncele",
     href: "/urunler/nevpilot",
@@ -92,18 +92,18 @@ export const PRODUCT_SUMMARIES: ProductSummary[] = [
     id: "nevcore",
     name: "NevCore",
     monogram: "NC",
-    subtitle: "Operasyon & Entegrasyon Yönetimi",
+    subtitle: "OPERASYON, ENTEGRASYON & KASA YÖNETİMİ",
     navDescription:
-      "Pazaryeri mağazaları, canlı stok, ayrı TL/USD kasalar ve ekip takibi tek ekranda.",
+      "Pazaryerleri, depo envanteri, ERP bağlantısı ve ayrı TL/USD kasa akışı tek ekranda.",
     heroBadge: "Canlı Senkron",
     heroBenefit:
       "Pazaryeri siparişleri, anlık stok düşümü ve ayrı TL / USD kasalar",
     summary:
-      "Çoklu pazaryeri satışlarınızı, depo envanterinizi ve iç/dış piyasa finans akışınızı tek yönetici ekranında birleştirin.",
+      "Çoklu pazaryeri satışlarınızı, depo envanterinizi, mevcut ERP programlarınızı ve iç/dış piyasa kasa akışınızı tek yönetici ekranında birleştirin.",
     bullets: [
-      "Trendyol, ÇiçekSepeti, Amazon ve web sitesi canlı senkronu",
+      "Trendyol, Hepsiburada, Amazon ve web sitesi canlı stok senkronu",
       "Birbirine karışmayan ayrı TL ve USD kasa takibi",
-      "Otomatik stok düşümü, müşteri kartları ve ekip görev panosu",
+      "Mevcut muhasebe/ERP yazılımlarını değiştirmeden çift yönlü entegrasyon",
     ],
     ctaLabel: "NevCore'u İncele",
     href: "/urunler/nevcore",
@@ -119,7 +119,7 @@ export const PRODUCT_SUMMARIES: ProductSummary[] = [
 ];
 
 export const NAV_LINKS = [
-  { label: "Dönüşüm & Yazılım", href: "/#donusum" },
+  { label: "Çalışma Modelimiz", href: "/#donusum" },
   { label: "Sektörler", href: "/#sektorler" },
   { label: "İş Birlikleri", href: "/#is-birlikleri" },
   { label: "Neden NEV?", href: "/#neden-nev" },
@@ -132,10 +132,8 @@ export const LEGAL_LINKS = [
 ] as const;
 
 export const CONTACT_TOPICS = [
-  "Dijital Dönüşüm, Özel Yazılım ve Otomasyon",
-  "Mevcut Sistem Denetimi, Güvenlik ve İyileştirme",
-  "NevOasis — Stratejik Karar Mimarisi",
-  "NevPilot — Sosyal Medya Yönetim Otomasyonu",
-  "NevCore — Operasyon & Entegrasyon Yönetimi",
-  "Kurumsal İş Birliği — Dernek, İhracatçı Birliği, Teknopark, Fon",
+  "Pazar Analizi, Reklam Bütçesi & İmaj Yönlendirme (NevOasis)",
+  "Aktif Reklam Yönetimi & Canlı Optimizasyon",
+  "İç Sistem Entegrasyonu & Otomasyon (NevCore / NevPilot)",
+  "Kurumsal İş Birliği & Ortak Doğrulama Merkezi",
 ] as const;

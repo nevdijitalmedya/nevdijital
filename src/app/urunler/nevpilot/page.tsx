@@ -23,7 +23,7 @@ const NEVPILOT_CONFIG: ProductPageConfig = {
   accentTextColor: "#0369A1",
   softBgColor: "#EFF6FF",
   softBorderColor: "#BFDBFE",
-  contactTopic: "NevPilot — Sosyal Medya Yönetim Otomasyonu",
+  contactTopic: "İç Sistem Entegrasyonu & Otomasyon (NevCore / NevPilot)",
   previewTitle: "NevPilot Otopilot Yayın & Gelen Kutusu",
   previewSubtitle: "Marka korumalı üretim ve mobilden tek tık onay akışı",
   previewMetrics: [
@@ -40,7 +40,7 @@ const NEVPILOT_CONFIG: ProductPageConfig = {
     {
       label: "Çoklu Üretim",
       value: "Metin, Görsel, Video, SEO",
-      note: "Sosyal medya gönderileri, kısa videolar ve arama motoru uyumlu içerikler tek yerden çıkar.",
+      note: "Sosyal medya gönderileri, kısa videolar ve SEO uyumlu içerikler tek yerden çıkar.",
     },
     {
       label: "Tek Gelen Kutusu",

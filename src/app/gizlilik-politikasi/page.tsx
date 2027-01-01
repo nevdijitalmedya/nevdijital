@@ -35,7 +35,7 @@ export default function PrivacyPolicyPage() {
         <p>
           Web sitemiz üzerinden iletilen tüm iletişim bilgileri SSL/TLS
           şifreleme protokolleri ile korunmaktadır. Paylaştığınız bilgiler
-          yalnızca talep ettiğiniz ön görüşme, demo veya sistem denetimi
+          yalnızca talep ettiğiniz ön inceleme veya entegrasyon
           sürecini yürütmek amacıyla yetkili teknik ve kurumsal ekibimiz
           tarafından değerlendirilir.
         </p>

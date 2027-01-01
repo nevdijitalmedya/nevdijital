@@ -64,38 +64,38 @@ export function SystemAuditVisual() {
   const checks = [
     {
       icon: ShieldCheck,
-      title: "Güvenlik & KVKK Taraması",
-      status: "Doğrulandı",
-      color: "#10B981",
+      title: "İlk 72 Saat — NevOasis Teşhis & Vitrin Analizi",
+      status: "3 İş Günü",
+      color: "#F59E0B",
     },
     {
       icon: Zap,
-      title: "Performans & Hız İyileştirme",
-      status: "Optimize",
+      title: "1. Hafta — Kanal Kurulumu & İmaj Hizalama",
+      status: "Aktif",
       color: "#38BDF8",
     },
     {
       icon: Layers,
-      title: "Kopuk Entegrasyon Onarımı",
-      status: "Senkron",
-      color: "#F59E0B",
+      title: "15. Gün — Hızlı Saha Nabzı & Bütçe Dengeleme",
+      status: "Optimize",
+      color: "#10B981",
     },
     {
       icon: Activity,
-      title: "7/24 İzleme & Bakım Disiplini",
-      status: "Aktif",
+      title: "Ay Sonu — Gerçek Satış Verisiyle Yeni Strateji",
+      status: "Canlı Döngü",
       color: "#10B981",
     },
   ];
 
   return (
     <div className="rounded-2xl border border-white/10 bg-[#1E2633] p-5 sm:p-6">
-      <div className="flex items-center justify-between border-b border-white/10 pb-3.5">
+      <div className="flex items-center justify-between gap-2 border-b border-white/10 pb-3.5">
         <p className="font-display text-sm font-bold text-white">
-          Sistem Denetimi &amp; Kurtarma Kontrolü
+          Aylık Canlı Optimizasyon Döngüsü
         </p>
-        <span className="rounded-full bg-[#F59E0B] px-2.5 py-0.5 text-[11px] font-bold text-[#111827]">
-          Kurumsal Standart
+        <span className="shrink-0 whitespace-nowrap rounded-full bg-[#F59E0B] px-2.5 py-0.5 text-[11px] font-bold text-[#111827]">
+          Sürekli Takip
         </span>
       </div>
       <div className="mt-4 space-y-2.5">
@@ -106,11 +106,11 @@ export function SystemAuditVisual() {
               key={item.title}
               className="flex items-center justify-between gap-3 rounded-xl border border-white/[0.08] bg-[#161D27] px-3.5 py-2.5"
             >
-              <span className="flex items-center gap-2.5 text-xs font-medium text-[#CBD5E1] sm:text-sm">
+              <span className="flex min-w-0 items-center gap-2.5 text-xs leading-snug font-medium text-[#CBD5E1] sm:text-sm">
                 <Icon className="h-4 w-4 shrink-0" style={{ color: item.color }} />
-                <span>{item.title}</span>
+                <span className="min-w-0">{item.title}</span>
               </span>
-              <span className="shrink-0 text-[11px] font-semibold text-white">
+              <span className="shrink-0 whitespace-nowrap text-[11px] font-semibold text-white">
                 {item.status}
               </span>
             </div>

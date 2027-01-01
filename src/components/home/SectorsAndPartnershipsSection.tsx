@@ -35,11 +35,11 @@ const SECTORS: SectorItem[] = [
     image: "/images/Screenshot_14.jpg",
     imageAlt: "Üretim, Fabrika ve İhracat çözümleri",
     summary:
-      "Üretim ve ihracat operasyonlarınıza özel geliştirilen yazılım, entegrasyon, veri akışı ve karar destek çözümleri.",
+      "Üretim ve ihracat operasyonları için pazar doğrulaması ve bütünleşik yazılım.",
     highlights: [
-      "Muhasebe, depo ve üretim takip programlarınız arasında çift yönlü veri akışı",
+      "Yeni ürün ve ihracat pazarları için 72 saatte pazar doğrulaması ve reklam bütçesi kalkanı",
+      "Muhasebe, depo ve üretim programlarınız arasında çift yönlü veri akışı",
       "Bayileriniz için 7/24 açık, dinamik fiyat ve iskonto tanımlı özel sipariş portalları",
-      "Yeni pazar veya ürün yatırımı öncesinde karar destek ve risk doğrulama altyapısı",
     ],
     recommendedProducts: [
       { name: "NevOasis", href: "/urunler/nevoasis", color: "#F59E0B" },
@@ -54,15 +54,16 @@ const SECTORS: SectorItem[] = [
     image: "/images/sektor-eticaret.jpg",
     imageAlt: "E-Ticaret, Perakende ve Markalar çözümleri",
     summary:
-      "Çok kanallı satış, canlı envanter, finansal ayrıştırma ve kesintisiz dijital iletişim için uçtan uca entegrasyon.",
+      "Çok kanallı satış, aktif reklam verimliliği ve finansal ayrıştırma.",
     highlights: [
-      "Trendyol, ÇiçekSepeti, Amazon ve kendi e-ticaret siteniz arasında anlık stok eşitlemesi",
+      "7 dijital kanalda reklam bütçesi planlaması, aktif reklam yönetimi ve reklam yorgunluğu takibi",
+      "Trendyol, Hepsiburada, Amazon ve web siteniz arasında anlık stok eşitlemesi",
       "Yurt içi TL ve ihracat USD kasalarının birbirine karışmadan ayrı takip edilmesi",
-      "Marka dilinize sadık düzenli içerik akışı ve tek merkezden müşteri mesaj yönetimi",
     ],
     recommendedProducts: [
-      { name: "NevPilot", href: "/urunler/nevpilot", color: "#38BDF8" },
+      { name: "NevOasis", href: "/urunler/nevoasis", color: "#F59E0B" },
       { name: "NevCore", href: "/urunler/nevcore", color: "#10B981" },
+      { name: "NevPilot", href: "/urunler/nevpilot", color: "#38BDF8" },
     ],
   },
   {
@@ -73,15 +74,15 @@ const SECTORS: SectorItem[] = [
     image: "/images/sektor-ajans.jpg",
     imageAlt: "Ajanslar ve Pazarlama Ekipleri çözümleri",
     summary:
-      "Çoklu marka yönetiminde operasyon yükünü azaltan şifresiz onay akışları ve bütçe koruyucu analiz sistemleri.",
+      "Çoklu marka yönetimi, bütçe koruma ve dönüşüm odaklı imaj yönlendirme.",
     highlights: [
-      "Müşteri şifrelerine ihtiyaç duymadan mobilden tek tıkla içerik onay süreci",
-      "Kampanya yayına alınmadan önce reklam bütçesini koruyan ön analiz ve karar desteği",
-      "Çoklu marka yönetiminde sıfır dil kayması sağlayan kuruma özel kural kalkanı",
+      "Kampanya yayına alınmadan önce reklam bütçesini koruyan 72 saatlik ön doğrulama ve itiraz haritası",
+      "Reklam ve pazarlama araçlarında dönüşüm odaklı imaj ve mesaj yönlendirmesi",
+      "Çoklu marka yönetiminde şifresiz, mobilden tek tıkla içerik onay akışı",
     ],
     recommendedProducts: [
-      { name: "NevPilot", href: "/urunler/nevpilot", color: "#38BDF8" },
       { name: "NevOasis", href: "/urunler/nevoasis", color: "#F59E0B" },
+      { name: "NevPilot", href: "/urunler/nevpilot", color: "#38BDF8" },
     ],
   },
   {
@@ -92,15 +93,15 @@ const SECTORS: SectorItem[] = [
     image: "/images/sektor-startup.jpg",
     imageAlt: "Startuplar ve Ar-Ge Merkezleri çözümleri",
     summary:
-      "Hızlı doğrulama, ölçeklenebilir özel yazılım mimarisi ve KVKK uyumlu kapalı devre veri altyapısı.",
+      "Hızlı pazar doğrulaması ve ölçeklenebilir kapalı devre yazılım mimarisi.",
     highlights: [
-      "Yüksek geliştirme maliyetine girmeden önce ürün-pazar ve fiyat doğrulaması",
-      "Büyüyen iş modeline ayak uyduran esnek, kuruma özel yazılım ve entegrasyon geliştirme",
-      "Yatırımcı ve yönetim kurulu sunumları için net, ölçülebilir doğrulama çıktıları",
+      "Yüksek Ar-Ge veya lansman maliyetine girmeden önce ürün-pazar ve fiyat doğrulaması",
+      "Büyüyen iş modeline ayak uyduran, kapalı devre ve KVKK uyumlu özel yazılım/entegrasyon",
+      "Yönetim kurulu ve karar masaları için ölçülebilir pazar riski ve bütçe çıktıları",
     ],
     recommendedProducts: [
       { name: "NevOasis", href: "/urunler/nevoasis", color: "#F59E0B" },
-      { name: "NevPilot", href: "/urunler/nevpilot", color: "#38BDF8" },
+      { name: "NevCore", href: "/urunler/nevcore", color: "#10B981" },
     ],
   },
 ];
@@ -114,7 +115,7 @@ export function SectorsAndPartnershipsSection() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal className="mb-6 max-w-3xl">
           <h2 className="font-display text-2xl font-extrabold text-[#161D27] sm:text-3xl lg:text-4xl">
-            Her Sektörün İşleyişine Uygun Çözümler.
+            Her Sektörün İşleyişine Uygun Bütünleşik Çözümler.
           </h2>
         </Reveal>
 
@@ -206,22 +207,23 @@ export function SectorsAndPartnershipsSection() {
                 </div>
 
                 <h3 className="mt-4 font-display text-2xl font-extrabold text-white sm:text-3xl">
-                  STK&apos;lar, İhracatçı Birlikleri ve Teknoparklar İçin Ortak
-                  Simülasyon Merkezi
+                  STK&apos;lar, İş Dernekleri, İhracatçı Birlikleri ve
+                  Teknoparklar İçin Ortak Doğrulama Merkezi
                 </h3>
 
                 <p className="mt-4 text-sm leading-relaxed text-[#CBD5E1] sm:text-base">
                   Sabit yazılım veya teknik ekip maliyeti üstlenmeden
-                  üyelerinize kendi logonuzla ihracat ve pazar doğrulama hizmeti
-                  sunun; ortak merkez kurun veya kuluçka gruplarınızı toplu test
-                  edin.
+                  üyelerinize kendi kurumsal çatınız altında pazar, ihracat ve
+                  bütçe doğrulama hizmeti sunun; ortak merkez kurun veya
+                  komisyon gruplarınız için toplu değerlendirme programları
+                  oluşturun.
                 </p>
               </div>
 
               <div className="flex flex-col items-start gap-4 lg:col-span-4 lg:items-end">
                 <div className="inline-flex items-center gap-2 rounded-full border border-[#F59E0B]/40 bg-[#1E2633] px-4 py-2 text-xs font-semibold text-[#F59E0B]">
                   <Building2 className="h-4 w-4 shrink-0" />
-                  <span>1–2 İş Gününde Ücretsiz Örnek Simülasyon</span>
+                  <span>72 Saatte Ücretsiz Örnek Çalışma</span>
                 </div>
 
                 <Link
@@ -231,7 +233,7 @@ export function SectorsAndPartnershipsSection() {
                       window.dispatchEvent(
                         new CustomEvent("nev:select-topic", {
                           detail:
-                            "Kurumsal İş Birliği — Dernek, İhracatçı Birliği, Teknopark, Fon",
+                            "Kurumsal İş Birliği & Ortak Doğrulama Merkezi",
                         })
                       );
                     }

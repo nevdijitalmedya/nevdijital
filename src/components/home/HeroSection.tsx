@@ -9,7 +9,7 @@ import { PRODUCT_SUMMARIES } from "@/data/site";
 
 const TRUST_ITEMS = [
   { icon: Lock, label: "KVKK & Kapalı Devre", color: "#10B981" },
-  { icon: Activity, label: "7/24 Kesintisiz Altyapı", color: "#38BDF8" },
+  { icon: Activity, label: "Canlı Takip & Optimizasyon", color: "#38BDF8" },
   { icon: UserCheck, label: "Tek Kurumsal Muhatap", color: "#F59E0B" },
 ];
 
@@ -20,16 +20,16 @@ const PRODUCT_TITLE_COLORS: Record<string, string> = {
 };
 
 const PRODUCT_ROLE_TEXT: Record<string, string> = {
-  nevoasis: "Stratejik Karar",
-  nevpilot: "Sosyal Medya",
+  nevoasis: "Pazar & Reklam İstihbaratı",
+  nevpilot: "Sosyal Medya Otomasyonu",
   nevcore: "Operasyon & Kasa",
 };
 
 const CONNECTED_SYSTEMS = [
+  "Reklam Kanalları",
+  "Dijital Vitrin & İmaj",
   "ERP / Muhasebe",
-  "Depo & Stok",
-  "Pazaryerleri",
-  "Bayi Portalları",
+  "Pazaryeri & Depo",
 ];
 
 export function HeroSection() {
@@ -79,11 +79,11 @@ export function HeroSection() {
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
-              className="font-display text-4xl leading-[1.12] font-bold tracking-tight text-white lg:text-5xl"
+              className="font-display text-3xl leading-[1.15] font-bold tracking-tight text-white sm:text-4xl lg:text-[2.6rem] xl:text-[2.85rem]"
             >
-              Mevcut Sistemlerinizi Tek Merkezde Birleştirin.{" "}
-              <span className="text-[#F59E0B]">Onay Sizde,</span>{" "}
-              <span className="text-[#38BDF8]">İş Yükü Sistemde.</span>
+              Reklam ve Pazarlama Verimliliğinizi Canlı Veriyle Yönetin,{" "}
+              <span className="text-[#F59E0B]">İç Sistemlerinizi</span>{" "}
+              <span className="text-[#38BDF8]">Tek Merkezde Birleştirin.</span>
             </motion.h1>
 
             <motion.p
@@ -94,12 +94,12 @@ export function HeroSection() {
                 delay: 0.08,
                 ease: [0.22, 1, 0.36, 1],
               }}
-              className="mt-6 max-w-xl text-lg leading-relaxed text-slate-200"
+              className="mt-6 max-w-xl text-base leading-relaxed text-slate-200 sm:text-lg"
             >
-              Programlarınızı değiştirmeden birbirine bağlıyoruz. Tekrar eden
-              işleri güvenli otomasyonlara devrediyor, harcama öncesi
-              kararlarınızı test ediyor ve 7/24 canlı destek sunan yazılımlar
-              kuruyoruz.
+              Harcama yapmadan önce pazar tepkisini ve dijital vitrininizi 72
+              saatte analiz ediyor; reklam bütçenizi planlayıp talep ederseniz
+              aktif yönetiyor, mevcut ERP, depo ve satış kanallarınızı
+              değiştirmeden tek kapalı devre merkezde bağlıyoruz.
             </motion.p>
 
             <motion.div
@@ -116,14 +116,14 @@ export function HeroSection() {
                 href="#iletisim"
                 className="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full bg-[#F59E0B] px-6 py-3.5 text-sm font-semibold text-[#111827] shadow-sm transition-colors hover:bg-[#FBBF24]"
               >
-                <span>Ücretsiz Canlı Demo Alın</span>
+                <span>Ücretsiz Ön İnceleme Talep Edin</span>
                 <ArrowRight className="h-4 w-4" />
               </Link>
               <Link
-                href="#urunler"
+                href="#donusum"
                 className="inline-flex items-center justify-center whitespace-nowrap rounded-full bg-white px-6 py-3.5 text-sm font-semibold text-[#161D27] transition-colors hover:bg-slate-100"
               >
-                Ürünlerimizi İnceleyin
+                Çalışma Modelimizi İnceleyin
               </Link>
             </motion.div>
 
@@ -171,7 +171,7 @@ export function HeroSection() {
                 </div>
                 <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50 px-2.5 py-0.5 text-[11px] font-semibold whitespace-nowrap text-[#065F46]">
                   <span className="h-1.5 w-1.5 rounded-full bg-[#10B981]" />
-                  <span>Şifreli &amp; Çift Yönlü</span>
+                  <span>Şifreli &amp; Canlı Veri Akışı</span>
                 </span>
               </div>
 

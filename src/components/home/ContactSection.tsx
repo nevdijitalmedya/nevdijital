@@ -82,25 +82,25 @@ export function ContactSection({ defaultTopic }: ContactSectionProps) {
           {/* Left Side */}
           <Reveal className="min-w-0 lg:col-span-5">
             <h2 className="font-display text-2xl font-extrabold text-[#161D27] sm:text-3xl lg:text-4xl">
-              İşinizi Hızlandırmanın İlk Adımını Bugün Atın.
+              İşletmenizin Verimliliğini Birlikte İnceleyelim.
             </h2>
 
             <p className="mt-3 text-sm leading-relaxed text-[#475569] sm:text-base">
-              Teknik ekibimiz sistemi canlı olarak göstersin, mevcut
-              programlarınıza ve iş akışınıza en uygun yol haritasını 15
-              dakikalık görüşmede birlikte çıkaralım.
+              Teknik ekibimiz mevcut reklam, dijital vitrin ve iç sistem
+              yapınızı değerlendirsin; işletmenize en uygun yol haritasını
+              birlikte çıkaralım.
             </p>
 
             <div className="mt-5 inline-flex items-center gap-2.5 rounded-full border border-slate-200 bg-white px-4 py-2 text-xs font-semibold text-[#161D27] shadow-xs sm:text-sm">
               <Clock className="h-4 w-4 shrink-0 text-[#1C8BF2]" />
-              <span>15 dakikalık canlı demo · Aynı iş günü dönüş</span>
+              <span>Ücretsiz Ön İnceleme · Aynı İş Günü Dönüş</span>
             </div>
 
             {/* Vertical Portrait Image */}
             <div className="mt-6 overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
               <img
                 src="/images/Screenshot_27.jpg"
-                alt="NEV Dijital kurumsal danışmanlık ve canlı demo görüşmesi"
+                alt="NEV Dijital kurumsal danışmanlık ve ön inceleme görüşmesi"
                 className="aspect-[3/4] max-h-[340px] w-full object-cover"
               />
             </div>
@@ -200,11 +200,12 @@ export function ContactSection({ defaultTopic }: ContactSectionProps) {
                 <form onSubmit={handleSubmit} noValidate className="space-y-5">
                   <div>
                     <h3 className="font-display text-xl font-bold text-[#161D27]">
-                      Ücretsiz Canlı Demo Formu
+                      Ücretsiz Ön İnceleme Formu
                     </h3>
                     <p className="mt-1 text-xs text-[#64748B]">
-                      Bilgilerinizi bırakın, aynı iş günü içinde uygun zamanı
-                      birlikte belirleyelim.
+                      Bilgilerinizi bırakın, mevcut reklam, dijital vitrin ve
+                      iç sistem yapınızı değerlendirmek üzere aynı iş günü içinde
+                      sizinle iletişime geçelim.
                     </p>
                   </div>
 
@@ -304,7 +305,7 @@ export function ContactSection({ defaultTopic }: ContactSectionProps) {
                       rows={3}
                       value={note}
                       onChange={(e) => setNote(e.target.value)}
-                      placeholder="Öncelikli ihtiyacınızı veya kullandığınız programları kısaca yazabilirsiniz."
+                      placeholder="Öncelikli hedefinizi (yeni ürün, reklam verimliliği, ihracat, ERP/pazaryeri entegrasyonu vb.) kısaca yazabilirsiniz."
                       className="w-full resize-none rounded-xl border border-slate-300 bg-[#F8F9FB] px-4 py-3 text-sm text-[#161D27] placeholder:text-slate-400 transition-colors focus:border-[#1C8BF2] focus:bg-white focus:outline-none"
                     />
                   </div>
@@ -322,7 +323,7 @@ export function ContactSection({ defaultTopic }: ContactSectionProps) {
                     type="submit"
                     className="inline-flex w-full items-center justify-center gap-2 whitespace-nowrap rounded-full bg-[#1C8BF2] px-6 py-3.5 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-[#1575D1]"
                   >
-                    <span>Ücretsiz Canlı Demo Talep Et</span>
+                    <span>Ücretsiz Ön İnceleme Talep Edin</span>
                     <ArrowRight className="h-4 w-4" />
                   </button>
 

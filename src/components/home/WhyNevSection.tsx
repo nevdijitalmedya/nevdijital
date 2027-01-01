@@ -6,32 +6,32 @@ import { Reveal } from "@/components/MotionPrimitives";
 
 const COMPARISON_ROWS = [
   {
-    criterion: "Muhataplık ve Teknik Sorumluluk",
+    criterion: "Süreklilik ve Canlı Takip",
     oldWay:
-      "Sorun anında ulaşılamayan destek kanalları, belirsiz sorumluluk ve sahipsiz bırakılan sistemler.",
+      "Rafa kalkan tek seferlik yapay zekâ raporları ve kurulum sonrası sahipsiz bırakılan sistemler.",
     nevWay:
-      "Her aşamada doğrudan sorumluluk alan, ulaşılabilir tek kurumsal mühendislik ekibi.",
+      "72 saatlik teşhisten sonra 15 günlük nabız ve aylık saha verisiyle canlı optimize edilen yaşayan sistem.",
+  },
+  {
+    criterion: "Pazarlama ve Altyapı Bütünlüğü",
+    oldWay:
+      "Birbirinden habersiz çalışan reklam harcamaları, zayıf dijital vitrin ve kopuk iç operasyon programları.",
+    nevWay:
+      "Pazar istihbaratı, reklam bütçesi yönetimi, dijital imaj ve ERP/kasa entegrasyonunu birleştiren tek merkez.",
   },
   {
     criterion: "Veri Güvenliği ve KVKK",
     oldWay:
-      "Dışa açık, şifrelemesi zayıf araçlarda veri sızıntısı ve hukuki uyumsuzluk riski.",
+      "Ticari sırların ve müşteri kayıtlarının açık yapay zekâ araçlarına veya güvensiz sistemlere sızma riski.",
     nevWay:
-      "Kapalı devre, şifreli altyapı ve tam KVKK veri gizliliği disiplini.",
+      "Tamamen kapalı devre, şifreli altyapı ve kuruma özel KVKK veri gizliliği disiplini.",
   },
   {
-    criterion: "Altyapı Sürekliliği ve Bakım",
+    criterion: "Muhataplık ve Ölçülebilir Sonuç",
     oldWay:
-      "Bakımsız bırakılan, güncelleme almayan ve yoğun dönemlerde duraksayan yazılımlar.",
+      "Sorun anında ulaşılamayan destek kanalları, belirsiz sorumluluk ve takip edilemeyen reklam/yazılım maliyeti.",
     nevWay:
-      "7/24 izlenen, güvenlik yamaları düzenli yapılan kesintisiz çalışma güvencesi.",
-  },
-  {
-    criterion: "Ölçeklenebilirlik ve İş Sonucu",
-    oldWay:
-      "Birbirinden kopuk programlar, manuel veri aktarımı ve büyümeyi yavaşlatan yamalar.",
-    nevWay:
-      "İşiniz büyüdükçe genişleyen bütünleşik mimari, net maliyet ve ölçülebilir sonuç.",
+      "Her aşamada ulaşılabilir tek kurumsal mühendislik ekibi, net kapsam ve ölçülebilir ticari verimlilik.",
   },
 ];
 
@@ -60,10 +60,10 @@ export function WhyNevSection() {
             <div className="hidden grid-cols-12 bg-[#161D27] px-6 py-4 text-xs font-bold tracking-[0.08em] text-white uppercase md:grid">
               <div className="col-span-3">KRİTER</div>
               <div className="col-span-4 text-slate-300">
-                KURUMSAL OLMAYAN &amp; DAĞINIK ÇÖZÜMLER
+                TEK SEFERLİK ARAÇLAR &amp; DAĞINIK HİZMETLER
               </div>
               <div className="col-span-5 text-[#F59E0B]">
-                NEV DİJİTAL MÜHENDİSLİK DİSİPLİNİ
+                NEV DİJİTAL BÜTÜNLEŞİK SİSTEMİ
               </div>
             </div>
 
@@ -83,7 +83,7 @@ export function WhyNevSection() {
 
                   <div className="md:col-span-4">
                     <span className="mb-1.5 block text-[11px] font-bold tracking-wider text-rose-700 uppercase md:hidden">
-                      Kurumsal Olmayan &amp; Dağınık Çözümler
+                      Tek Seferlik Araçlar &amp; Dağınık Hizmetler
                     </span>
                     <div className="flex items-start gap-2.5 text-sm leading-relaxed text-[#475569]">
                       <XCircle className="mt-0.5 h-4 w-4 shrink-0 text-rose-500" />
@@ -93,7 +93,7 @@ export function WhyNevSection() {
 
                   <div className="md:col-span-5">
                     <span className="mb-1.5 block text-[11px] font-bold tracking-wider text-[#1C8BF2] uppercase md:hidden">
-                      NEV Dijital Mühendislik Disiplini
+                      NEV Dijital Bütünleşik Sistemi
                     </span>
                     <div className="flex items-start gap-2.5 text-sm leading-relaxed font-medium text-[#161D27]">
                       <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#10B981]" />

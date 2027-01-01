@@ -6,31 +6,31 @@ import { Reveal, StaggerGroup, StaggerItem } from "@/components/MotionPrimitives
 
 const PROCESS_STEPS = [
   {
-    code: "01 / Bağlıyoruz",
+    code: "01 / Teşhis (72 Saat)",
     description:
-      "Excel tablolarında ve farklı ekranlarda dağınık duran sipariş, muhasebe ve stok verilerinizi KVKK uyumlu tek merkezde topluyoruz.",
+      "NevOasis ile TÜİK, ETBİS, BDDK ve canlı saha verilerini analiz ediyor; pazar tepkisini, dijital vitrininizdeki güven açıklarını ve mevcut iç sistem ihtiyaçlarınızı 3 iş gününde netleştiriyoruz.",
     image: "/images/business3.jpg",
-    imageAlt: "Farklı sistemlerin tek merkezde birleştirilmesi",
+    imageAlt: "72 saatte pazar, dijital vitrin ve iç sistem teşhisi",
     imagePosition: "object-center",
     icon: Link2,
     accent: "#1C8BF2",
   },
   {
-    code: "02 / Otomatikleştiriyoruz",
+    code: "02 / Kurulum & Hizalama",
     description:
-      "Sipariş girişi, stok güncelleme, içerik üretimi ve günlük raporlama işlerini otomatikleştiriyoruz; siz onaylarsınız, gerisini sistem yürütür.",
+      "Reklam ve pazarlama araçlarınızı gerçek alıcı itirazlarına göre yönlendiriyor, 7 dijital kanalda bütçe planınızı kuruyor; ihtiyacınıza göre ERP, depo ve pazaryeri entegrasyonlarınızı devreye alıyoruz.",
     image: "/images/business4.jpg",
-    imageAlt: "İş süreçlerinin güvenli otomasyonlara devredilmesi",
+    imageAlt: "Reklam kanalları, dijital imaj ve iç sistem entegrasyonu",
     imagePosition: "object-top",
     icon: Zap,
     accent: "#10B981",
   },
   {
-    code: "03 / Öngörüyoruz",
+    code: "03 / Düzenli Takip & Canlı Optimizasyon",
     description:
-      "Yeni ürün, kampanya veya ihracat bütçesini harcamadan önce 1–2 iş gününde test ediyor; tüm altyapınızı 7/24 izleme güvencesiyle koruyoruz.",
+      "Tek seferlik rapor verip çekilmiyoruz. Talep eden firmalarda reklam hesaplarını aktif yönetiyor, sahadan gelen gerçek satış ve talep verileriyle stratejinizi ve bütçenizi her ay yeniden dengeliyoruz.",
     image: "/images/business5.jpg",
-    imageAlt: "Kararların önceden test edilmesi ve altyapı sürekliliği",
+    imageAlt: "Canlı saha verisiyle aylık strateji ve bütçe optimizasyonu",
     imagePosition: "object-center",
     icon: Compass,
     accent: "#F59E0B",
@@ -43,7 +43,7 @@ export function ProcessSection() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal className="max-w-3xl">
           <h2 className="font-display text-2xl font-extrabold text-[#161D27] sm:text-3xl lg:text-4xl">
-            İşletmenizi 3 Adımda Tek Merkeze Taşıyoruz.
+            İşletmenizi 3 Aşamalı Canlı Verimlilik Modeline Taşıyoruz.
           </h2>
         </Reveal>
 

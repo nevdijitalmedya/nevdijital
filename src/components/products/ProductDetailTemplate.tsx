@@ -78,7 +78,7 @@ export function ProductDetailTemplate({ config }: { config: ProductPageConfig })
               className="inline-flex items-center gap-2 whitespace-nowrap text-xs font-semibold text-[#CBD5E1] transition-colors hover:text-[#F59E0B]"
             >
               <ArrowLeft className="h-3.5 w-3.5" />
-              <span>Tüm Ürünlere Dön</span>
+              <span>Tüm Sistemlere Dön</span>
             </Link>
 
             <div className="mt-8 grid grid-cols-1 items-center gap-12 lg:grid-cols-12">
@@ -112,7 +112,7 @@ export function ProductDetailTemplate({ config }: { config: ProductPageConfig })
                     href="#iletisim"
                     className="inline-flex items-center gap-2 whitespace-nowrap rounded-full bg-[#F59E0B] px-6 py-3.5 text-sm font-semibold text-[#111827] shadow-sm transition-colors hover:bg-[#FBBF24]"
                   >
-                    <span>Ücretsiz Canlı Demo Planlayın</span>
+                    <span>Ücretsiz Ön İnceleme Talep Edin</span>
                     <ArrowRight className="h-4 w-4" />
                   </Link>
 
@@ -300,7 +300,7 @@ export function ProductDetailTemplate({ config }: { config: ProductPageConfig })
 
                     <div className="mt-8 border-t border-slate-200 pt-6">
                       <p className="text-xs font-semibold tracking-[0.1em] text-[#64748B] uppercase">
-                        Ekosistemdeki Diğer Ürünler
+                        Ekosistemdeki Diğer Sistemler
                       </p>
                       <div className="mt-3 space-y-2">
                         {otherProducts.map((other) => (

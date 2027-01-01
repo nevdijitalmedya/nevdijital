@@ -16,7 +16,7 @@ export function ProductsSection() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal className="max-w-3xl">
           <h2 className="font-display text-2xl font-extrabold text-[#161D27] sm:text-3xl lg:text-4xl">
-            İşletmeniz İçin Geliştirdiğimiz Ürünlerimiz
+            Canlı Büyüme ve Entegrasyon Sistemlerimiz
           </h2>
         </Reveal>
 
@@ -56,6 +56,9 @@ export function ProductsSection() {
                       }
                     />
                   </div>
+                  <p className="mt-2 text-[11px] font-bold tracking-[0.06em] text-[#475569] uppercase">
+                    {product.subtitle}
+                  </p>
 
                   <p className="mt-4 text-sm leading-relaxed text-[#475569]">
                     {product.summary}

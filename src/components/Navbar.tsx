@@ -80,7 +80,7 @@ export function Navbar() {
               aria-haspopup="true"
               className="inline-flex items-center gap-1.5 whitespace-nowrap rounded-lg px-2.5 py-2 text-sm font-medium text-[#1E2633] transition-colors hover:text-[#1C8BF2]"
             >
-              Ürünlerimiz
+              Sistemlerimiz
               <ChevronDown
                 className={`h-4 w-4 text-slate-400 transition-transform duration-200 ${
                   dropdownOpen ? "rotate-180 text-[#1C8BF2]" : ""
@@ -99,7 +99,7 @@ export function Navbar() {
                 >
                   <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white p-2 shadow-xl shadow-slate-900/10">
                     <div className="px-3 py-2 text-[11px] font-semibold tracking-[0.12em] text-slate-500 uppercase">
-                      Kurumsal Yazılım Ürünlerimiz
+                      Canlı Büyüme ve Entegrasyon Sistemlerimiz
                     </div>
                     <div className="space-y-1">
                       {PRODUCT_SUMMARIES.map((product) => (
@@ -151,7 +151,7 @@ export function Navbar() {
                         onClick={() => setDropdownOpen(false)}
                         className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#1C8BF2] transition-colors hover:text-[#161D27]"
                       >
-                        Tüm ürünleri karşılaştırın
+                        Tüm sistemleri karşılaştırın
                         <ArrowRight className="h-3.5 w-3.5" />
                       </Link>
                     </div>
@@ -197,7 +197,7 @@ export function Navbar() {
             href="/#iletisim"
             className="hidden items-center gap-1.5 whitespace-nowrap rounded-full bg-[#161D27] px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-[#1C8BF2] sm:inline-flex"
           >
-            <span>Ücretsiz Canlı Demo</span>
+            <span>Ücretsiz Ön İnceleme</span>
             <ArrowRight className="h-4 w-4" />
           </Link>
 
@@ -238,7 +238,7 @@ export function Navbar() {
                   onClick={() => setMobileProductsOpen((p) => !p)}
                   className="flex w-full items-center justify-between rounded-lg px-2 py-1.5 text-sm font-bold text-[#161D27]"
                 >
-                  <span>Ürünlerimiz</span>
+                  <span>Sistemlerimiz</span>
                   <ChevronDown
                     className={`h-4 w-4 text-slate-500 transition-transform ${
                       mobileProductsOpen ? "rotate-180" : ""
@@ -324,7 +324,7 @@ export function Navbar() {
                   onClick={() => setMobileOpen(false)}
                   className="flex w-full items-center justify-center gap-2 whitespace-nowrap rounded-full bg-[#161D27] px-5 py-3 text-sm font-semibold text-white"
                 >
-                  <span>Ücretsiz Canlı Demo</span>
+                  <span>Ücretsiz Ön İnceleme</span>
                   <ArrowRight className="h-4 w-4" />
                 </Link>
               </div>

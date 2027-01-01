@@ -17,9 +17,10 @@ export function Footer() {
               <BrandLogo variant="dark" showSubtitle />
             </Link>
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-[#CBD5E1]">
-              KVKK uyumlu kapalı devre güvenlik, kesintisiz çalışma ve gerçek
-              kurumsal muhataplık disipliniyle dijital dönüşüm, özel yazılım,
-              sistem denetimi ve B2B yazılım ürünleri sunuyoruz.
+              KVKK uyumlu kapalı devre altyapı, canlı veri takibi ve tek kurumsal
+              muhataplık disipliniyle pazar istihbaratı, reklam bütçesi
+              yönetimi, dijital imaj yönlendirmesi ve iç sistem entegrasyonu
+              sunuyoruz.
             </p>
           </div>
 
@@ -34,7 +35,15 @@ export function Footer() {
                   href="/#donusum"
                   className="whitespace-nowrap text-[#CBD5E1] transition-colors hover:text-white"
                 >
-                  Dönüşüm &amp; Yazılım
+                  Çalışma Modelimiz
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/#urunler"
+                  className="whitespace-nowrap text-[#CBD5E1] transition-colors hover:text-white"
+                >
+                  Sistemlerimiz
                 </Link>
               </li>
               <li>
@@ -75,7 +84,7 @@ export function Footer() {
           {/* Column 3: Products */}
           <div className="lg:col-span-3">
             <h3 className="font-display text-xs font-semibold tracking-[0.12em] text-white uppercase">
-              Ürünlerimiz
+              Sistemlerimiz
             </h3>
             <ul className="mt-4 space-y-2.5 text-sm">
               {PRODUCT_SUMMARIES.map((product) => (
