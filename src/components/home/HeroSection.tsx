@@ -52,9 +52,9 @@ export function HeroSection() {
       </svg>
 
       <div className="relative mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-10">
+        <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-[0.92fr_1.08fr] lg:gap-10">
           {/* Left Copy Column */}
-          <div className="min-w-0 lg:col-span-6">
+          <div className="min-w-0">
             <motion.h1
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
@@ -130,27 +130,18 @@ export function HeroSection() {
             </motion.div>
           </div>
 
-          {/* Right Column: Transparent Ecosystem Visual */}
-          <div className="min-w-0 border-0 bg-transparent shadow-none lg:col-span-6">
-            <motion.div
-              initial={{ opacity: 0, y: 18 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{
-                duration: 0.6,
-                delay: 0.12,
-                ease: [0.22, 1, 0.36, 1],
-              }}
-              className="flex items-center justify-center border-0 bg-transparent shadow-none"
-            >
-              <img
-                src="/images/nev_ana_sayfa_imaj_yeni.png"
-                alt="NEV Dijital Kapalı Devre Merkez — NevOasis, NevPilot ve NevCore ekosistemi"
-                width={2304}
-                height={1728}
-                loading="eager"
-                className="block h-auto w-auto max-w-full object-contain"
-              />
-            </motion.div>
+          {/* Right Column: Sharp Uncompressed Ecosystem Visual */}
+          <div className="min-w-0 border-0 bg-transparent shadow-none lg:self-start lg:-mt-6 xl:-mt-8">
+            <img
+              src="/images/nev_ana_sayfa_imaj_yeni.png"
+              alt="NEV Dijital Kapalı Devre Merkez — NevOasis, NevPilot ve NevCore ekosistemi"
+              width={2024}
+              height={1461}
+              loading="eager"
+              decoding="sync"
+              className="block h-auto w-full max-w-none bg-transparent"
+              style={{ imageRendering: "-webkit-optimize-contrast" }}
+            />
           </div>
         </div>
       </div>
