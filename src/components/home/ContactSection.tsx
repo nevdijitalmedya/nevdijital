@@ -99,15 +99,6 @@ export function ContactSection({ defaultTopic }: ContactSectionProps) {
               <span>Ücretsiz Ön İnceleme · Aynı İş Günü Dönüş</span>
             </div>
 
-            {/* Vertical Portrait Image */}
-            <div className="mt-6 overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
-              <img
-                src="/images/Screenshot_27.jpg"
-                alt="NEV Dijital kurumsal danışmanlık ve ön inceleme görüşmesi"
-                className="aspect-[3/4] max-h-[340px] w-full object-cover"
-              />
-            </div>
-
             {/* Direct Contact Details */}
             <div className="mt-5 space-y-3 rounded-2xl border border-slate-200 bg-white p-5 shadow-xs">
               <div className="flex flex-wrap items-center justify-between gap-2">
@@ -166,6 +157,16 @@ export function ContactSection({ defaultTopic }: ContactSectionProps) {
                   </p>
                 </div>
               </div>
+            </div>
+
+            {/* Compact Office Building Image below Contact Details */}
+            <div className="mt-4 overflow-hidden rounded-2xl border border-slate-200/70 bg-white shadow-sm">
+              <img
+                src="/images/nev_iletisim_imaj.jpg"
+                alt="NEV Dijital İstanbul ofisi — Batışehir K2 Rezidans"
+                loading="eager"
+                className="h-48 max-h-[210px] w-full object-cover object-[center_22%]"
+              />
             </div>
           </Reveal>
 

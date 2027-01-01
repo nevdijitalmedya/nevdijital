@@ -4,33 +4,12 @@ import React from "react";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { Activity, ArrowRight, Database, Lock, ShieldCheck } from "lucide-react";
-import { BrandImage } from "@/components/BrandImage";
-import { PRODUCT_SUMMARIES } from "@/data/site";
 
 const TRUST_ITEMS = [
   { icon: Lock, label: "KVKK Uyumlu", color: "#10B981" },
   { icon: ShieldCheck, label: "Yerli & Kapalı Devre Altyapı", color: "#38BDF8" },
   { icon: Activity, label: "Canlı Takip", color: "#F59E0B" },
   { icon: Database, label: "Yüksek Veri Güvenliği", color: "#10B981" },
-];
-
-const PRODUCT_TITLE_COLORS: Record<string, string> = {
-  nevoasis: "#D97706",
-  nevpilot: "#1C8BF2",
-  nevcore: "#059669",
-};
-
-const PRODUCT_ROLE_TEXT: Record<string, string> = {
-  nevoasis: "Pazar & Reklam İstihbaratı",
-  nevpilot: "Sosyal Medya Otomasyonu",
-  nevcore: "Operasyon & Kasa",
-};
-
-const CONNECTED_SYSTEMS = [
-  "Reklam Kanalları",
-  "Dijital İmaj",
-  "ERP / Muhasebe",
-  "Pazaryeri & Depo",
 ];
 
 export function HeroSection() {
@@ -151,7 +130,7 @@ export function HeroSection() {
             </motion.div>
           </div>
 
-          {/* Right Column: Frends-Style Architectural Ecosystem Diagram */}
+          {/* Right Column: Transparent Ecosystem Visual */}
           <div className="min-w-0 lg:col-span-6">
             <motion.div
               initial={{ opacity: 0, y: 18 }}
@@ -161,109 +140,16 @@ export function HeroSection() {
                 delay: 0.12,
                 ease: [0.22, 1, 0.36, 1],
               }}
-              className="rounded-3xl border border-white/20 bg-[#F8F9FB] p-6 text-[#161D27] shadow-2xl lg:p-8"
+              className="flex items-center justify-center"
             >
-              {/* Top Center Hub */}
-              <div className="mx-auto flex max-w-md flex-wrap items-center justify-between gap-2.5 rounded-2xl border border-slate-200 bg-white px-4 py-3 shadow-xs">
-                <div className="flex items-center gap-2.5">
-                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#161D27] text-[#F59E0B]">
-                    <Lock className="h-4 w-4" />
-                  </span>
-                  <p className="font-display text-sm font-bold text-[#161D27]">
-                    NEV Dijital Kapalı Devre Merkez
-                  </p>
-                </div>
-                <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50 px-2.5 py-0.5 text-[11px] font-semibold whitespace-nowrap text-[#065F46]">
-                  <span className="h-1.5 w-1.5 rounded-full bg-[#10B981]" />
-                  <span>Şifreli &amp; Canlı Veri Akışı</span>
-                </span>
-              </div>
-
-              {/* SVG Branching Connectors: Hub -> 3 Products */}
-              <div aria-hidden="true" className="hidden sm:block">
-                <svg
-                  className="mx-auto h-7 w-full max-w-md"
-                  viewBox="0 0 360 28"
-                  fill="none"
-                  preserveAspectRatio="none"
-                >
-                  <path
-                    d="M180 0 V14 M60 14 H300 M60 14 V28 M180 14 V28 M300 14 V28"
-                    stroke="#CBD5E1"
-                    strokeWidth="1.5"
-                  />
-                  <circle cx="60" cy="26" r="2" fill="#94A3B8" />
-                  <circle cx="180" cy="26" r="2" fill="#94A3B8" />
-                  <circle cx="300" cy="26" r="2" fill="#94A3B8" />
-                </svg>
-              </div>
-
-              {/* Middle 3 Product Nodes */}
-              <div className="mt-3 grid grid-cols-1 gap-3 sm:mt-0 sm:grid-cols-3">
-                {PRODUCT_SUMMARIES.map((product) => (
-                  <Link
-                    key={product.id}
-                    href={product.href}
-                    className="group flex flex-col items-center rounded-2xl border border-slate-200 bg-white p-4 text-center transition-all hover:border-slate-300 hover:shadow-sm"
-                  >
-                    <span className="flex h-14 w-14 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-slate-200/80 bg-[#F8F9FB] p-1">
-                      <BrandImage
-                        src={product.iconSrc}
-                        alt={`${product.name} ikonu`}
-                        width={56}
-                        height={56}
-                        className="h-full w-full object-contain"
-                        fallbackNode={
-                          <span
-                            className="font-display text-sm font-extrabold"
-                            style={{ color: product.accentTextColor }}
-                          >
-                            {product.monogram}
-                          </span>
-                        }
-                      />
-                    </span>
-                    <p
-                      className="mt-2.5 font-display text-sm font-bold"
-                      style={{ color: PRODUCT_TITLE_COLORS[product.id] }}
-                    >
-                      {product.name}
-                    </p>
-                    <p className="mt-0.5 text-xs font-medium text-[#475569]">
-                      {PRODUCT_ROLE_TEXT[product.id]}
-                    </p>
-                  </Link>
-                ))}
-              </div>
-
-              {/* SVG Connectors: 3 Products -> Connected Systems */}
-              <div aria-hidden="true" className="hidden sm:block">
-                <svg
-                  className="mx-auto h-7 w-full max-w-md"
-                  viewBox="0 0 360 28"
-                  fill="none"
-                  preserveAspectRatio="none"
-                >
-                  <path
-                    d="M60 0 V14 M180 0 V14 M300 0 V14 M60 14 H300 M180 14 V28"
-                    stroke="#CBD5E1"
-                    strokeWidth="1.5"
-                  />
-                  <circle cx="180" cy="26" r="2" fill="#94A3B8" />
-                </svg>
-              </div>
-
-              {/* Bottom Connected Systems Strip */}
-              <div className="mt-3 grid grid-cols-2 gap-2 sm:mt-0 sm:grid-cols-4">
-                {CONNECTED_SYSTEMS.map((sys) => (
-                  <span
-                    key={sys}
-                    className="whitespace-nowrap rounded-xl border border-slate-200 bg-white px-2.5 py-2 text-center text-[11px] font-semibold text-[#161D27] xl:text-xs"
-                  >
-                    {sys}
-                  </span>
-                ))}
-              </div>
+              <img
+                src="/images/nev_ana_sayfa_imaj.png"
+                alt="NEV Dijital Kapalı Devre Merkez — NevOasis, NevPilot ve NevCore ekosistemi"
+                width={2304}
+                height={1728}
+                loading="eager"
+                className="h-auto w-full object-contain drop-shadow-2xl"
+              />
             </motion.div>
           </div>
         </div>
