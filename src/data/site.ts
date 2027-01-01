@@ -37,7 +37,7 @@ export const PRODUCT_SUMMARIES: ProductSummary[] = [
     id: "nevoasis",
     name: "NevOasis",
     monogram: "NO",
-    subtitle: "PAZAR İSTİHBARATI, REKLAM BÜTÇESİ & STRATEJİ REHBERLİĞİ",
+    subtitle: "STRATEJİK KARAR MİMARİSİ",
     navDescription:
       "Yeni ürün, kampanya ve ihracat kararlarını 72 saatte doğrulayın; bütçenizi canlı saha verisiyle yönetin.",
     heroBadge: "Risk Koruması Aktif",

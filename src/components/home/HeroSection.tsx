@@ -52,18 +52,21 @@ export function HeroSection() {
       </svg>
 
       <div className="relative mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-[0.92fr_1.08fr] lg:gap-10">
+        <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12 xl:gap-10">
           {/* Left Copy Column */}
-          <div className="min-w-0">
+          <div className="min-w-0 lg:col-span-6">
             <motion.h1
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
-              className="font-display text-3xl font-semibold leading-[1.18] tracking-[-0.02em] text-white [text-wrap:balance] lg:text-[40px]"
+              className="font-display text-3xl font-semibold leading-[1.16] tracking-[-0.02em] text-white [text-wrap:balance] lg:text-[38px] xl:text-[42px]"
             >
               Reklam ve Pazarlama Verimliliğinizi Canlı Veriyle Yönetin,{" "}
               <span className="text-[#F59E0B]">Dağınık Sistemlerinizi</span>{" "}
-              <span className="text-[#38BDF8]">Tek Merkezde Birleştirin.</span>
+              <span className="text-[#38BDF8]">
+                <span className="whitespace-nowrap">Tek Merkezde</span>{" "}
+                Birleştirin.
+              </span>
             </motion.h1>
 
             <motion.p
@@ -74,7 +77,7 @@ export function HeroSection() {
                 delay: 0.08,
                 ease: [0.22, 1, 0.36, 1],
               }}
-              className="mt-6 max-w-xl text-base leading-relaxed text-slate-200 sm:text-lg"
+              className="mt-5 max-w-[540px] text-[14px] leading-[1.6] text-slate-200 lg:text-[15px]"
             >
               Harcama yapmadan önce pazar tepkisini ve dijital varlıklarınızı
               gerçek verilerle analiz ediyor; reklam bütçenizi planlayıp
@@ -90,18 +93,18 @@ export function HeroSection() {
                 delay: 0.14,
                 ease: [0.22, 1, 0.36, 1],
               }}
-              className="mt-8 flex flex-wrap items-center gap-3.5"
+              className="mt-7 flex flex-wrap items-center gap-3.5 sm:flex-nowrap"
             >
               <Link
                 href="#iletisim"
-                className="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full bg-[#F59E0B] px-6 py-3.5 text-sm font-semibold text-[#111827] shadow-sm transition-colors hover:bg-[#FBBF24]"
+                className="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full bg-[#F59E0B] px-5 py-3 text-[13.5px] font-semibold text-[#111827] shadow-sm transition-colors hover:bg-[#FBBF24]"
               >
                 <span>Ücretsiz Ön İnceleme Talep Edin</span>
                 <ArrowRight className="h-4 w-4" />
               </Link>
               <Link
                 href="#donusum"
-                className="inline-flex items-center justify-center whitespace-nowrap rounded-full bg-white px-6 py-3.5 text-sm font-semibold text-[#161D27] transition-colors hover:bg-slate-100"
+                className="inline-flex items-center justify-center whitespace-nowrap rounded-full bg-white px-5 py-3 text-[13.5px] font-semibold text-[#161D27] transition-colors hover:bg-slate-100"
               >
                 Çalışma Modelimizi İnceleyin
               </Link>
@@ -116,7 +119,7 @@ export function HeroSection() {
                 delay: 0.22,
                 ease: [0.22, 1, 0.36, 1],
               }}
-              className="mt-9 flex flex-wrap items-center gap-x-3.5 gap-y-2 text-[11.5px] font-medium text-slate-200 lg:flex-nowrap xl:text-xs"
+              className="mt-8 flex flex-wrap items-center gap-x-3.5 gap-y-2 text-[11.5px] font-medium text-slate-200 lg:flex-nowrap xl:text-xs"
             >
               {TRUST_ITEMS.map(({ icon: Icon, label, color }) => (
                 <span
@@ -131,7 +134,7 @@ export function HeroSection() {
           </div>
 
           {/* Right Column: Sharp Uncompressed Ecosystem Visual */}
-          <div className="min-w-0 border-0 bg-transparent shadow-none lg:self-start lg:-mt-6 xl:-mt-8">
+          <div className="min-w-0 border-0 bg-transparent shadow-none lg:col-span-6 lg:-mt-2">
             <img
               src="/images/nev_ana_sayfa_imaj_yeni.png"
               alt="NEV Dijital Kapalı Devre Merkez — NevOasis, NevPilot ve NevCore ekosistemi"
