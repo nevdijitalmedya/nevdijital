@@ -18,7 +18,10 @@ export function ProductsSection() {
           <h2 className="font-display text-2xl font-semibold leading-[1.2] tracking-[-0.02em] text-[#161D27] [text-wrap:balance] sm:text-3xl lg:text-4xl">
             Canlı Büyüme ve Entegrasyon Sistemlerimiz
           </h2>
-          <p className="mt-2.5 text-sm text-[#475569] sm:text-base">
+          <p
+            className="mt-2 text-sm text-slate-500"
+            style={{ color: "#64748B" }}
+          >
             İhtiyacınıza göre tek başına veya birbirine bağlı olarak devreye
             alınabilen altyapılarımız.
           </p>

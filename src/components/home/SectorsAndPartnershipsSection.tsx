@@ -170,12 +170,12 @@ export function SectorsAndPartnershipsSection() {
                     <span className="block text-[11px] font-semibold text-[#64748B]">
                       İlgili Çözümler
                     </span>
-                    <div className="mt-2 flex flex-nowrap items-center gap-1.5">
+                    <div className="mt-2 flex flex-wrap items-center gap-1.5">
                       {sector.recommendedProducts.map((prod) => (
                         <Link
                           key={prod.href}
                           href={prod.href}
-                          className="inline-flex items-center gap-1 whitespace-nowrap rounded-lg border border-slate-200 bg-[#F4F6F9] px-2 py-1 text-[11px] font-semibold text-[#161D27] transition-colors hover:border-[#1C8BF2] hover:text-[#1C8BF2]"
+                          className="inline-flex items-center gap-1 whitespace-nowrap rounded-lg border border-slate-200 bg-[#F4F6F9] px-2 py-0.5 text-[11px] font-semibold text-[#161D27] transition-colors hover:border-[#1C8BF2] hover:text-[#1C8BF2]"
                         >
                           <span
                             className="h-1.5 w-1.5 shrink-0 rounded-full"

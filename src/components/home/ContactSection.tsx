@@ -85,7 +85,10 @@ export function ContactSection({ defaultTopic }: ContactSectionProps) {
               İşletmenizin Verimliliğini Birlikte İnceleyelim.
             </h2>
 
-            <p className="mt-3 text-sm leading-relaxed text-[#1E293B] sm:text-base">
+            <p
+              className="mt-3 text-sm leading-relaxed !text-slate-600 sm:text-base"
+              style={{ color: "#475569" }}
+            >
               Teknik ekibimiz mevcut reklam, dijital vitrin ve sistem yapınızı
               değerlendirsin; işletmenize en uygun yol haritasını birlikte
               çıkaralım.

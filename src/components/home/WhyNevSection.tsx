@@ -57,12 +57,12 @@ export function WhyNevSection() {
         <Reveal delay={0.08} className="mt-9">
           <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
             {/* Dark Table Header */}
-            <div className="hidden bg-[#161D27] px-5 py-4 text-[11px] font-semibold tracking-[0.08em] text-white uppercase md:grid md:grid-cols-[22%_39%_39%] md:gap-5">
-              <div>KRİTER</div>
-              <div className="text-slate-300">
+            <div className="hidden bg-[#161D27] py-4 pl-5 pr-6 text-[11px] font-semibold tracking-[0.08em] text-white uppercase md:grid md:grid-cols-[minmax(0,2fr)_minmax(0,4fr)_minmax(0,4fr)] md:gap-5">
+              <div className="min-w-0">KRİTER</div>
+              <div className="min-w-0 text-slate-300">
                 TEK SEFERLİK ARAÇLAR &amp; DAĞINIK HİZMETLER
               </div>
-              <div className="text-[#F59E0B]">
+              <div className="min-w-0 text-[#F59E0B]">
                 NEV DİJİTAL CANLI VERİMLİLİK SİSTEMİ
               </div>
             </div>
@@ -71,33 +71,37 @@ export function WhyNevSection() {
               {COMPARISON_ROWS.map((row, idx) => (
                 <div
                   key={row.criterion}
-                  className={`grid grid-cols-1 gap-4 px-5 py-4 md:grid-cols-[22%_39%_39%] md:items-center md:gap-5 ${
+                  className={`grid grid-cols-1 gap-4 py-4 pl-5 pr-6 md:grid-cols-[minmax(0,2fr)_minmax(0,4fr)_minmax(0,4fr)] md:items-center md:gap-5 ${
                     idx % 2 === 0 ? "bg-white" : "bg-[#F8FAFC]"
                   }`}
                 >
-                  <div>
+                  <div className="min-w-0 whitespace-normal break-words">
                     <span className="font-display text-sm font-semibold text-[#161D27]">
                       {row.criterion}
                     </span>
                   </div>
 
-                  <div>
+                  <div className="min-w-0 whitespace-normal break-words">
                     <span className="mb-1.5 block text-[11px] font-semibold tracking-wider text-rose-700 uppercase md:hidden">
                       Tek Seferlik Araçlar &amp; Dağınık Hizmetler
                     </span>
-                    <div className="flex items-start gap-2.5 text-sm leading-relaxed text-[#475569]">
+                    <div className="flex min-w-0 items-start gap-2.5 text-sm leading-relaxed whitespace-normal break-words text-[#475569]">
                       <XCircle className="mt-0.5 h-4 w-4 shrink-0 text-rose-500" />
-                      <span>{row.oldWay}</span>
+                      <span className="min-w-0 whitespace-normal break-words">
+                        {row.oldWay}
+                      </span>
                     </div>
                   </div>
 
-                  <div>
+                  <div className="min-w-0 whitespace-normal break-words">
                     <span className="mb-1.5 block text-[11px] font-semibold tracking-wider text-[#1C8BF2] uppercase md:hidden">
                       NEV Dijital Canlı Verimlilik Sistemi
                     </span>
-                    <div className="flex items-start gap-2.5 text-sm leading-relaxed font-medium text-[#161D27]">
+                    <div className="flex min-w-0 items-start gap-2.5 text-sm leading-relaxed font-medium whitespace-normal break-words text-[#161D27]">
                       <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#10B981]" />
-                      <span>{row.nevWay}</span>
+                      <span className="min-w-0 whitespace-normal break-words">
+                        {row.nevWay}
+                      </span>
                     </div>
                   </div>
                 </div>
