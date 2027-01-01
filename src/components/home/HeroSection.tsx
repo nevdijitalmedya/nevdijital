@@ -28,7 +28,7 @@ const PRODUCT_ROLE_TEXT: Record<string, string> = {
 
 const CONNECTED_SYSTEMS = [
   "Reklam Kanalları",
-  "Dijital Vitrin & İmaj",
+  "Dijital İmaj",
   "ERP / Muhasebe",
   "Pazaryeri & Depo",
 ];
@@ -80,7 +80,7 @@ export function HeroSection() {
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
-              className="font-display text-3xl leading-[1.24] font-semibold tracking-[-0.01em] text-white sm:text-4xl lg:text-[2.45rem] xl:text-[2.65rem]"
+              className="font-display text-3xl font-semibold leading-[1.18] tracking-[-0.02em] text-white [text-wrap:balance] lg:text-[40px]"
             >
               Reklam ve Pazarlama Verimliliğinizi Canlı Veriyle Yönetin,{" "}
               <span className="text-[#F59E0B]">Dağınık Sistemlerinizi</span>{" "}
@@ -128,7 +128,7 @@ export function HeroSection() {
               </Link>
             </motion.div>
 
-            {/* Unboxed Trust Row */}
+            {/* Unboxed Trust Row: Single Row on Desktop */}
             <motion.div
               initial={{ opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
@@ -137,11 +137,14 @@ export function HeroSection() {
                 delay: 0.22,
                 ease: [0.22, 1, 0.36, 1],
               }}
-              className="mt-9 flex flex-wrap items-center gap-x-6 gap-y-2.5 text-xs font-medium text-slate-200 sm:text-sm"
+              className="mt-9 flex flex-wrap items-center gap-x-3.5 gap-y-2 text-[11.5px] font-medium text-slate-200 lg:flex-nowrap xl:text-xs"
             >
               {TRUST_ITEMS.map(({ icon: Icon, label, color }) => (
-                <span key={label} className="inline-flex items-center gap-2 whitespace-nowrap">
-                  <Icon className="h-4 w-4 shrink-0" style={{ color }} />
+                <span
+                  key={label}
+                  className="inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap"
+                >
+                  <Icon className="h-3.5 w-3.5 shrink-0" style={{ color }} />
                   <span>{label}</span>
                 </span>
               ))}
@@ -255,7 +258,7 @@ export function HeroSection() {
                 {CONNECTED_SYSTEMS.map((sys) => (
                   <span
                     key={sys}
-                    className="rounded-xl border border-slate-200 bg-white px-2.5 py-2 text-center text-xs font-semibold text-[#161D27]"
+                    className="whitespace-nowrap rounded-xl border border-slate-200 bg-white px-2.5 py-2 text-center text-[11px] font-semibold text-[#161D27] xl:text-xs"
                   >
                     {sys}
                   </span>

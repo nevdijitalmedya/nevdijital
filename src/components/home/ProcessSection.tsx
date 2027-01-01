@@ -42,7 +42,7 @@ export function ProcessSection() {
     <section className="bg-[#F4F6F9] py-16 lg:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal className="max-w-4xl">
-          <h2 className="font-display text-2xl font-bold leading-[1.24] tracking-[-0.01em] text-[#161D27] sm:text-3xl lg:whitespace-nowrap lg:text-[2.1rem]">
+          <h2 className="font-display text-2xl font-semibold leading-[1.2] tracking-[-0.02em] text-slate-900 [text-wrap:balance] sm:text-3xl lg:whitespace-nowrap lg:text-[2.1rem]">
             3 Aşamalı Canlı Verimlilik Modelimiz
           </h2>
         </Reveal>
@@ -63,7 +63,7 @@ export function ProcessSection() {
 
                   <div className="flex flex-1 flex-col p-6">
                     <div className="flex items-center justify-between gap-3">
-                      <h3 className="font-display text-base font-semibold leading-snug whitespace-nowrap text-[#161D27] sm:text-[17px]">
+                      <h3 className="font-display text-lg font-semibold leading-snug whitespace-nowrap text-slate-900">
                         {step.code}
                       </h3>
                       <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#F4F6F9]">

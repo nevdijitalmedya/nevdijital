@@ -33,7 +33,7 @@ export function TechnicalAuditSection() {
                 <span>CANLI ÇALIŞMA RİTMİMİZ</span>
               </div>
 
-              <h2 className="mt-4 font-display text-2xl font-bold leading-[1.24] tracking-[-0.01em] text-white sm:text-3xl lg:text-4xl">
+              <h2 className="mt-4 font-display text-2xl font-semibold leading-[1.2] tracking-[-0.02em] text-white [text-wrap:balance] sm:text-3xl lg:text-4xl">
                 Tek Seferlik Rapor Değil, Gerçek Satış Verisiyle Yaşayan Bir
                 Verimlilik Sistemi.
               </h2>

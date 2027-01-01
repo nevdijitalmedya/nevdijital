@@ -24,12 +24,12 @@ const COMPARISON_ROWS = [
     oldWay:
       "Ticari sırların ve müşteri kayıtlarının açık yapay zekâ araçlarına veya güvensiz sistemlere sızma riski.",
     nevWay:
-      "Tamamen kapalı devre, şifreli altyapı ve kuruma özel KVKK veri gizliliği disiplini.",
+      "Tamamen kapalı devre, şifreli altyapı ve kuruma özel KVKK veri gizliliği.",
   },
   {
     criterion: "Muhataplık ve Ölçülebilir Sonuç",
     oldWay:
-      "Sorun anında ulaşılamayan destek kanalları, belirsiz sorumluluk ve takip edilemeyen reklam/yazılım maliyeti.",
+      "Ulaşılamayan destek, belirsiz sorumluluk ve takip edilemeyen reklam/yazılım maliyeti.",
     nevWay:
       "Her aşamada ulaşılabilir tek kurumsal mühendislik ekibi, net kapsam ve ölçülebilir ticari verimlilik.",
   },
@@ -43,7 +43,7 @@ export function WhyNevSection() {
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal className="max-w-3xl">
-          <h2 className="font-display text-2xl font-bold leading-[1.24] tracking-[-0.01em] text-[#161D27] sm:text-3xl lg:text-4xl">
+          <h2 className="font-display text-2xl font-semibold leading-[1.2] tracking-[-0.02em] text-[#161D27] [text-wrap:balance] sm:text-3xl lg:text-4xl">
             Neden NEV Dijital?
           </h2>
           <p className="mt-3 text-base leading-relaxed text-[#475569]">
@@ -57,12 +57,12 @@ export function WhyNevSection() {
         <Reveal delay={0.08} className="mt-9">
           <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
             {/* Dark Table Header */}
-            <div className="hidden grid-cols-12 bg-[#161D27] px-6 py-4 text-xs font-bold tracking-[0.08em] text-white uppercase md:grid">
-              <div className="col-span-3">KRİTER</div>
-              <div className="col-span-4 text-slate-300">
+            <div className="hidden bg-[#161D27] px-5 py-4 text-[11px] font-semibold tracking-[0.08em] text-white uppercase md:grid md:grid-cols-[22%_39%_39%] md:gap-5">
+              <div>KRİTER</div>
+              <div className="text-slate-300">
                 TEK SEFERLİK ARAÇLAR &amp; DAĞINIK HİZMETLER
               </div>
-              <div className="col-span-5 text-[#F59E0B]">
+              <div className="text-[#F59E0B]">
                 NEV DİJİTAL CANLI VERİMLİLİK SİSTEMİ
               </div>
             </div>
@@ -71,18 +71,18 @@ export function WhyNevSection() {
               {COMPARISON_ROWS.map((row, idx) => (
                 <div
                   key={row.criterion}
-                  className={`grid grid-cols-1 gap-4 px-5 py-4 md:grid-cols-12 md:items-center md:gap-6 md:px-6 ${
+                  className={`grid grid-cols-1 gap-4 px-5 py-4 md:grid-cols-[22%_39%_39%] md:items-center md:gap-5 ${
                     idx % 2 === 0 ? "bg-white" : "bg-[#F8FAFC]"
                   }`}
                 >
-                  <div className="md:col-span-3">
-                    <span className="font-display text-sm font-bold text-[#161D27]">
+                  <div>
+                    <span className="font-display text-sm font-semibold text-[#161D27]">
                       {row.criterion}
                     </span>
                   </div>
 
-                  <div className="md:col-span-4">
-                    <span className="mb-1.5 block text-[11px] font-bold tracking-wider text-rose-700 uppercase md:hidden">
+                  <div>
+                    <span className="mb-1.5 block text-[11px] font-semibold tracking-wider text-rose-700 uppercase md:hidden">
                       Tek Seferlik Araçlar &amp; Dağınık Hizmetler
                     </span>
                     <div className="flex items-start gap-2.5 text-sm leading-relaxed text-[#475569]">
@@ -91,8 +91,8 @@ export function WhyNevSection() {
                     </div>
                   </div>
 
-                  <div className="md:col-span-5">
-                    <span className="mb-1.5 block text-[11px] font-bold tracking-wider text-[#1C8BF2] uppercase md:hidden">
+                  <div>
+                    <span className="mb-1.5 block text-[11px] font-semibold tracking-wider text-[#1C8BF2] uppercase md:hidden">
                       NEV Dijital Canlı Verimlilik Sistemi
                     </span>
                     <div className="flex items-start gap-2.5 text-sm leading-relaxed font-medium text-[#161D27]">

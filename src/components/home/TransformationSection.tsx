@@ -45,9 +45,8 @@ export function TransformationSection() {
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12">
           {/* Left Column: Problem -> Solution */}
           <Reveal className="min-w-0 lg:col-span-6">
-            <h2 className="font-display text-2xl font-bold leading-[1.24] tracking-[-0.01em] text-[#161D27] sm:text-3xl lg:text-[2.1rem]">
-              Plansız Bütçe, Kopuk İmaj ve Dağınık Sistemler Büyümenizi Neden
-              Yavaşlatıyor?
+            <h2 className="font-display text-2xl font-semibold leading-[1.2] tracking-[-0.02em] text-[#161D27] [text-wrap:balance] sm:text-3xl lg:text-[2.1rem]">
+              Plansız Bütçe ve Dağınık Sistemler Büyümenizi Neden Yavaşlatıyor?
             </h2>
 
             <div className="mt-8 space-y-5">
@@ -80,14 +79,14 @@ export function TransformationSection() {
               />
             </div>
 
-            <div className="mt-4 flex flex-col gap-2 rounded-2xl border border-slate-200 bg-[#F4F6F9] px-5 py-4 sm:flex-row sm:items-center sm:justify-between">
-              <div className="flex items-center gap-2">
-                <Lock className="h-4 w-4 shrink-0 text-[#1C8BF2]" />
-                <span className="font-display text-xs font-bold text-[#161D27] sm:text-sm">
-                  Tek Merkezden Büyüme Akışı:
+            <div className="mt-4 flex items-center justify-between gap-2 overflow-x-auto rounded-xl border border-slate-200 bg-[#F4F6F9] px-4 py-3 text-[11.5px] whitespace-nowrap">
+              <div className="flex shrink-0 items-center gap-2">
+                <Lock className="h-3.5 w-3.5 shrink-0 text-[#1C8BF2]" />
+                <span className="font-display font-semibold text-[#161D27]">
+                  Büyüme Akışı:
                 </span>
               </div>
-              <p className="text-xs font-medium text-[#475569]">
+              <p className="font-medium text-[#475569]">
                 {FLOW_NODES.join(" · ")}
               </p>
             </div>

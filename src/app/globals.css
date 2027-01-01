@@ -40,37 +40,85 @@
   --color-brand-pilot: var(--accent-pilot);
   --color-brand-core: var(--accent-core);
 
-  --font-display: var(--font-jakarta), system-ui, -apple-system, sans-serif;
-  --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
+  --font-display: 'Inter', var(--font-inter), -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: 'Inter', var(--font-inter), -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
-html {
-  scroll-behavior: smooth;
-  overflow-x: clip;
-  background-color: #ffffff;
-  color: #161d27;
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-x: clip;
+    background-color: #ffffff;
+    color: #161d27;
+    font-family: 'Inter', var(--font-inter), -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  body,
+  button,
+  input,
+  select,
+  textarea {
+    font-family: 'Inter', var(--font-inter), -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: #ffffff;
+    color: #161d27;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: 'Inter', var(--font-inter), -apple-system, BlinkMacSystemFont, sans-serif;
+    font-style: normal;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+    text-wrap: balance;
+    overflow-wrap: anywhere;
+  }
 }
 
-body {
-  overflow-x: clip;
-  background-color: #ffffff;
-  color: #161d27;
-  font-family: var(--font-sans);
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+/* Infinite horizontal marquee for compatible platforms */
+@keyframes nev-marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
 }
 
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-  font-family: var(--font-display);
-  font-style: normal;
-  letter-spacing: -0.01em;
-  line-height: 1.24;
-  overflow-wrap: anywhere;
+.animate-nev-marquee {
+  display: flex;
+  width: max-content;
+  animation: nev-marquee 32s linear infinite;
+}
+
+.animate-nev-marquee:hover {
+  animation-play-state: paused;
+}
+
+.marquee-mask {
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 10%,
+    black 90%,
+    transparent
+  );
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 10%,
+    black 90%,
+    transparent
+  );
 }
 
 /* Subtle dot-matrix technological texture for dark strategic bands */

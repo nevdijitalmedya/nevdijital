@@ -81,7 +81,7 @@ export function ContactSection({ defaultTopic }: ContactSectionProps) {
         <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-12">
           {/* Left Side */}
           <Reveal className="min-w-0 lg:col-span-5">
-            <h2 className="font-display text-2xl font-bold leading-[1.24] tracking-[-0.01em] text-[#161D27] sm:text-3xl lg:text-4xl">
+            <h2 className="font-display text-2xl font-semibold leading-[1.2] tracking-[-0.02em] text-[#161D27] [text-wrap:balance] sm:text-3xl lg:text-4xl">
               İşletmenizin Verimliliğini Birlikte İnceleyelim.
             </h2>
 

@@ -57,7 +57,7 @@ export function Navbar() {
         {/* Desktop Nav */}
         <nav
           aria-label="Ana gezinme"
-          className="hidden items-center gap-1 lg:flex xl:gap-2.5"
+          className="hidden items-center gap-5 lg:flex"
         >
           <Link
             href={NAV_LINKS[0].href}

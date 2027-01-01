@@ -114,7 +114,7 @@ export function SectorsAndPartnershipsSection() {
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal className="mb-6 max-w-4xl">
-          <h2 className="font-display text-2xl font-bold leading-[1.24] tracking-[-0.01em] text-[#161D27] sm:text-3xl lg:whitespace-nowrap lg:text-[2.1rem]">
+          <h2 className="font-display text-2xl font-semibold leading-[1.2] tracking-[-0.02em] text-[#161D27] [text-wrap:balance] sm:text-3xl lg:whitespace-nowrap lg:text-[2.1rem]">
             Her Sektörün İşleyişine Uygun Çözümler.
           </h2>
         </Reveal>
@@ -208,7 +208,7 @@ export function SectorsAndPartnershipsSection() {
                   <span>KURUMSAL İŞ BİRLİĞİ PROGRAMI</span>
                 </div>
 
-                <h3 className="mt-4 font-display text-2xl font-bold leading-[1.24] tracking-[-0.01em] text-white sm:text-3xl">
+                <h3 className="mt-4 max-w-3xl font-display text-2xl font-semibold leading-[1.2] tracking-[-0.02em] text-white [text-wrap:balance] sm:text-3xl">
                   İş Dernekleri, İhracatçı Birlikleri ve Ajanslar İçin Ortak
                   Doğrulama Merkezi
                 </h3>
