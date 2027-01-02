@@ -16,7 +16,10 @@ export default function NevOasisPage() {
       <Navbar />
       <main className="flex-1">
         <NevOasisPageContent />
-        <ContactSection defaultTopic="Pazar Analizi, Reklam Bütçesi & İmaj Yönlendirme (NevOasis)" />
+        <ContactSection
+          defaultTopic="Pazar Analizi, Reklam Bütçesi & İmaj Yönlendirme (NevOasis)"
+          showOfficeImage={false}
+        />
       </main>
       <Footer />
     </div>

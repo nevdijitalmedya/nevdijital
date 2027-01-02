@@ -17,9 +17,13 @@ import { COMPANY_CONTACT, CONTACT_TOPICS } from "@/data/site";
 
 interface ContactSectionProps {
   defaultTopic?: string;
+  showOfficeImage?: boolean;
 }
 
-export function ContactSection({ defaultTopic }: ContactSectionProps) {
+export function ContactSection({
+  defaultTopic,
+  showOfficeImage = true,
+}: ContactSectionProps) {
   const [fullName, setFullName] = useState("");
   const [company, setCompany] = useState("");
   const [contact, setContact] = useState("");
@@ -78,7 +82,11 @@ export function ContactSection({ defaultTopic }: ContactSectionProps) {
       className="scroll-mt-24 border-t border-slate-200 bg-[#F4F6F9] py-12 lg:py-14"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-12">
+        <div
+          className={`grid grid-cols-1 gap-10 lg:grid-cols-12 ${
+            showOfficeImage ? "items-start" : "items-center"
+          }`}
+        >
           {/* Left Side */}
           <Reveal className="min-w-0 lg:col-span-5">
             <h2 className="font-display text-2xl font-semibold leading-[1.2] tracking-[-0.02em] text-[#161D27] [text-wrap:balance] sm:text-3xl lg:text-4xl">
@@ -160,16 +168,18 @@ export function ContactSection({ defaultTopic }: ContactSectionProps) {
             </div>
 
             {/* Office Building Image below Contact Details (Uncropped Natural Aspect) */}
-            <div className="mt-4">
-              <img
-                src="/images/nev_iletisim_imaj_yeni.jpg"
-                alt="NEV Dijital İstanbul ofisi — Batışehir K2 Rezidans"
-                width={2166}
-                height={1443}
-                loading="eager"
-                className="block h-auto w-full rounded-2xl border border-slate-200/70 shadow-sm"
-              />
-            </div>
+            {showOfficeImage && (
+              <div className="mt-4">
+                <img
+                  src="/images/nev_iletisim_imaj_yeni.jpg"
+                  alt="NEV Dijital İstanbul ofisi — Batışehir K2 Rezidans"
+                  width={2166}
+                  height={1443}
+                  loading="eager"
+                  className="block h-auto w-full rounded-2xl border border-slate-200/70 shadow-sm"
+                />
+              </div>
+            )}
           </Reveal>
 
           {/* Right Side Interactive Form */}
