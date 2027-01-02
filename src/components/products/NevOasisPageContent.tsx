@@ -1,17 +1,12 @@
 import Link from "next/link";
 import {
-  Activity,
   ArrowLeft,
   ArrowRight,
   Award,
   Building2,
   CheckCircle2,
-  Compass,
-  FileSearch,
   Globe,
-  Layers,
   ShieldCheck,
-  Target,
   Users,
 } from "lucide-react";
 import { BrandImage } from "@/components/BrandImage";
@@ -42,17 +37,17 @@ const HERO_PILLARS = [
 
 const PAIN_POINTS = [
   {
-    icon: Target,
+    image: "/images/nevoasis/sorun-1-butce.png",
     title: "Bütçe Harcanıyor Ama Geri Dönüş Belirsiz",
     desc: "Reklam bütçesi düzenli olarak harcanıyor ancak hangi mesajın, hangi kanalın ya da hangi ürün teklifinin gerçek satışa döndüğü net biçimde görülemiyor.",
   },
   {
-    icon: FileSearch,
+    image: "/images/nevoasis/sorun-2-vitrin.png",
     title: "Dijital Vitrin ve İmaj Alıcıyı İkna Etmiyor",
     desc: "Reklam tıklamaları geliyor fakat web sitesi, ürün sayfası veya kurumsal sunum alıcıda beklenen güveni oluşturmadığı için potansiyel müşteriler vazgeçiyor.",
   },
   {
-    icon: Compass,
+    image: "/images/nevoasis/sorun-3-pazar.png",
     title: "Yeni Pazar ve İhracat Adımları Tahmine Kalıyor",
     desc: "Yeni bir ürün çıkarırken ya da yurt dışı pazarlara açılırken gerçek alıcı tepkisi önceden test edilmediği için zaman ve sermaye kaybı yaşanıyor.",
   },
@@ -60,18 +55,22 @@ const PAIN_POINTS = [
 
 const PROCESS_STEPS = [
   {
+    image: "/images/nevoasis/surec-1-teshis.png",
     title: "72 Saatlik Pazar & Vitrin Teşhisi",
     desc: "Mevcut ürününüzü, fiyat konumlandırmanızı, rakiplerinizi ve dijital vitrininizi 2.500 otonom alıcı profili üzerinde test ederek riskli noktaları belirleriz.",
   },
   {
+    image: "/images/nevoasis/surec-2-hizalama.png",
     title: "Dijital İmaj & Mesaj Hizalama",
     desc: "Alıcıların en çok tereddüt ettiği başlıkları netleştirir; web siteniz, sosyal medya diliniz ve reklam mesajlarınız için somut düzeltme rehberi sunarız.",
   },
   {
+    image: "/images/nevoasis/surec-3-butce.png",
     title: "Çoklu Kanal Bütçe Planlama",
     desc: "Google, Meta, LinkedIn ve sektörel pazaryerleri arasında bütçenizin hangi kanallarda nasıl dağılması gerektiğini önceliklendirir, dilerseniz aktif yönetimi üstleniriz.",
   },
   {
+    image: "/images/nevoasis/surec-4-nabiz.png",
     title: "15 Günlük Nabız & Aylık Optimizasyon",
     desc: "Kampanya başladıktan sonra saha tepkisini ve gerçek satış sonuçlarını düzenli olarak izler, çalışan kanalları güçlendirir ve verimsiz harcamaları durdururuz.",
   },
@@ -102,7 +101,7 @@ const COMPARISON_ROWS = [
 
 const WORK_MODELS = [
   {
-    icon: Layers,
+    image: "/images/nevoasis/model-1-rehberlik.png",
     badge: "Yol Haritası & Rehberlik",
     title: "Stratejik Teşhis ve İç Ekip Rehberliği",
     desc: "Kendi pazarlama veya ajans ekibiniz varsa; 72 saatlik teşhis raporunu, dijital imaj düzeltme listesini ve kanal bütçe planını ekibinize teslim eder, düzenli kontrol toplantılarıyla yönlendiririz.",
@@ -113,7 +112,7 @@ const WORK_MODELS = [
     ],
   },
   {
-    icon: Activity,
+    image: "/images/nevoasis/model-2-yonetim.png",
     badge: "Uçtan Uca Yönetim",
     title: "Tam Kapsamlı Aktif Kampanya Yönetimi",
     desc: "Pazarlama operasyonunu doğrudan uzman ekibimize devretmek isterseniz; ön teşhisten imaj hizalamaya, reklam kurulumundan 15 günlük canlı optimizasyona kadar tüm süreci biz yönetiriz.",
@@ -281,30 +280,32 @@ export function NevOasisPageContent() {
           </div>
 
           <div className="mt-8 grid grid-cols-1 md:grid-cols-3 gap-6">
-            {PAIN_POINTS.map((point) => {
-              const Icon = point.icon;
-              return (
-                <div
-                  key={point.title}
-                  className="rounded-2xl bg-slate-50 p-6 border border-slate-200/80 flex flex-col justify-between"
-                >
-                  <div>
-                    <div className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-amber-100 text-amber-700">
-                      <Icon className="h-5 w-5" />
-                    </div>
-                    <h3
-                      className="mt-4 text-lg font-semibold !text-slate-900 [text-wrap:balance]"
-                      style={{ color: "#0F172A" }}
-                    >
-                      {point.title}
-                    </h3>
-                    <p className="mt-2.5 text-sm leading-relaxed text-slate-600">
-                      {point.desc}
-                    </p>
+            {PAIN_POINTS.map((point) => (
+              <div
+                key={point.title}
+                className="rounded-2xl bg-slate-50 p-6 border border-slate-200/80 flex flex-col justify-between"
+              >
+                <div>
+                  <div className="h-28 sm:h-32 w-full flex items-center justify-center mb-5">
+                    <img
+                      src={point.image}
+                      alt={point.title}
+                      loading="lazy"
+                      className="max-h-full w-auto object-contain mix-blend-multiply select-none"
+                    />
                   </div>
+                  <h3
+                    className="text-lg font-semibold !text-slate-900 [text-wrap:balance]"
+                    style={{ color: "#0F172A" }}
+                  >
+                    {point.title}
+                  </h3>
+                  <p className="mt-2.5 text-sm leading-relaxed text-slate-600">
+                    {point.desc}
+                  </p>
                 </div>
-              );
-            })}
+              </div>
+            ))}
           </div>
         </div>
       </section>
@@ -331,6 +332,14 @@ export function NevOasisPageContent() {
                 key={item.title}
                 className="rounded-2xl bg-white p-6 border border-slate-200 shadow-sm flex flex-col"
               >
+                <div className="h-24 sm:h-28 w-full flex items-center justify-center mb-4">
+                  <img
+                    src={item.image}
+                    alt={item.title}
+                    loading="lazy"
+                    className="max-h-full w-auto object-contain mix-blend-multiply select-none"
+                  />
+                </div>
                 <h3
                   className="text-base font-semibold !text-slate-900 [text-wrap:balance]"
                   style={{ color: "#0F172A" }}
@@ -444,43 +453,45 @@ export function NevOasisPageContent() {
           </div>
 
           <div className="mt-8 grid grid-cols-1 lg:grid-cols-2 gap-6">
-            {WORK_MODELS.map((model) => {
-              const Icon = model.icon;
-              return (
-                <div
-                  key={model.title}
-                  className="rounded-2xl bg-white p-6 sm:p-8 border border-slate-200 shadow-sm flex flex-col justify-between"
-                >
-                  <div>
-                    <div className="flex items-center justify-between gap-3">
-                      <span className="inline-flex items-center rounded-full bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-700 whitespace-nowrap">
-                        {model.badge}
-                      </span>
-                      <div className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-amber-50 text-amber-600">
-                        <Icon className="h-5 w-5" />
-                      </div>
-                    </div>
-                    <h3
-                      className="mt-4 text-xl font-semibold !text-slate-900 [text-wrap:balance]"
-                      style={{ color: "#0F172A" }}
-                    >
-                      {model.title}
-                    </h3>
-                    <p className="mt-2.5 text-sm leading-relaxed text-slate-600">
-                      {model.desc}
-                    </p>
-                    <ul className="mt-5 space-y-2.5 border-t border-slate-100 pt-4">
-                      {model.points.map((pt) => (
-                        <li key={pt} className="flex items-start gap-2.5 text-sm text-slate-700">
-                          <CheckCircle2 className="h-4 w-4 text-amber-600 shrink-0 mt-0.5" />
-                          <span>{pt}</span>
-                        </li>
-                      ))}
-                    </ul>
+            {WORK_MODELS.map((model) => (
+              <div
+                key={model.title}
+                className="rounded-2xl bg-white p-6 sm:p-8 border border-slate-200 shadow-sm flex flex-col justify-between"
+              >
+                <div>
+                  <div className="h-32 sm:h-36 w-full flex items-center justify-center mb-5">
+                    <img
+                      src={model.image}
+                      alt={model.title}
+                      loading="lazy"
+                      className="max-h-full w-auto object-contain mix-blend-multiply select-none"
+                    />
                   </div>
+                  <div>
+                    <span className="inline-flex items-center rounded-full bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-700 whitespace-nowrap">
+                      {model.badge}
+                    </span>
+                  </div>
+                  <h3
+                    className="mt-3 text-xl font-semibold !text-slate-900 [text-wrap:balance]"
+                    style={{ color: "#0F172A" }}
+                  >
+                    {model.title}
+                  </h3>
+                  <p className="mt-2.5 text-sm leading-relaxed text-slate-600">
+                    {model.desc}
+                  </p>
+                  <ul className="mt-5 space-y-2.5 border-t border-slate-100 pt-4">
+                    {model.points.map((pt) => (
+                      <li key={pt} className="flex items-start gap-2.5 text-sm text-slate-700">
+                        <CheckCircle2 className="h-4 w-4 text-amber-600 shrink-0 mt-0.5" />
+                        <span>{pt}</span>
+                      </li>
+                    ))}
+                  </ul>
                 </div>
-              );
-            })}
+              </div>
+            ))}
           </div>
 
           <div className="bg-slate-50 border border-slate-200/80 rounded-2xl p-5 mt-6">
