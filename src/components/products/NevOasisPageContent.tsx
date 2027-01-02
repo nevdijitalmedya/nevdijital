@@ -4,7 +4,6 @@ import {
   ArrowLeft,
   ArrowRight,
   Award,
-  BarChart3,
   Building2,
   CheckCircle2,
   Compass,
@@ -12,7 +11,6 @@ import {
   Globe,
   Layers,
   ShieldCheck,
-  Sparkles,
   Target,
   Users,
 } from "lucide-react";
@@ -31,14 +29,14 @@ const HERO_PILLARS = [
     desc: "Web siteniz, sosyal medya vitrininiz ve ürün sunumunuzdaki tereddüt oluşturan noktaları net şekilde raporlarız.",
   },
   {
-    label: "Çoklu Kanal Bütçe Planı",
-    title: "Doğru Kanala Odak",
-    desc: "Bütçenizi tahmine göre değil, hedef kitlenizin gerçekten karar verdiği kanallara göre planlar ve talep ederseniz yönetiriz.",
+    label: "Pazar Kapsamı",
+    title: "Türkiye, Avrupa & Amerika",
+    desc: "Yurt içi ve yurt dışı pazarlarda yerel alıcı beklentilerine uygun ön analiz ve konumlandırma sunarız.",
   },
   {
-    label: "Canlı Takip & Rapor",
-    title: "Sürekli Optimizasyon",
-    desc: "On beş günlük saha nabzı ve aylık gerçek satış verileriyle kampanyalarınızı sürekli güncel tutarız.",
+    label: "Veri Güvencesi",
+    title: "KVKK & Yerli Kapalı Devre",
+    desc: "Ürün fikirleriniz ve ticari verileriniz açık yapay zekâ araçlarına aktarılmadan şifreli ortamda korunur.",
   },
 ];
 
@@ -62,23 +60,19 @@ const PAIN_POINTS = [
 
 const PROCESS_STEPS = [
   {
-    step: "01",
     title: "72 Saatlik Pazar & Vitrin Teşhisi",
     desc: "Mevcut ürününüzü, fiyat konumlandırmanızı, rakiplerinizi ve dijital vitrininizi 2.500 otonom alıcı profili üzerinde test ederek riskli noktaları belirleriz.",
   },
   {
-    step: "02",
     title: "Dijital İmaj & Mesaj Hizalama",
     desc: "Alıcıların en çok tereddüt ettiği başlıkları netleştirir; web siteniz, sosyal medya diliniz ve reklam mesajlarınız için somut düzeltme rehberi sunarız.",
   },
   {
-    step: "03",
     title: "Çoklu Kanal Bütçe Planlama",
     desc: "Google, Meta, LinkedIn ve sektörel pazaryerleri arasında bütçenizin hangi kanallarda nasıl dağılması gerektiğini önceliklendirir, dilerseniz aktif yönetimi üstleniriz.",
   },
   {
-    step: "04",
-    title: "On Beş Günlük Nabız & Aylık Optimizasyon",
+    title: "15 Günlük Nabız & Aylık Optimizasyon",
     desc: "Kampanya başladıktan sonra saha tepkisini ve gerçek satış sonuçlarını düzenli olarak izler, çalışan kanalları güçlendirir ve verimsiz harcamaları durdururuz.",
   },
 ];
@@ -102,7 +96,7 @@ const COMPARISON_ROWS = [
   {
     criterion: "Raporlama ve Takip",
     traditional: "Ay sonunda gelen karmaşık gösterim ve tıklama tabloları",
-    nevoasis: "On beş günlük saha nabzı ve doğrudan satış odaklı şeffaf takip",
+    nevoasis: "15 günlük saha nabzı ve doğrudan satış odaklı şeffaf takip",
   },
 ];
 
@@ -122,10 +116,10 @@ const WORK_MODELS = [
     icon: Activity,
     badge: "Uçtan Uca Yönetim",
     title: "Tam Kapsamlı Aktif Kampanya Yönetimi",
-    desc: "Pazarlama operasyonunu doğrudan uzman ekibimize devretmek isterseniz; ön teşhisten imaj hizalamaya, reklam kurulumundan on beş günlük canlı optimizasyona kadar tüm süreci biz yönetiriz.",
+    desc: "Pazarlama operasyonunu doğrudan uzman ekibimize devretmek isterseniz; ön teşhisten imaj hizalamaya, reklam kurulumundan 15 günlük canlı optimizasyona kadar tüm süreci biz yönetiriz.",
     points: [
       "Çoklu kanal reklam kurulumu ve aktif bütçe yönetimi",
-      "Sürekli yaratıcı içerik ve mesaj yenileme",
+      "Reklam yorgunluğu başlamadan mesaj ve kampanya stratejisi yenileme",
       "Yönetici özetleriyle şeffaf büyüme takibi",
     ],
   },
@@ -278,15 +272,11 @@ export function NevOasisPageContent() {
       <section className="bg-white py-12 lg:py-14">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-50 px-3 py-1 text-xs font-semibold text-amber-700">
-              <Sparkles className="h-3.5 w-3.5" />
-              Neden İhtiyaç Duyulur?
-            </span>
             <h2
-              className="mt-3 text-2xl sm:text-3xl font-semibold !text-slate-900 [text-wrap:balance]"
+              className="text-2xl sm:text-3xl font-semibold !text-slate-900 [text-wrap:balance]"
               style={{ color: "#0F172A" }}
             >
-              Bu Durumlar İşletmenizde Tanıdık Geliyor mu?
+              Neden İhtiyaç Duyulur?
             </h2>
             <p className="mt-3 text-base text-slate-600 leading-relaxed">
               Birçok işletme kaliteli ürün ve hizmet sunmasına rağmen, karar öncesi doğrulama
@@ -320,6 +310,47 @@ export function NevOasisPageContent() {
               );
             })}
           </div>
+
+          <div className="bg-slate-50 border border-slate-200/80 rounded-2xl p-5 mt-6">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-8">
+              <div className="flex items-start gap-3">
+                <div className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-emerald-50 text-emerald-600">
+                  <CheckCircle2 className="h-5 w-5" />
+                </div>
+                <div>
+                  <h3
+                    className="text-sm font-semibold !text-slate-900"
+                    style={{ color: "#0F172A" }}
+                  >
+                    Medya Bütçesinde Tam Şeffaflık
+                  </h3>
+                  <p className="mt-1 text-xs sm:text-sm leading-relaxed text-slate-600">
+                    Aktif kampanya yönetiminde reklam harcamaları doğrudan firmanızın kendi
+                    hesaplarından platformlara ödenir; NEV Dijital medya bütçesine dokunmaz.
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex items-start gap-3">
+                <div className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-blue-50 text-blue-600">
+                  <ShieldCheck className="h-5 w-5" />
+                </div>
+                <div>
+                  <h3
+                    className="text-sm font-semibold !text-slate-900"
+                    style={{ color: "#0F172A" }}
+                  >
+                    Yerli & Kapalı Devre KVKK Güvencesi
+                  </h3>
+                  <p className="mt-1 text-xs sm:text-sm leading-relaxed text-slate-600">
+                    Ürün fikirleriniz, fiyat yapınız ve ticari verileriniz açık yapay zekâ
+                    araçlarına aktarılmaz; yalnızca kurumunuza özel kapalı devre altyapıda
+                    işlenir.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -327,12 +358,8 @@ export function NevOasisPageContent() {
       <section id="calisma-akisi" className="bg-[#F8FAFC] py-12 lg:py-14 border-y border-slate-200/60">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-blue-50 px-3 py-1 text-xs font-semibold text-blue-700">
-              <BarChart3 className="h-3.5 w-3.5" />
-              Adım Adım İşleyiş
-            </span>
             <h2
-              className="mt-3 text-2xl sm:text-3xl font-semibold !text-slate-900 [text-wrap:balance]"
+              className="text-2xl sm:text-3xl font-semibold !text-slate-900 [text-wrap:balance]"
               style={{ color: "#0F172A" }}
             >
               NevOasis Süreci Nasıl İlerler?
@@ -346,14 +373,11 @@ export function NevOasisPageContent() {
           <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {PROCESS_STEPS.map((item) => (
               <div
-                key={item.step}
+                key={item.title}
                 className="rounded-2xl bg-white p-6 border border-slate-200 shadow-sm flex flex-col"
               >
-                <span className="text-xs font-bold tracking-widest text-amber-600">
-                  ADIM {item.step}
-                </span>
                 <h3
-                  className="mt-2.5 text-base font-semibold !text-slate-900 [text-wrap:balance]"
+                  className="text-base font-semibold !text-slate-900 [text-wrap:balance]"
                   style={{ color: "#0F172A" }}
                 >
                   {item.title}
@@ -385,7 +409,10 @@ export function NevOasisPageContent() {
               <p className="mt-3 text-sm sm:text-base leading-relaxed text-slate-600">
                 Reklam bütçenizi sahaya sürmeden önce, hedef kitlenizi temsil eden 2.500
                 otonom alıcı profili üzerinde ürününüzün ve mesajınızın nasıl karşılık
-                bulduğunu inceliyoruz.
+                bulduğunu inceliyoruz. TÜİK, ETBİS ve BDDK resmi verileri, canlı pazaryeri
+                dinamikleri ve gerçek müşteri geri bildirimleriyle işletmenize özel kalibre
+                edilen bu yapı; Türkiye, Avrupa ve Amerika pazarlarındaki alıcı
+                beklentilerini harcama öncesinde görünür kılar.
               </p>
               <ul className="mt-5 space-y-3">
                 {[
@@ -494,6 +521,47 @@ export function NevOasisPageContent() {
               );
             })}
           </div>
+
+          <div className="bg-slate-50 border border-slate-200/80 rounded-2xl p-5 mt-6">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-8">
+              <div className="flex items-start gap-3">
+                <div className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-emerald-50 text-emerald-600">
+                  <CheckCircle2 className="h-5 w-5" />
+                </div>
+                <div>
+                  <h3
+                    className="text-sm font-semibold !text-slate-900"
+                    style={{ color: "#0F172A" }}
+                  >
+                    Medya Bütçesinde Tam Şeffaflık
+                  </h3>
+                  <p className="mt-1 text-xs sm:text-sm leading-relaxed text-slate-600">
+                    Aktif kampanya yönetiminde reklam harcamaları doğrudan firmanızın kendi
+                    hesaplarından platformlara ödenir; NEV Dijital medya bütçesine dokunmaz.
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex items-start gap-3">
+                <div className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-blue-50 text-blue-600">
+                  <ShieldCheck className="h-5 w-5" />
+                </div>
+                <div>
+                  <h3
+                    className="text-sm font-semibold !text-slate-900"
+                    style={{ color: "#0F172A" }}
+                  >
+                    Yerli & Kapalı Devre KVKK Güvencesi
+                  </h3>
+                  <p className="mt-1 text-xs sm:text-sm leading-relaxed text-slate-600">
+                    Ürün fikirleriniz, fiyat yapınız ve ticari verileriniz açık yapay zekâ
+                    araçlarına aktarılmaz; yalnızca kurumunuza özel kapalı devre altyapıda
+                    işlenir.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -536,6 +604,47 @@ export function NevOasisPageContent() {
                 </div>
               );
             })}
+          </div>
+
+          <div className="bg-slate-50 border border-slate-200/80 rounded-2xl p-5 mt-6">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-8">
+              <div className="flex items-start gap-3">
+                <div className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-emerald-50 text-emerald-600">
+                  <CheckCircle2 className="h-5 w-5" />
+                </div>
+                <div>
+                  <h3
+                    className="text-sm font-semibold !text-slate-900"
+                    style={{ color: "#0F172A" }}
+                  >
+                    Medya Bütçesinde Tam Şeffaflık
+                  </h3>
+                  <p className="mt-1 text-xs sm:text-sm leading-relaxed text-slate-600">
+                    Aktif kampanya yönetiminde reklam harcamaları doğrudan firmanızın kendi
+                    hesaplarından platformlara ödenir; NEV Dijital medya bütçesine dokunmaz.
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex items-start gap-3">
+                <div className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-blue-50 text-blue-600">
+                  <ShieldCheck className="h-5 w-5" />
+                </div>
+                <div>
+                  <h3
+                    className="text-sm font-semibold !text-slate-900"
+                    style={{ color: "#0F172A" }}
+                  >
+                    Yerli & Kapalı Devre KVKK Güvencesi
+                  </h3>
+                  <p className="mt-1 text-xs sm:text-sm leading-relaxed text-slate-600">
+                    Ürün fikirleriniz, fiyat yapınız ve ticari verileriniz açık yapay zekâ
+                    araçlarına aktarılmaz; yalnızca kurumunuza özel kapalı devre altyapıda
+                    işlenir.
+                  </p>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
