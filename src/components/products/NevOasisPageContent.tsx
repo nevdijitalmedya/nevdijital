@@ -406,11 +406,11 @@ export function NevOasisPageContent() {
                 className="mt-3 mb-4 text-sm leading-relaxed !text-slate-600"
                 style={{ color: "#475569" }}
               >
-                Harcama öncesi, hedef kitlenizi temsil eden 2.500 otonom alıcı profili
-                üzerinde ürününüzün ve mesajınızın karşılığını ölçüyoruz. TÜİK, ETBİS,
-                BDDK resmi verileri ve canlı pazar dinamikleriyle kalibre edilen bu yapı,
-                Türkiye, Avrupa ve Amerika pazarlarındaki alıcı beklentilerini önceden
-                görünür kılar.
+                Reklam bütçenizi sahaya sürmeden önce, hedef kitlenizi temsil eden otonom
+                alıcı profilleri üzerinde ürününüzün ve mesajınızın nasıl karşılık
+                bulduğunu inceliyoruz. Resmi veriler, canlı pazaryeri dinamikleri ve gerçek
+                müşteri geri bildirimleriyle işletmenize özel kalibre edilen bu yapı; hedef
+                pazarlarınızdaki alıcı beklentilerini harcama öncesinde görünür kılar.
               </p>
               <ul className="space-y-2.5 text-sm">
                 {[
