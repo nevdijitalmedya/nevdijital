@@ -306,47 +306,6 @@ export function NevOasisPageContent() {
               );
             })}
           </div>
-
-          <div className="bg-slate-50 border border-slate-200/80 rounded-2xl p-5 mt-6">
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-8">
-              <div className="flex items-start gap-3">
-                <div className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-emerald-50 text-emerald-600">
-                  <CheckCircle2 className="h-5 w-5" />
-                </div>
-                <div>
-                  <h3
-                    className="text-sm font-semibold !text-slate-900"
-                    style={{ color: "#0F172A" }}
-                  >
-                    Medya Bütçesinde Tam Şeffaflık
-                  </h3>
-                  <p className="mt-1 text-xs sm:text-sm leading-relaxed text-slate-600">
-                    Aktif kampanya yönetiminde reklam harcamaları doğrudan firmanızın kendi
-                    hesaplarından platformlara ödenir; NEV Dijital medya bütçesine dokunmaz.
-                  </p>
-                </div>
-              </div>
-
-              <div className="flex items-start gap-3">
-                <div className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-blue-50 text-blue-600">
-                  <ShieldCheck className="h-5 w-5" />
-                </div>
-                <div>
-                  <h3
-                    className="text-sm font-semibold !text-slate-900"
-                    style={{ color: "#0F172A" }}
-                  >
-                    Yerli & Kapalı Devre KVKK Güvencesi
-                  </h3>
-                  <p className="mt-1 text-xs sm:text-sm leading-relaxed text-slate-600">
-                    Ürün fikirleriniz, fiyat yapınız ve ticari verileriniz açık yapay zekâ
-                    araçlarına aktarılmaz; yalnızca kurumunuza özel kapalı devre altyapıda
-                    işlenir.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
         </div>
       </section>
 
@@ -400,7 +359,7 @@ export function NevOasisPageContent() {
                 className="mt-3 text-2xl sm:text-3xl font-semibold !text-slate-900 [text-wrap:balance]"
                 style={{ color: "#0F172A" }}
               >
-                Otonom Alıcı Profili ile Harcama Öncesi Netlik
+                Otonom Alıcı Profilleri ile Harcama Öncesi Netlik
               </h2>
               <p
                 className="mt-3 mb-4 text-sm leading-relaxed !text-slate-600"
@@ -606,47 +565,6 @@ export function NevOasisPageContent() {
                 </div>
               );
             })}
-          </div>
-
-          <div className="bg-slate-50 border border-slate-200/80 rounded-2xl p-5 mt-6">
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-8">
-              <div className="flex items-start gap-3">
-                <div className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-emerald-50 text-emerald-600">
-                  <CheckCircle2 className="h-5 w-5" />
-                </div>
-                <div>
-                  <h3
-                    className="text-sm font-semibold !text-slate-900"
-                    style={{ color: "#0F172A" }}
-                  >
-                    Medya Bütçesinde Tam Şeffaflık
-                  </h3>
-                  <p className="mt-1 text-xs sm:text-sm leading-relaxed text-slate-600">
-                    Aktif kampanya yönetiminde reklam harcamaları doğrudan firmanızın kendi
-                    hesaplarından platformlara ödenir; NEV Dijital medya bütçesine dokunmaz.
-                  </p>
-                </div>
-              </div>
-
-              <div className="flex items-start gap-3">
-                <div className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-blue-50 text-blue-600">
-                  <ShieldCheck className="h-5 w-5" />
-                </div>
-                <div>
-                  <h3
-                    className="text-sm font-semibold !text-slate-900"
-                    style={{ color: "#0F172A" }}
-                  >
-                    Yerli & Kapalı Devre KVKK Güvencesi
-                  </h3>
-                  <p className="mt-1 text-xs sm:text-sm leading-relaxed text-slate-600">
-                    Ürün fikirleriniz, fiyat yapınız ve ticari verileriniz açık yapay zekâ
-                    araçlarına aktarılmaz; yalnızca kurumunuza özel kapalı devre altyapıda
-                    işlenir.
-                  </p>
-                </div>
-              </div>
-            </div>
           </div>
         </div>
       </section>
